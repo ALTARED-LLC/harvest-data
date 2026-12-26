@@ -1,0 +1,42 @@
+[
+ {
+  "key": "county",
+  "title": "Rootfast data-v2026.05, schema 008",
+  "credit": "USDA NRCS. 2026. The PLANTS Database. National Plant Data Team, Greensboro, NC USA, via Rootfast. USDA ARS 2023 hardiness, Census 2020 ZCTAs, soil summaries. Photo metadata only, rights remain with creators.",
+  "rights": "CC0 1.0 data only. Excludes media.",
+  "url": "https://github.com/cjscrofani/rootfast/releases/tag/data-v2026.05",
+  "sha256": "87604933f3cfc85c31a11015d4080f714bf5e81d52e428bc88e01a506b4824c1"
+ },
+ {
+  "key": "foundation",
+  "title": "FoodData Central Foundation Foods, 2026-10-29",
+  "credit": "USDA Agricultural Research Service, FoodData Central",
+  "rights": "Public domain, CC0",
+  "url": "https://fdc.nal.usda.gov/download-datasets/",
+  "sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579"
+ },
+ {
+  "key": "sr",
+  "title": "FoodData Central SR Legacy, April 2018",
+  "credit": "USDA Agricultural Research Service, FoodData Central",
+  "rights": "Public domain, CC0",
+  "url": "https://fdc.nal.usda.gov/download-datasets/",
+  "sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+ },
+ {
+  "key": "usda",
+  "title": "USDA PLANTS checklist, GBIF CoLDP 2026-12-13",
+  "credit": "USDA NRCS, National Plant Data Team, via GBIF",
+  "rights": "CC0 1.0",
+  "url": "https://www.gbif.org/dataset/705922f7-5ba5-49ab-a75d-722e3090e690",
+  "sha256": "ef636f294a3e09430048a276897fd3877a0428d1316d4ec90eccfdc4b0e3bf69"
+ },
+ {
+  "key": "wcvp",
+  "title": "Royal Botanic Gardens, Kew. World Checklist of Vascular Plants v16 (4 June 2026)",
+  "credit": "Board of Trustees of the Royal Botanic Gardens, Kew. Adapted into relational tables and linked by Harvest.",
+  "rights": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+  "url": "https://kew.iro.bl.uk/entities/product/998399a0-4b87-4a93-8303-6abc8a2de281",
+  "sha256": "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa"
+ }
+]

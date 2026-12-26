@@ -1,0 +1,1842 @@
+[
+ {
+  "area_code": "AFG",
+  "area": "Afghanistan",
+  "records": 6621
+ },
+ {
+  "area_code": "ALA",
+  "area": "Alabama",
+  "records": 6095
+ },
+ {
+  "area_code": "ASK",
+  "area": "Alaska",
+  "records": 2703
+ },
+ {
+  "area_code": "ALB",
+  "area": "Albania",
+  "records": 6267
+ },
+ {
+  "area_code": "ABT",
+  "area": "Alberta",
+  "records": 3283
+ },
+ {
+  "area_code": "ALD",
+  "area": "Aldabra",
+  "records": 493
+ },
+ {
+  "area_code": "ALU",
+  "area": "Aleutian Is.",
+  "records": 744
+ },
+ {
+  "area_code": "ALG",
+  "area": "Algeria",
+  "records": 6555
+ },
+ {
+  "area_code": "ALT",
+  "area": "Altay",
+  "records": 4256
+ },
+ {
+  "area_code": "ASP",
+  "area": "Amsterdam-St.Paul Is.",
+  "records": 170
+ },
+ {
+  "area_code": "AMU",
+  "area": "Amur",
+  "records": 2632
+ },
+ {
+  "area_code": "AND",
+  "area": "Andaman Is.",
+  "records": 3704
+ },
+ {
+  "area_code": "ANG",
+  "area": "Angola",
+  "records": 9542
+ },
+ {
+  "area_code": "ANT",
+  "area": "Antarctica",
+  "records": 7
+ },
+ {
+  "area_code": "ATP",
+  "area": "Antipodean Is.",
+  "records": 444
+ },
+ {
+  "area_code": "AGE",
+  "area": "Argentina Northeast",
+  "records": 8879
+ },
+ {
+  "area_code": "AGW",
+  "area": "Argentina Northwest",
+  "records": 8222
+ },
+ {
+  "area_code": "AGS",
+  "area": "Argentina South",
+  "records": 3785
+ },
+ {
+  "area_code": "ARI",
+  "area": "Arizona",
+  "records": 6587
+ },
+ {
+  "area_code": "ARK",
+  "area": "Arkansas",
+  "records": 4519
+ },
+ {
+  "area_code": "ARU",
+  "area": "Aruba",
+  "records": 647
+ },
+ {
+  "area_code": "ASC",
+  "area": "Ascension",
+  "records": 427
+ },
+ {
+  "area_code": "ASS",
+  "area": "Assam",
+  "records": 10535
+ },
+ {
+  "area_code": "AUT",
+  "area": "Austria",
+  "records": 7998
+ },
+ {
+  "area_code": "AZO",
+  "area": "Azores",
+  "records": 1903
+ },
+ {
+  "area_code": "BAH",
+  "area": "Bahamas",
+  "records": 2319
+ },
+ {
+  "area_code": "BAL",
+  "area": "Baleares",
+  "records": 3030
+ },
+ {
+  "area_code": "BLT",
+  "area": "Baltic States",
+  "records": 4384
+ },
+ {
+  "area_code": "BAN",
+  "area": "Bangladesh",
+  "records": 7716
+ },
+ {
+  "area_code": "BLR",
+  "area": "Belarus",
+  "records": 3074
+ },
+ {
+  "area_code": "BGM",
+  "area": "Belgium",
+  "records": 4622
+ },
+ {
+  "area_code": "BLZ",
+  "area": "Belize",
+  "records": 5617
+ },
+ {
+  "area_code": "BEN",
+  "area": "Benin",
+  "records": 4167
+ },
+ {
+  "area_code": "BER",
+  "area": "Bermuda",
+  "records": 1031
+ },
+ {
+  "area_code": "BIS",
+  "area": "Bismarck Archipelago",
+  "records": 2777
+ },
+ {
+  "area_code": "BOL",
+  "area": "Bolivia",
+  "records": 19749
+ },
+ {
+  "area_code": "BOR",
+  "area": "Borneo",
+  "records": 15632
+ },
+ {
+  "area_code": "BOT",
+  "area": "Botswana",
+  "records": 4173
+ },
+ {
+  "area_code": "BZN",
+  "area": "Brazil North",
+  "records": 17294
+ },
+ {
+  "area_code": "BZE",
+  "area": "Brazil Northeast",
+  "records": 15128
+ },
+ {
+  "area_code": "BZS",
+  "area": "Brazil South",
+  "records": 11944
+ },
+ {
+  "area_code": "BZL",
+  "area": "Brazil Southeast",
+  "records": 22991
+ },
+ {
+  "area_code": "BZC",
+  "area": "Brazil West-Central",
+  "records": 13130
+ },
+ {
+  "area_code": "BRC",
+  "area": "British Columbia",
+  "records": 5020
+ },
+ {
+  "area_code": "BUL",
+  "area": "Bulgaria",
+  "records": 7318
+ },
+ {
+  "area_code": "BKN",
+  "area": "Burkina",
+  "records": 3201
+ },
+ {
+  "area_code": "BUR",
+  "area": "Burundi",
+  "records": 4706
+ },
+ {
+  "area_code": "BRY",
+  "area": "Buryatiya",
+  "records": 3261
+ },
+ {
+  "area_code": "CAB",
+  "area": "Cabinda",
+  "records": 1552
+ },
+ {
+  "area_code": "CAL",
+  "area": "California",
+  "records": 11643
+ },
+ {
+  "area_code": "CBD",
+  "area": "Cambodia",
+  "records": 6392
+ },
+ {
+  "area_code": "CMN",
+  "area": "Cameroon",
+  "records": 10514
+ },
+ {
+  "area_code": "CNY",
+  "area": "Canary Is.",
+  "records": 4211
+ },
+ {
+  "area_code": "CPP",
+  "area": "Cape Provinces",
+  "records": 21980
+ },
+ {
+  "area_code": "CVI",
+  "area": "Cape Verde",
+  "records": 1399
+ },
+ {
+  "area_code": "CPV",
+  "area": "Caprivi Strip",
+  "records": 1121
+ },
+ {
+  "area_code": "CRL",
+  "area": "Caroline Is.",
+  "records": 2628
+ },
+ {
+  "area_code": "CAY",
+  "area": "Cayman Is.",
+  "records": 1374
+ },
+ {
+  "area_code": "CAF",
+  "area": "Central African Republic",
+  "records": 5847
+ },
+ {
+  "area_code": "CPI",
+  "area": "Central American Pacific Is.",
+  "records": 467
+ },
+ {
+  "area_code": "RUC",
+  "area": "Central European Russia",
+  "records": 4237
+ },
+ {
+  "area_code": "CHA",
+  "area": "Chad",
+  "records": 3784
+ },
+ {
+  "area_code": "CGS",
+  "area": "Chagos Archipelago",
+  "records": 460
+ },
+ {
+  "area_code": "CTM",
+  "area": "Chatham Is.",
+  "records": 878
+ },
+ {
+  "area_code": "CLC",
+  "area": "Chile Central",
+  "records": 5013
+ },
+ {
+  "area_code": "CLN",
+  "area": "Chile North",
+  "records": 2819
+ },
+ {
+  "area_code": "CLS",
+  "area": "Chile South",
+  "records": 2547
+ },
+ {
+  "area_code": "CHN",
+  "area": "China North-Central",
+  "records": 8825
+ },
+ {
+  "area_code": "CHC",
+  "area": "China South-Central",
+  "records": 28265
+ },
+ {
+  "area_code": "CHS",
+  "area": "China Southeast",
+  "records": 17545
+ },
+ {
+  "area_code": "CTA",
+  "area": "Chita",
+  "records": 2563
+ },
+ {
+  "area_code": "XMS",
+  "area": "Christmas I.",
+  "records": 771
+ },
+ {
+  "area_code": "CKI",
+  "area": "Cocos (Keeling) Is.",
+  "records": 286
+ },
+ {
+  "area_code": "CLM",
+  "area": "Colombia",
+  "records": 31376
+ },
+ {
+  "area_code": "COL",
+  "area": "Colorado",
+  "records": 5347
+ },
+ {
+  "area_code": "COM",
+  "area": "Comoros",
+  "records": 2588
+ },
+ {
+  "area_code": "CON",
+  "area": "Congo",
+  "records": 6074
+ },
+ {
+  "area_code": "CNT",
+  "area": "Connecticut",
+  "records": 4071
+ },
+ {
+  "area_code": "COO",
+  "area": "Cook Is.",
+  "records": 1296
+ },
+ {
+  "area_code": "COR",
+  "area": "Corse",
+  "records": 4198
+ },
+ {
+  "area_code": "COS",
+  "area": "Costa Rica",
+  "records": 14624
+ },
+ {
+  "area_code": "CRZ",
+  "area": "Crozet Is.",
+  "records": 148
+ },
+ {
+  "area_code": "CUB",
+  "area": "Cuba",
+  "records": 9696
+ },
+ {
+  "area_code": "CYP",
+  "area": "Cyprus",
+  "records": 3112
+ },
+ {
+  "area_code": "CZE",
+  "area": "Czechia-Slovakia",
+  "records": 7517
+ },
+ {
+  "area_code": "ZAI",
+  "area": "DR Congo",
+  "records": 13947
+ },
+ {
+  "area_code": "DEL",
+  "area": "Delaware",
+  "records": 3315
+ },
+ {
+  "area_code": "DEN",
+  "area": "Denmark",
+  "records": 3761
+ },
+ {
+  "area_code": "DSV",
+  "area": "Desventurados Is.",
+  "records": 130
+ },
+ {
+  "area_code": "WDC",
+  "area": "District of Columbia",
+  "records": 2528
+ },
+ {
+  "area_code": "DJI",
+  "area": "Djibouti",
+  "records": 1487
+ },
+ {
+  "area_code": "DOM",
+  "area": "Dominican Republic",
+  "records": 6907
+ },
+ {
+  "area_code": "EAI",
+  "area": "East Aegean Is.",
+  "records": 3851
+ },
+ {
+  "area_code": "RUE",
+  "area": "East European Russia",
+  "records": 4454
+ },
+ {
+  "area_code": "EHM",
+  "area": "East Himalaya",
+  "records": 12365
+ },
+ {
+  "area_code": "EAS",
+  "area": "Easter Is.",
+  "records": 355
+ },
+ {
+  "area_code": "ECU",
+  "area": "Ecuador",
+  "records": 23272
+ },
+ {
+  "area_code": "EGY",
+  "area": "Egypt",
+  "records": 3126
+ },
+ {
+  "area_code": "ELS",
+  "area": "El Salvador",
+  "records": 6070
+ },
+ {
+  "area_code": "EQG",
+  "area": "Equatorial Guinea",
+  "records": 2580
+ },
+ {
+  "area_code": "ERI",
+  "area": "Eritrea",
+  "records": 3410
+ },
+ {
+  "area_code": "SWZ",
+  "area": "Eswatini",
+  "records": 4440
+ },
+ {
+  "area_code": "ETH",
+  "area": "Ethiopia",
+  "records": 8412
+ },
+ {
+  "area_code": "FAL",
+  "area": "Falkland Is.",
+  "records": 624
+ },
+ {
+  "area_code": "FIJ",
+  "area": "Fiji",
+  "records": 3418
+ },
+ {
+  "area_code": "FIN",
+  "area": "Finland",
+  "records": 4525
+ },
+ {
+  "area_code": "FLA",
+  "area": "Florida",
+  "records": 6747
+ },
+ {
+  "area_code": "FRA",
+  "area": "France",
+  "records": 12998
+ },
+ {
+  "area_code": "OFS",
+  "area": "Free State",
+  "records": 4515
+ },
+ {
+  "area_code": "FRG",
+  "area": "French Guiana",
+  "records": 7422
+ },
+ {
+  "area_code": "FOR",
+  "area": "Føroyar",
+  "records": 870
+ },
+ {
+  "area_code": "GAB",
+  "area": "Gabon",
+  "records": 7415
+ },
+ {
+  "area_code": "GAL",
+  "area": "Galápagos",
+  "records": 1566
+ },
+ {
+  "area_code": "GAM",
+  "area": "Gambia",
+  "records": 1749
+ },
+ {
+  "area_code": "GEO",
+  "area": "Georgia",
+  "records": 5667
+ },
+ {
+  "area_code": "GER",
+  "area": "Germany",
+  "records": 11716
+ },
+ {
+  "area_code": "GHA",
+  "area": "Ghana",
+  "records": 5228
+ },
+ {
+  "area_code": "GIL",
+  "area": "Gilbert Is.",
+  "records": 501
+ },
+ {
+  "area_code": "GRB",
+  "area": "Great Britain",
+  "records": 8000
+ },
+ {
+  "area_code": "GRC",
+  "area": "Greece",
+  "records": 9175
+ },
+ {
+  "area_code": "GNL",
+  "area": "Greenland",
+  "records": 1047
+ },
+ {
+  "area_code": "GUA",
+  "area": "Guatemala",
+  "records": 11730
+ },
+ {
+  "area_code": "GUI",
+  "area": "Guinea",
+  "records": 5893
+ },
+ {
+  "area_code": "GNB",
+  "area": "Guinea-Bissau",
+  "records": 2674
+ },
+ {
+  "area_code": "GST",
+  "area": "Gulf States",
+  "records": 1574
+ },
+ {
+  "area_code": "GGI",
+  "area": "Gulf of Guinea Is.",
+  "records": 3774
+ },
+ {
+  "area_code": "GUY",
+  "area": "Guyana",
+  "records": 9099
+ },
+ {
+  "area_code": "CHH",
+  "area": "Hainan",
+  "records": 5965
+ },
+ {
+  "area_code": "HAI",
+  "area": "Haiti",
+  "records": 6300
+ },
+ {
+  "area_code": "HAW",
+  "area": "Hawaii",
+  "records": 4268
+ },
+ {
+  "area_code": "HMD",
+  "area": "Heard-McDonald Is.",
+  "records": 23
+ },
+ {
+  "area_code": "HON",
+  "area": "Honduras",
+  "records": 9879
+ },
+ {
+  "area_code": "HBI",
+  "area": "Howland-Baker Is.",
+  "records": 36
+ },
+ {
+  "area_code": "HUN",
+  "area": "Hungary",
+  "records": 5069
+ },
+ {
+  "area_code": "ICE",
+  "area": "Iceland",
+  "records": 1384
+ },
+ {
+  "area_code": "IDA",
+  "area": "Idaho",
+  "records": 4846
+ },
+ {
+  "area_code": "ILL",
+  "area": "Illinois",
+  "records": 5246
+ },
+ {
+  "area_code": "IND",
+  "area": "India",
+  "records": 13210
+ },
+ {
+  "area_code": "INI",
+  "area": "Indiana",
+  "records": 4150
+ },
+ {
+  "area_code": "CHI",
+  "area": "Inner Mongolia",
+  "records": 4582
+ },
+ {
+  "area_code": "IOW",
+  "area": "Iowa",
+  "records": 3313
+ },
+ {
+  "area_code": "IRN",
+  "area": "Iran",
+  "records": 11673
+ },
+ {
+  "area_code": "IRQ",
+  "area": "Iraq",
+  "records": 5192
+ },
+ {
+  "area_code": "IRE",
+  "area": "Ireland",
+  "records": 3926
+ },
+ {
+  "area_code": "IRK",
+  "area": "Irkutsk",
+  "records": 2959
+ },
+ {
+  "area_code": "ITA",
+  "area": "Italy",
+  "records": 12146
+ },
+ {
+  "area_code": "IVO",
+  "area": "Ivory Coast",
+  "records": 5971
+ },
+ {
+  "area_code": "JAM",
+  "area": "Jamaica",
+  "records": 5573
+ },
+ {
+  "area_code": "JAP",
+  "area": "Japan",
+  "records": 9811
+ },
+ {
+  "area_code": "JAW",
+  "area": "Jawa",
+  "records": 9280
+ },
+ {
+  "area_code": "JNF",
+  "area": "Juan Fernández Is.",
+  "records": 845
+ },
+ {
+  "area_code": "KAM",
+  "area": "Kamchatka",
+  "records": 2106
+ },
+ {
+  "area_code": "KAN",
+  "area": "Kansas",
+  "records": 3593
+ },
+ {
+  "area_code": "KAZ",
+  "area": "Kazakhstan",
+  "records": 7590
+ },
+ {
+  "area_code": "KZN",
+  "area": "Kazan-retto",
+  "records": 488
+ },
+ {
+  "area_code": "KTY",
+  "area": "Kentucky",
+  "records": 4408
+ },
+ {
+  "area_code": "KEN",
+  "area": "Kenya",
+  "records": 10386
+ },
+ {
+  "area_code": "KEG",
+  "area": "Kerguelen",
+  "records": 187
+ },
+ {
+  "area_code": "KER",
+  "area": "Kermadec Is.",
+  "records": 440
+ },
+ {
+  "area_code": "KHA",
+  "area": "Khabarovsk",
+  "records": 3360
+ },
+ {
+  "area_code": "KGZ",
+  "area": "Kirgizstan",
+  "records": 5532
+ },
+ {
+  "area_code": "KOR",
+  "area": "Korea",
+  "records": 6186
+ },
+ {
+  "area_code": "KRA",
+  "area": "Krasnoyarsk",
+  "records": 3533
+ },
+ {
+  "area_code": "KRI",
+  "area": "Kriti",
+  "records": 3594
+ },
+ {
+  "area_code": "KRY",
+  "area": "Krym",
+  "records": 4248
+ },
+ {
+  "area_code": "KUR",
+  "area": "Kuril Is.",
+  "records": 2112
+ },
+ {
+  "area_code": "KUW",
+  "area": "Kuwait",
+  "records": 733
+ },
+ {
+  "area_code": "NAT",
+  "area": "KwaZulu-Natal",
+  "records": 8283
+ },
+ {
+  "area_code": "LAB",
+  "area": "Labrador",
+  "records": 1432
+ },
+ {
+  "area_code": "LDV",
+  "area": "Laccadive Is.",
+  "records": 511
+ },
+ {
+  "area_code": "LAO",
+  "area": "Laos",
+  "records": 8196
+ },
+ {
+  "area_code": "LBS",
+  "area": "Lebanon-Syria",
+  "records": 6551
+ },
+ {
+  "area_code": "LEE",
+  "area": "Leeward Is.",
+  "records": 4426
+ },
+ {
+  "area_code": "LES",
+  "area": "Lesotho",
+  "records": 2860
+ },
+ {
+  "area_code": "LSI",
+  "area": "Lesser Sunda Is.",
+  "records": 5371
+ },
+ {
+  "area_code": "LBR",
+  "area": "Liberia",
+  "records": 4337
+ },
+ {
+  "area_code": "LBY",
+  "area": "Libya",
+  "records": 3393
+ },
+ {
+  "area_code": "LIN",
+  "area": "Line Is.",
+  "records": 368
+ },
+ {
+  "area_code": "LOU",
+  "area": "Louisiana",
+  "records": 4867
+ },
+ {
+  "area_code": "MAQ",
+  "area": "Macquarie Is.",
+  "records": 102
+ },
+ {
+  "area_code": "MDG",
+  "area": "Madagascar",
+  "records": 15583
+ },
+ {
+  "area_code": "MDR",
+  "area": "Madeira",
+  "records": 2601
+ },
+ {
+  "area_code": "MAG",
+  "area": "Magadan",
+  "records": 2170
+ },
+ {
+  "area_code": "MAI",
+  "area": "Maine",
+  "records": 3689
+ },
+ {
+  "area_code": "MLW",
+  "area": "Malawi",
+  "records": 7496
+ },
+ {
+  "area_code": "MLY",
+  "area": "Malaya",
+  "records": 12810
+ },
+ {
+  "area_code": "MDV",
+  "area": "Maldives",
+  "records": 510
+ },
+ {
+  "area_code": "MLI",
+  "area": "Mali",
+  "records": 3223
+ },
+ {
+  "area_code": "MOL",
+  "area": "Maluku",
+  "records": 5190
+ },
+ {
+  "area_code": "CHM",
+  "area": "Manchuria",
+  "records": 4159
+ },
+ {
+  "area_code": "MAN",
+  "area": "Manitoba",
+  "records": 2826
+ },
+ {
+  "area_code": "MCS",
+  "area": "Marcus I.",
+  "records": 55
+ },
+ {
+  "area_code": "MRN",
+  "area": "Marianas",
+  "records": 1917
+ },
+ {
+  "area_code": "MPE",
+  "area": "Marion-Prince Edward Is.",
+  "records": 79
+ },
+ {
+  "area_code": "MRQ",
+  "area": "Marquesas",
+  "records": 1142
+ },
+ {
+  "area_code": "MRS",
+  "area": "Marshall Is.",
+  "records": 686
+ },
+ {
+  "area_code": "MRY",
+  "area": "Maryland",
+  "records": 5147
+ },
+ {
+  "area_code": "MAS",
+  "area": "Massachusetts",
+  "records": 4609
+ },
+ {
+  "area_code": "MTN",
+  "area": "Mauritania",
+  "records": 1943
+ },
+ {
+  "area_code": "MAU",
+  "area": "Mauritius",
+  "records": 3107
+ },
+ {
+  "area_code": "MXI",
+  "area": "Mexican Pacific Is.",
+  "records": 710
+ },
+ {
+  "area_code": "MXC",
+  "area": "Mexico Central",
+  "records": 10881
+ },
+ {
+  "area_code": "MXG",
+  "area": "Mexico Gulf",
+  "records": 11162
+ },
+ {
+  "area_code": "MXE",
+  "area": "Mexico Northeast",
+  "records": 15637
+ },
+ {
+  "area_code": "MXN",
+  "area": "Mexico Northwest",
+  "records": 10728
+ },
+ {
+  "area_code": "MXT",
+  "area": "Mexico Southeast",
+  "records": 12797
+ },
+ {
+  "area_code": "MXS",
+  "area": "Mexico Southwest",
+  "records": 18683
+ },
+ {
+  "area_code": "MIC",
+  "area": "Michigan",
+  "records": 4391
+ },
+ {
+  "area_code": "MIN",
+  "area": "Minnesota",
+  "records": 3795
+ },
+ {
+  "area_code": "MSI",
+  "area": "Mississippi",
+  "records": 4457
+ },
+ {
+  "area_code": "MSO",
+  "area": "Missouri",
+  "records": 4449
+ },
+ {
+  "area_code": "MON",
+  "area": "Mongolia",
+  "records": 4453
+ },
+ {
+  "area_code": "MNT",
+  "area": "Montana",
+  "records": 4471
+ },
+ {
+  "area_code": "MOR",
+  "area": "Morocco",
+  "records": 7558
+ },
+ {
+  "area_code": "MOZ",
+  "area": "Mozambique",
+  "records": 8915
+ },
+ {
+  "area_code": "MCI",
+  "area": "Mozambique Channel Is.",
+  "records": 204
+ },
+ {
+  "area_code": "MYA",
+  "area": "Myanmar",
+  "records": 16137
+ },
+ {
+  "area_code": "YUG",
+  "area": "NW. Balkan Pen.",
+  "records": 9887
+ },
+ {
+  "area_code": "NAM",
+  "area": "Namibia",
+  "records": 5848
+ },
+ {
+  "area_code": "NNS",
+  "area": "Nansei-shoto",
+  "records": 3522
+ },
+ {
+  "area_code": "NRU",
+  "area": "Nauru",
+  "records": 429
+ },
+ {
+  "area_code": "NEB",
+  "area": "Nebraska",
+  "records": 3068
+ },
+ {
+  "area_code": "NEP",
+  "area": "Nepal",
+  "records": 9875
+ },
+ {
+  "area_code": "NET",
+  "area": "Netherlands",
+  "records": 3866
+ },
+ {
+  "area_code": "NLA",
+  "area": "Netherlands Antilles",
+  "records": 1068
+ },
+ {
+  "area_code": "NEV",
+  "area": "Nevada",
+  "records": 5320
+ },
+ {
+  "area_code": "NBR",
+  "area": "New Brunswick",
+  "records": 2642
+ },
+ {
+  "area_code": "NWC",
+  "area": "New Caledonia",
+  "records": 5577
+ },
+ {
+  "area_code": "NWG",
+  "area": "New Guinea",
+  "records": 17294
+ },
+ {
+  "area_code": "NWH",
+  "area": "New Hampshire",
+  "records": 3374
+ },
+ {
+  "area_code": "NWJ",
+  "area": "New Jersey",
+  "records": 4501
+ },
+ {
+  "area_code": "NWM",
+  "area": "New Mexico",
+  "records": 6295
+ },
+ {
+  "area_code": "NSW",
+  "area": "New South Wales",
+  "records": 10093
+ },
+ {
+  "area_code": "NWY",
+  "area": "New York",
+  "records": 6107
+ },
+ {
+  "area_code": "NZN",
+  "area": "New Zealand North",
+  "records": 3943
+ },
+ {
+  "area_code": "NZS",
+  "area": "New Zealand South",
+  "records": 4040
+ },
+ {
+  "area_code": "NFL",
+  "area": "Newfoundland",
+  "records": 2373
+ },
+ {
+  "area_code": "NIC",
+  "area": "Nicaragua",
+  "records": 8655
+ },
+ {
+  "area_code": "NCB",
+  "area": "Nicobar Is.",
+  "records": 2519
+ },
+ {
+  "area_code": "NGR",
+  "area": "Niger",
+  "records": 1975
+ },
+ {
+  "area_code": "NGA",
+  "area": "Nigeria",
+  "records": 7482
+ },
+ {
+  "area_code": "NUE",
+  "area": "Niue",
+  "records": 859
+ },
+ {
+  "area_code": "NFK",
+  "area": "Norfolk Is.",
+  "records": 1358
+ },
+ {
+  "area_code": "NCA",
+  "area": "North Carolina",
+  "records": 5718
+ },
+ {
+  "area_code": "NCS",
+  "area": "North Caucasus",
+  "records": 6614
+ },
+ {
+  "area_code": "NDA",
+  "area": "North Dakota",
+  "records": 2464
+ },
+ {
+  "area_code": "RUN",
+  "area": "North European Russia",
+  "records": 3430
+ },
+ {
+  "area_code": "TVL",
+  "area": "Northern Provinces",
+  "records": 8799
+ },
+ {
+  "area_code": "NTA",
+  "area": "Northern Territory",
+  "records": 6267
+ },
+ {
+  "area_code": "RUW",
+  "area": "Northwest European Russia",
+  "records": 2968
+ },
+ {
+  "area_code": "NWT",
+  "area": "Northwest Territories",
+  "records": 1924
+ },
+ {
+  "area_code": "NOR",
+  "area": "Norway",
+  "records": 6186
+ },
+ {
+  "area_code": "NSC",
+  "area": "Nova Scotia",
+  "records": 2662
+ },
+ {
+  "area_code": "NUN",
+  "area": "Nunavut",
+  "records": 1084
+ },
+ {
+  "area_code": "OGA",
+  "area": "Ogasawara-shoto",
+  "records": 943
+ },
+ {
+  "area_code": "OHI",
+  "area": "Ohio",
+  "records": 4458
+ },
+ {
+  "area_code": "OKL",
+  "area": "Oklahoma",
+  "records": 4344
+ },
+ {
+  "area_code": "OMA",
+  "area": "Oman",
+  "records": 2450
+ },
+ {
+  "area_code": "ONT",
+  "area": "Ontario",
+  "records": 4848
+ },
+ {
+  "area_code": "ORE",
+  "area": "Oregon",
+  "records": 6767
+ },
+ {
+  "area_code": "PAK",
+  "area": "Pakistan",
+  "records": 7758
+ },
+ {
+  "area_code": "PAL",
+  "area": "Palestine",
+  "records": 4870
+ },
+ {
+  "area_code": "PAN",
+  "area": "Panamá",
+  "records": 13504
+ },
+ {
+  "area_code": "PAR",
+  "area": "Paraguay",
+  "records": 7746
+ },
+ {
+  "area_code": "PEN",
+  "area": "Pennsylvania",
+  "records": 5083
+ },
+ {
+  "area_code": "PER",
+  "area": "Peru",
+  "records": 26341
+ },
+ {
+  "area_code": "PHI",
+  "area": "Philippines",
+  "records": 13003
+ },
+ {
+  "area_code": "PHX",
+  "area": "Phoenix Is.",
+  "records": 144
+ },
+ {
+  "area_code": "PIT",
+  "area": "Pitcairn Is.",
+  "records": 408
+ },
+ {
+  "area_code": "POL",
+  "area": "Poland",
+  "records": 5650
+ },
+ {
+  "area_code": "POR",
+  "area": "Portugal",
+  "records": 5443
+ },
+ {
+  "area_code": "PRM",
+  "area": "Primorye",
+  "records": 4234
+ },
+ {
+  "area_code": "PEI",
+  "area": "Prince Edward I.",
+  "records": 1716
+ },
+ {
+  "area_code": "PUE",
+  "area": "Puerto Rico",
+  "records": 5150
+ },
+ {
+  "area_code": "CHQ",
+  "area": "Qinghai",
+  "records": 3432
+ },
+ {
+  "area_code": "QLD",
+  "area": "Queensland",
+  "records": 12911
+ },
+ {
+  "area_code": "QUE",
+  "area": "Québec",
+  "records": 4138
+ },
+ {
+  "area_code": "RHO",
+  "area": "Rhode I.",
+  "records": 3040
+ },
+ {
+  "area_code": "ROD",
+  "area": "Rodrigues",
+  "records": 815
+ },
+ {
+  "area_code": "ROM",
+  "area": "Romania",
+  "records": 6908
+ },
+ {
+  "area_code": "RWA",
+  "area": "Rwanda",
+  "records": 4600
+ },
+ {
+  "area_code": "REU",
+  "area": "Réunion",
+  "records": 2900
+ },
+ {
+  "area_code": "SAK",
+  "area": "Sakhalin",
+  "records": 2477
+ },
+ {
+  "area_code": "SAM",
+  "area": "Samoa",
+  "records": 1980
+ },
+ {
+  "area_code": "SCZ",
+  "area": "Santa Cruz Is.",
+  "records": 589
+ },
+ {
+  "area_code": "SAR",
+  "area": "Sardegna",
+  "records": 3969
+ },
+ {
+  "area_code": "SAS",
+  "area": "Saskatchewan",
+  "records": 2733
+ },
+ {
+  "area_code": "SAU",
+  "area": "Saudi Arabia",
+  "records": 3685
+ },
+ {
+  "area_code": "SEL",
+  "area": "Selvagens",
+  "records": 229
+ },
+ {
+  "area_code": "SEN",
+  "area": "Senegal",
+  "records": 3754
+ },
+ {
+  "area_code": "SEY",
+  "area": "Seychelles",
+  "records": 1346
+ },
+ {
+  "area_code": "SIC",
+  "area": "Sicilia",
+  "records": 4941
+ },
+ {
+  "area_code": "SIE",
+  "area": "Sierra Leone",
+  "records": 4482
+ },
+ {
+  "area_code": "SIN",
+  "area": "Sinai",
+  "records": 2243
+ },
+ {
+  "area_code": "SCI",
+  "area": "Society Is.",
+  "records": 1924
+ },
+ {
+  "area_code": "SOC",
+  "area": "Socotra",
+  "records": 1417
+ },
+ {
+  "area_code": "SOL",
+  "area": "Solomon Is.",
+  "records": 3708
+ },
+ {
+  "area_code": "SOM",
+  "area": "Somalia",
+  "records": 4853
+ },
+ {
+  "area_code": "SOA",
+  "area": "South Australia",
+  "records": 5882
+ },
+ {
+  "area_code": "SCA",
+  "area": "South Carolina",
+  "records": 5061
+ },
+ {
+  "area_code": "SCS",
+  "area": "South China Sea",
+  "records": 573
+ },
+ {
+  "area_code": "SDA",
+  "area": "South Dakota",
+  "records": 2975
+ },
+ {
+  "area_code": "RUS",
+  "area": "South European Russia",
+  "records": 4044
+ },
+ {
+  "area_code": "SGE",
+  "area": "South Georgia",
+  "records": 146
+ },
+ {
+  "area_code": "SSA",
+  "area": "South Sandwich Is.",
+  "records": 5
+ },
+ {
+  "area_code": "SWC",
+  "area": "Southwest Caribbean",
+  "records": 699
+ },
+ {
+  "area_code": "SPA",
+  "area": "Spain",
+  "records": 12857
+ },
+ {
+  "area_code": "SRL",
+  "area": "Sri Lanka",
+  "records": 6808
+ },
+ {
+  "area_code": "STH",
+  "area": "St.Helena",
+  "records": 813
+ },
+ {
+  "area_code": "SUD",
+  "area": "Sudan-South Sudan",
+  "records": 6714
+ },
+ {
+  "area_code": "SUL",
+  "area": "Sulawesi",
+  "records": 6967
+ },
+ {
+  "area_code": "SUM",
+  "area": "Sumatera",
+  "records": 10492
+ },
+ {
+  "area_code": "SUR",
+  "area": "Suriname",
+  "records": 6640
+ },
+ {
+  "area_code": "SVA",
+  "area": "Svalbard",
+  "records": 369
+ },
+ {
+  "area_code": "SWE",
+  "area": "Sweden",
+  "records": 6447
+ },
+ {
+  "area_code": "SWI",
+  "area": "Switzerland",
+  "records": 6913
+ },
+ {
+  "area_code": "TZK",
+  "area": "Tadzhikistan",
+  "records": 6315
+ },
+ {
+  "area_code": "TAI",
+  "area": "Taiwan",
+  "records": 8238
+ },
+ {
+  "area_code": "TAN",
+  "area": "Tanzania",
+  "records": 14891
+ },
+ {
+  "area_code": "TAS",
+  "area": "Tasmania",
+  "records": 4114
+ },
+ {
+  "area_code": "TEN",
+  "area": "Tennessee",
+  "records": 4761
+ },
+ {
+  "area_code": "TEX",
+  "area": "Texas",
+  "records": 8482
+ },
+ {
+  "area_code": "THA",
+  "area": "Thailand",
+  "records": 15756
+ },
+ {
+  "area_code": "CHT",
+  "area": "Tibet",
+  "records": 10327
+ },
+ {
+  "area_code": "TOG",
+  "area": "Togo",
+  "records": 3526
+ },
+ {
+  "area_code": "TOK",
+  "area": "Tokelau-Manihiki",
+  "records": 330
+ },
+ {
+  "area_code": "TON",
+  "area": "Tonga",
+  "records": 1393
+ },
+ {
+  "area_code": "TCS",
+  "area": "Transcaucasus",
+  "records": 8820
+ },
+ {
+  "area_code": "TRT",
+  "area": "Trinidad-Tobago",
+  "records": 5629
+ },
+ {
+  "area_code": "TDC",
+  "area": "Tristan da Cunha",
+  "records": 434
+ },
+ {
+  "area_code": "TUA",
+  "area": "Tuamotu",
+  "records": 755
+ },
+ {
+  "area_code": "TUB",
+  "area": "Tubuai Is.",
+  "records": 1142
+ },
+ {
+  "area_code": "TUN",
+  "area": "Tunisia",
+  "records": 4675
+ },
+ {
+  "area_code": "TKM",
+  "area": "Turkmenistan",
+  "records": 4191
+ },
+ {
+  "area_code": "TCI",
+  "area": "Turks-Caicos Is.",
+  "records": 841
+ },
+ {
+  "area_code": "TVA",
+  "area": "Tuva",
+  "records": 2806
+ },
+ {
+  "area_code": "TUV",
+  "area": "Tuvalu",
+  "records": 197
+ },
+ {
+  "area_code": "TUR",
+  "area": "Türkiye",
+  "records": 14871
+ },
+ {
+  "area_code": "TUE",
+  "area": "Türkiye-in-Europe",
+  "records": 4029
+ },
+ {
+  "area_code": "UGA",
+  "area": "Uganda",
+  "records": 7760
+ },
+ {
+  "area_code": "UKR",
+  "area": "Ukraine",
+  "records": 5983
+ },
+ {
+  "area_code": "URU",
+  "area": "Uruguay",
+  "records": 4609
+ },
+ {
+  "area_code": "UTA",
+  "area": "Utah",
+  "records": 5739
+ },
+ {
+  "area_code": "UZB",
+  "area": "Uzbekistan",
+  "records": 5952
+ },
+ {
+  "area_code": "VAN",
+  "area": "Vanuatu",
+  "records": 2774
+ },
+ {
+  "area_code": "VEN",
+  "area": "Venezuela",
+  "records": 21334
+ },
+ {
+  "area_code": "VNA",
+  "area": "Venezuelan Antilles",
+  "records": 1848
+ },
+ {
+  "area_code": "VER",
+  "area": "Vermont",
+  "records": 3885
+ },
+ {
+  "area_code": "VIC",
+  "area": "Victoria",
+  "records": 6118
+ },
+ {
+  "area_code": "VIE",
+  "area": "Vietnam",
+  "records": 17124
+ },
+ {
+  "area_code": "VRG",
+  "area": "Virginia",
+  "records": 5281
+ },
+ {
+  "area_code": "WAK",
+  "area": "Wake I.",
+  "records": 195
+ },
+ {
+  "area_code": "WAL",
+  "area": "Wallis-Futuna Is.",
+  "records": 816
+ },
+ {
+  "area_code": "WAS",
+  "area": "Washington",
+  "records": 5450
+ },
+ {
+  "area_code": "WHM",
+  "area": "West Himalaya",
+  "records": 9516
+ },
+ {
+  "area_code": "WSB",
+  "area": "West Siberia",
+  "records": 4219
+ },
+ {
+  "area_code": "WVA",
+  "area": "West Virginia",
+  "records": 3780
+ },
+ {
+  "area_code": "WAU",
+  "area": "Western Australia",
+  "records": 15163
+ },
+ {
+  "area_code": "WSA",
+  "area": "Western Sahara",
+  "records": 776
+ },
+ {
+  "area_code": "WIN",
+  "area": "Windward Is.",
+  "records": 4240
+ },
+ {
+  "area_code": "WIS",
+  "area": "Wisconsin",
+  "records": 4169
+ },
+ {
+  "area_code": "WYO",
+  "area": "Wyoming",
+  "records": 4348
+ },
+ {
+  "area_code": "CHX",
+  "area": "Xinjiang",
+  "records": 5065
+ },
+ {
+  "area_code": "YAK",
+  "area": "Yakutiya",
+  "records": 3012
+ },
+ {
+  "area_code": "YEM",
+  "area": "Yemen",
+  "records": 3634
+ },
+ {
+  "area_code": "YUK",
+  "area": "Yukon",
+  "records": 2084
+ },
+ {
+  "area_code": "ZAM",
+  "area": "Zambia",
+  "records": 9480
+ },
+ {
+  "area_code": "ZIM",
+  "area": "Zimbabwe",
+  "records": 8710
+ }
+]

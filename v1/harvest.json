@@ -1,0 +1,2534 @@
+[
+ {
+  "section": "foods",
+  "slug": "apples",
+  "label": "Heritage Apples",
+  "as_given": null,
+  "lookup": "Malus domestica",
+  "part": "fruit",
+  "kew_id": 2950597,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 2950597,
+   "name": "Malus domestica",
+   "authors": "(Suckow) Borkh.",
+   "family": "Rosaceae",
+   "rank": "Species",
+   "powo": "726282-1",
+   "native_range": "Afghanistan to C. Asia and Xinjiang",
+   "lifeform": "tree",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 171688,
+    "source": "sr",
+    "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)"
+   },
+   {
+    "fdc_id": 1750343,
+    "source": "foundation",
+    "description": "Apples, honeycrisp, with skin, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "asparagus",
+  "label": "Spring Asparagus",
+  "as_given": null,
+  "lookup": "Asparagus officinalis",
+  "part": "shoot",
+  "kew_id": 275197,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 275197,
+   "name": "Asparagus officinalis",
+   "authors": "L.",
+   "family": "Asparagaceae",
+   "rank": "Species",
+   "powo": "531229-1",
+   "native_range": "Europe to Mongolia",
+   "lifeform": "perennial",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 168389,
+    "source": "sr",
+    "description": "Asparagus, raw"
+   },
+   {
+    "fdc_id": 2710823,
+    "source": "foundation",
+    "description": "Asparagus, green, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "blueberries",
+  "label": "Blueberries",
+  "as_given": null,
+  "lookup": "Vaccinium",
+  "part": null,
+  "kew_id": 2459130,
+  "method": "editorial association / Genus",
+  "plant": {
+   "id": 2459130,
+   "name": "Vaccinium",
+   "authors": "L.",
+   "family": "Ericaceae",
+   "rank": "Genus",
+   "powo": "30000401-2",
+   "native_range": "Cosmopolitan",
+   "lifeform": null,
+   "climate": null
+  },
+  "foods": [
+   {
+    "fdc_id": 171711,
+    "source": "sr",
+    "description": "Blueberries, raw"
+   },
+   {
+    "fdc_id": 2346411,
+    "source": "foundation",
+    "description": "Blueberries, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "bone-broth",
+  "label": "Slow-Simmered Bone Broth",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [
+   {
+    "fdc_id": 172883,
+    "source": "sr",
+    "description": "Soup, stock, beef, home-prepared"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "carrots",
+  "label": "Storage Carrots",
+  "as_given": null,
+  "lookup": "Daucus carota",
+  "part": "root",
+  "kew_id": 2757936,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 2757936,
+   "name": "Daucus carota",
+   "authors": "L.",
+   "family": "Apiaceae",
+   "rank": "Species",
+   "powo": "841063-1",
+   "native_range": "Macaronesia to N. Africa and Ethiopia, Europe to S. China",
+   "lifeform": "biennial",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 170393,
+    "source": "sr",
+    "description": "Carrots, raw"
+   },
+   {
+    "fdc_id": 2258586,
+    "source": "foundation",
+    "description": "Carrots, mature, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "cucumbers",
+  "label": "Slicing Cucumbers",
+  "as_given": null,
+  "lookup": "Cucumis sativus",
+  "part": null,
+  "kew_id": 2747062,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 2747062,
+   "name": "Cucumis sativus",
+   "authors": "L.",
+   "family": "Cucurbitaceae",
+   "rank": "Species",
+   "powo": "292296-1",
+   "native_range": "Himalaya to China (Yunnan, Guizhou, Guangxi) and N. Thailand",
+   "lifeform": "annual",
+   "climate": "seasonally dry tropical"
+  },
+  "foods": [
+   {
+    "fdc_id": 168409,
+    "source": "sr",
+    "description": "Cucumber, with peel, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "cultured-butter",
+  "label": "Cultured Butter",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [
+   {
+    "fdc_id": 789828,
+    "source": "foundation",
+    "description": "Butter, stick, unsalted"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "einkorn-flour",
+  "label": "Einkorn Flour",
+  "as_given": null,
+  "lookup": "Triticum monococcum",
+  "part": null,
+  "kew_id": 448821,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 448821,
+   "name": "Triticum monococcum",
+   "authors": "L.",
+   "family": "Poaceae",
+   "rank": "Species",
+   "powo": "425811-1",
+   "native_range": "SE. Europe to Afghanistan",
+   "lifeform": "annual",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "figs",
+  "label": "Fresh Figs",
+  "as_given": null,
+  "lookup": "Ficus carica",
+  "part": "fruit",
+  "kew_id": 2809827,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 2809827,
+   "name": "Ficus carica",
+   "authors": "L.",
+   "family": "Moraceae",
+   "rank": "Species",
+   "powo": "852556-1",
+   "native_range": "E. Medit. to C. Asia and W. Himalaya",
+   "lifeform": "tree",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 173021,
+    "source": "sr",
+    "description": "Figs, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "garlic",
+  "label": "Hardneck Garlic",
+  "as_given": null,
+  "lookup": "Allium sativum",
+  "part": "bulb",
+  "kew_id": 296499,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 296499,
+   "name": "Allium sativum",
+   "authors": "L.",
+   "family": "Amaryllidaceae",
+   "rank": "Species",
+   "powo": "528796-1",
+   "native_range": "C. Asia to NE. Iran",
+   "lifeform": "bulbous geophyte",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 1104647,
+    "source": "foundation",
+    "description": "Garlic, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "grapes",
+  "label": "Table Grapes",
+  "as_given": null,
+  "lookup": "Vitis",
+  "part": "fruit",
+  "kew_id": 2456523,
+  "method": "editorial association / Genus",
+  "plant": {
+   "id": 2456523,
+   "name": "Vitis",
+   "authors": "L.",
+   "family": "Vitaceae",
+   "rank": "Genus",
+   "powo": "325876-2",
+   "native_range": "Temp. Northern Hemisphere to Trop. Mts.",
+   "lifeform": null,
+   "climate": null
+  },
+  "foods": [
+   {
+    "fdc_id": 174683,
+    "source": "sr",
+    "description": "Grapes, red or green (European type, such as Thompson seedless), raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "grass-fed-beef",
+  "label": "Grass-Fed Beef",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [
+   {
+    "fdc_id": 168608,
+    "source": "sr",
+    "description": "Beef, grass-fed, ground, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "heirloom-tomatoes",
+  "label": "Heirloom Tomatoes",
+  "as_given": null,
+  "lookup": "Solanum lycopersicum",
+  "part": null,
+  "kew_id": 2932342,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 2932342,
+   "name": "Solanum lycopersicum",
+   "authors": "L.",
+   "family": "Solanaceae",
+   "rank": "Species",
+   "powo": "316947-2",
+   "native_range": "as a cultigen from Peru",
+   "lifeform": "scrambling subshrub",
+   "climate": "wet tropical"
+  },
+  "foods": [
+   {
+    "fdc_id": 170457,
+    "source": "sr",
+    "description": "Tomatoes, red, ripe, raw, year round average"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "kefir",
+  "label": "Grass-Fed Kefir",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [
+   {
+    "fdc_id": 170904,
+    "source": "sr",
+    "description": "Kefir, lowfat, plain, LIFEWAY"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "leafy-greens",
+  "label": "Dark Leafy Greens",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [
+   {
+    "fdc_id": 1999633,
+    "source": "foundation",
+    "description": "Spinach, mature"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "lentils",
+  "label": "Sprouted Lentils",
+  "as_given": null,
+  "lookup": "Lens culinaris",
+  "part": "seed",
+  "kew_id": 2452859,
+  "method": "editorial association / Species / via synonym",
+  "plant": {
+   "id": 2452859,
+   "name": "Vicia lens",
+   "authors": "(L.) Coss. & Germ.",
+   "family": "Fabaceae",
+   "rank": "Species",
+   "powo": "524872-1",
+   "native_range": "W. Medit., Iraq to W. Himalaya",
+   "lifeform": "scrambling annual or perennial",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 168427,
+    "source": "sr",
+    "description": "Lentils, sprouted, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "mushrooms",
+  "label": "Wild Mushrooms",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [
+   {
+    "fdc_id": 1999627,
+    "source": "foundation",
+    "description": "Mushroom, oyster"
+   },
+   {
+    "fdc_id": 1999628,
+    "source": "foundation",
+    "description": "Mushrooms, shiitake"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "olives",
+  "label": "Cured Olives",
+  "as_given": null,
+  "lookup": "Olea europaea",
+  "part": "fruit",
+  "kew_id": 355112,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 355112,
+   "name": "Olea europaea",
+   "authors": "L.",
+   "family": "Oleaceae",
+   "rank": "Species",
+   "powo": "610675-1",
+   "native_range": "Africa, Medit. to SC. China",
+   "lifeform": "shrub or tree",
+   "climate": "subtropical"
+  },
+  "foods": [
+   {
+    "fdc_id": 169094,
+    "source": "sr",
+    "description": "Olives, ripe, canned (small-extra large)"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "onions",
+  "label": "Storage Onions",
+  "as_given": null,
+  "lookup": "Allium cepa",
+  "part": "bulb",
+  "kew_id": 295261,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 295261,
+   "name": "Allium cepa",
+   "authors": "L.",
+   "family": "Amaryllidaceae",
+   "rank": "Species",
+   "powo": "527795-1",
+   "native_range": "as a cultigen from C. Asia",
+   "lifeform": "bulbous geophyte",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 790646,
+    "source": "foundation",
+    "description": "Onions, yellow, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "pasture-eggs",
+  "label": "Pasture-Raised Eggs",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [
+   {
+    "fdc_id": 171287,
+    "source": "sr",
+    "description": "Egg, whole, raw, fresh"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "peaches",
+  "label": "Tree-Ripe Peaches",
+  "as_given": null,
+  "lookup": "Prunus persica",
+  "part": "fruit",
+  "kew_id": 2901279,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 2901279,
+   "name": "Prunus persica",
+   "authors": "(L.) Batsch",
+   "family": "Rosaceae",
+   "rank": "Species",
+   "powo": "1212858-2",
+   "native_range": "as a cultigen from NC. China",
+   "lifeform": "shrub or tree",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 169928,
+    "source": "sr",
+    "description": "Peaches, yellow, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "pork-lard",
+  "label": "Leaf Lard",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [
+   {
+    "fdc_id": 171401,
+    "source": "sr",
+    "description": "Lard"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "raw-cheese",
+  "label": "Raw Milk Cheese",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "raw-honey",
+  "label": "Raw Wildflower Honey",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [
+   {
+    "fdc_id": 169640,
+    "source": "sr",
+    "description": "Honey"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "raw-milk",
+  "label": "Raw Grass-Fed Milk",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "rhubarb",
+  "label": "Rhubarb",
+  "as_given": null,
+  "lookup": "Rheum",
+  "part": "petiole",
+  "kew_id": 2425630,
+  "method": "editorial association / Genus",
+  "plant": {
+   "id": 2425630,
+   "name": "Rheum",
+   "authors": "L.",
+   "family": "Polygonaceae",
+   "rank": "Genus",
+   "powo": "32581-1",
+   "native_range": "Bulgaria to Temp. Asia and N. Indo-China",
+   "lifeform": null,
+   "climate": null
+  },
+  "foods": [
+   {
+    "fdc_id": 167758,
+    "source": "sr",
+    "description": "Rhubarb, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "sauerkraut",
+  "label": "Live Sauerkraut",
+  "as_given": null,
+  "lookup": "Brassica oleracea",
+  "part": null,
+  "kew_id": 2682457,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 2682457,
+   "name": "Brassica oleracea",
+   "authors": "L.",
+   "family": "Brassicaceae",
+   "rank": "Species",
+   "powo": "279435-1",
+   "native_range": "Atlantic coasts of Great Britain, France and Spain",
+   "lifeform": "biennial or subshrub",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 169279,
+    "source": "sr",
+    "description": "Sauerkraut, canned, solids and liquids"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "sourdough-bread",
+  "label": "Real Sourdough Bread",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [
+   {
+    "fdc_id": 172675,
+    "source": "sr",
+    "description": "Bread, french or vienna (includes sourdough)"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "strawberries",
+  "label": "Strawberries",
+  "as_given": null,
+  "lookup": "Fragaria",
+  "part": null,
+  "kew_id": 2948599,
+  "method": "editorial association / Genus",
+  "plant": {
+   "id": 2948599,
+   "name": "Fragaria",
+   "authors": "L.",
+   "family": "Rosaceae",
+   "rank": "Genus",
+   "powo": "30014957-2",
+   "native_range": "Temp. Northern Hemisphere to Mexico, Hawaiian Is., S. South America",
+   "lifeform": null,
+   "climate": null
+  },
+  "foods": [
+   {
+    "fdc_id": 2346409,
+    "source": "foundation",
+    "description": "Strawberries, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "sweet-potatoes",
+  "label": "Sweet Potatoes",
+  "as_given": null,
+  "lookup": "Ipomoea batatas",
+  "part": "storage_root",
+  "kew_id": 480756,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 480756,
+   "name": "Ipomoea batatas",
+   "authors": "(L.) Lam.",
+   "family": "Convolvulaceae",
+   "rank": "Species",
+   "powo": "1101088-2",
+   "native_range": "Mexico to Venezuela and Ecuador",
+   "lifeform": "scrambling tuberous geophyte",
+   "climate": "seasonally dry tropical"
+  },
+  "foods": [
+   {
+    "fdc_id": 168482,
+    "source": "sr",
+    "description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "wild-salmon",
+  "label": "Wild Alaskan Salmon",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [
+   {
+    "fdc_id": 173691,
+    "source": "sr",
+    "description": "Fish, salmon, sockeye, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "foods",
+  "slug": "winter-squash",
+  "label": "Winter Squash",
+  "as_given": null,
+  "lookup": "Cucurbita",
+  "part": "fruit",
+  "kew_id": 2747095,
+  "method": "editorial association / Genus",
+  "plant": {
+   "id": 2747095,
+   "name": "Cucurbita",
+   "authors": "L.",
+   "family": "Cucurbitaceae",
+   "rank": "Genus",
+   "powo": "13252-1",
+   "native_range": "N. & C. America, W. & S. South America",
+   "lifeform": null,
+   "climate": null
+  },
+  "foods": [
+   {
+    "fdc_id": 2685570,
+    "source": "foundation",
+    "description": "Squash, winter, butternut, raw"
+   },
+   {
+    "fdc_id": 2685571,
+    "source": "foundation",
+    "description": "Squash, winter, acorn, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "calendula",
+  "label": "Calendula",
+  "as_given": "Calendula officinalis",
+  "lookup": "Calendula officinalis",
+  "part": null,
+  "kew_id": 2910167,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2910167,
+   "name": "Calendula officinalis",
+   "authors": "L.",
+   "family": "Asteraceae",
+   "rank": "Species",
+   "powo": "187894-1",
+   "native_range": "W. Medit.",
+   "lifeform": "annual or biennial",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "chamomile",
+  "label": "Chamomile",
+  "as_given": "Matricaria chamomilla",
+  "lookup": "Matricaria chamomilla",
+  "part": null,
+  "kew_id": 2906535,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2906535,
+   "name": "Matricaria chamomilla",
+   "authors": "L.",
+   "family": "Asteraceae",
+   "rank": "Species",
+   "powo": "154715-2",
+   "native_range": "Macaronesia, N. Africa, Temp. Eurasia to Indo-China",
+   "lifeform": "annual",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "dandelion",
+  "label": "Dandelion",
+  "as_given": "Taraxacum officinale",
+  "lookup": "Taraxacum officinale",
+  "part": null,
+  "kew_id": 2916959,
+  "method": "Via synonym to a section, not a narrow species determination",
+  "plant": {
+   "id": 2916959,
+   "name": "Taraxacum sect. Taraxacum",
+   "authors": "F.H.Wigg.",
+   "family": "Asteraceae",
+   "rank": "Species",
+   "powo": "254151-1",
+   "native_range": "Macaronesia, Europe to Siberia, NW. Africa",
+   "lifeform": "perennial",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 169226,
+    "source": "sr",
+    "description": "Dandelion greens, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "echinacea",
+  "label": "Echinacea",
+  "as_given": "Echinacea purpurea",
+  "lookup": "Echinacea purpurea",
+  "part": null,
+  "kew_id": 2910452,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2910452,
+   "name": "Echinacea purpurea",
+   "authors": "(L.) Moench",
+   "family": "Asteraceae",
+   "rank": "Species",
+   "powo": "1174497-2",
+   "native_range": "C. & E. U.S.A.",
+   "lifeform": "perennial",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "elderberry",
+  "label": "Elderberry",
+  "as_given": "Sambucus nigra",
+  "lookup": "Sambucus nigra",
+  "part": "fruit",
+  "kew_id": 2486519,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2486519,
+   "name": "Sambucus nigra",
+   "authors": "L.",
+   "family": "Viburnaceae",
+   "rank": "Species",
+   "powo": "30122169-2",
+   "native_range": "Azores, Europe to W. Iran",
+   "lifeform": "shrub or tree",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "elderflower",
+  "label": "Elderflower",
+  "as_given": "Sambucus nigra",
+  "lookup": "Sambucus nigra",
+  "part": "flower",
+  "kew_id": 2486519,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2486519,
+   "name": "Sambucus nigra",
+   "authors": "L.",
+   "family": "Viburnaceae",
+   "rank": "Species",
+   "powo": "30122169-2",
+   "native_range": "Azores, Europe to W. Iran",
+   "lifeform": "shrub or tree",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "ginger",
+  "label": "Ginger",
+  "as_given": "Zingiber officinale",
+  "lookup": "Zingiber officinale",
+  "part": "rhizome",
+  "kew_id": 273361,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 273361,
+   "name": "Zingiber officinale",
+   "authors": "Roscoe",
+   "family": "Zingiberaceae",
+   "rank": "Species",
+   "powo": "798372-1",
+   "native_range": "E. Himalaya to SC. China",
+   "lifeform": "perennial or rhizomatous geophyte",
+   "climate": "seasonally dry tropical"
+  },
+  "foods": [
+   {
+    "fdc_id": 169231,
+    "source": "sr",
+    "description": "Ginger root, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "holy-basil",
+  "label": "Holy Basil (Tulsi)",
+  "as_given": "Ocimum tenuiflorum",
+  "lookup": "Ocimum tenuiflorum",
+  "part": null,
+  "kew_id": 137105,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 137105,
+   "name": "Ocimum tenuiflorum",
+   "authors": "L.",
+   "family": "Lamiaceae",
+   "rank": "Species",
+   "powo": "453130-1",
+   "native_range": "Trop. & Subtrop. Asia to W. Pacific",
+   "lifeform": "perennial or subshrub",
+   "climate": "seasonally dry tropical"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "lavender",
+  "label": "Lavender",
+  "as_given": "Lavandula angustifolia",
+  "lookup": "Lavandula angustifolia",
+  "part": null,
+  "kew_id": 108971,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 108971,
+   "name": "Lavandula angustifolia",
+   "authors": "Mill.",
+   "family": "Lamiaceae",
+   "rank": "Species",
+   "powo": "449008-1",
+   "native_range": "NE. Spain to Italy",
+   "lifeform": "subshrub",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "lemon-balm",
+  "label": "Lemon Balm",
+  "as_given": "Melissa officinalis",
+  "lookup": "Melissa officinalis",
+  "part": null,
+  "kew_id": 124103,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 124103,
+   "name": "Melissa officinalis",
+   "authors": "L.",
+   "family": "Lamiaceae",
+   "rank": "Species",
+   "powo": "450084-1",
+   "native_range": "Medit. to C. Asia",
+   "lifeform": "perennial",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "lemon-verbena",
+  "label": "Lemon Verbena",
+  "as_given": "Aloysia citrodora",
+  "lookup": "Aloysia citrodora",
+  "part": null,
+  "kew_id": 6894,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 6894,
+   "name": "Aloysia citrodora",
+   "authors": "Paláu",
+   "family": "Verbenaceae",
+   "rank": "Species",
+   "powo": "1015994-1",
+   "native_range": "S. Bolivia to NW. Argentina",
+   "lifeform": "shrub",
+   "climate": "subtropical"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "marshmallow-root",
+  "label": "Marshmallow Root",
+  "as_given": "Althaea officinalis",
+  "lookup": "Althaea officinalis",
+  "part": "root",
+  "kew_id": 2631597,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2631597,
+   "name": "Althaea officinalis",
+   "authors": "L.",
+   "family": "Malvaceae",
+   "rank": "Species",
+   "powo": "558872-1",
+   "native_range": "Europe to C. Siberia and W. Pakistan, NW. Africa",
+   "lifeform": "perennial",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "mullein",
+  "label": "Mullein",
+  "as_given": "Verbascum thapsus",
+  "lookup": "Verbascum thapsus",
+  "part": null,
+  "kew_id": 2453334,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2453334,
+   "name": "Verbascum thapsus",
+   "authors": "L.",
+   "family": "Scrophulariaceae",
+   "rank": "Species",
+   "powo": "770183-1",
+   "native_range": "Azores, Europe to Siberia and Himalaya",
+   "lifeform": "biennial",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "nettle",
+  "label": "Stinging Nettle",
+  "as_given": "Urtica dioica",
+  "lookup": "Urtica dioica",
+  "part": null,
+  "kew_id": 2448560,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2448560,
+   "name": "Urtica dioica",
+   "authors": "L.",
+   "family": "Urticaceae",
+   "rank": "Species",
+   "powo": "260630-2",
+   "native_range": "Europe to Siberia and W. China, NW. Africa",
+   "lifeform": "perennial or rhizomatous geophyte",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "oregano",
+  "label": "Oregano",
+  "as_given": "Origanum vulgare",
+  "lookup": "Origanum vulgare",
+  "part": null,
+  "kew_id": 143954,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 143954,
+   "name": "Origanum vulgare",
+   "authors": "L.",
+   "family": "Lamiaceae",
+   "rank": "Species",
+   "powo": "453395-1",
+   "native_range": "Macaronesia to China",
+   "lifeform": "perennial",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 171328,
+    "source": "sr",
+    "description": "Spices, oregano, dried"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "peppermint",
+  "label": "Peppermint",
+  "as_given": "Mentha piperita",
+  "lookup": "Mentha × piperita",
+  "part": null,
+  "kew_id": 125188,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 125188,
+   "name": "Mentha × piperita",
+   "authors": "L.",
+   "family": "Lamiaceae",
+   "rank": "Species",
+   "powo": "450969-1",
+   "native_range": "Europe to C. Asia",
+   "lifeform": "perennial",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 173474,
+    "source": "sr",
+    "description": "Peppermint, fresh"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "plantain",
+  "label": "Plantain (Broadleaf)",
+  "as_given": "Plantago major",
+  "lookup": "Plantago major",
+  "part": null,
+  "kew_id": 2569743,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2569743,
+   "name": "Plantago major",
+   "authors": "L.",
+   "family": "Plantaginaceae",
+   "rank": "Species",
+   "powo": "321286-2",
+   "native_range": "Temp. Eurasia to Arabian Pen., Macaronesia, N. & S. Africa",
+   "lifeform": "annual or perennial",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "red-clover",
+  "label": "Red Clover",
+  "as_given": "Trifolium pratense",
+  "lookup": "Trifolium pratense",
+  "part": null,
+  "kew_id": 2440043,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2440043,
+   "name": "Trifolium pratense",
+   "authors": "L.",
+   "family": "Fabaceae",
+   "rank": "Species",
+   "powo": "523575-1",
+   "native_range": "Macaronesia, NW. Africa, Europe to Mongolia and Himalaya",
+   "lifeform": "perennial",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "rose",
+  "label": "Rose",
+  "as_given": "Rosa spp.",
+  "lookup": "Rosa",
+  "part": null,
+  "kew_id": 2964569,
+  "method": "Genus only, Rosa spp.",
+  "plant": {
+   "id": 2964569,
+   "name": "Rosa",
+   "authors": "L.",
+   "family": "Rosaceae",
+   "rank": "Genus",
+   "powo": "30002432-2",
+   "native_range": "Temp. & Subtrop. Northern Hemisphere",
+   "lifeform": null,
+   "climate": null
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "rosemary",
+  "label": "Rosemary",
+  "as_given": "Salvia rosmarinus",
+  "lookup": "Salvia rosmarinus",
+  "part": null,
+  "kew_id": 183733,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 183733,
+   "name": "Salvia rosmarinus",
+   "authors": "Spenn.",
+   "family": "Lamiaceae",
+   "rank": "Species",
+   "powo": "457138-1",
+   "native_range": "Medit.",
+   "lifeform": "shrub",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 173473,
+    "source": "sr",
+    "description": "Rosemary, fresh"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "sage",
+  "label": "Sage",
+  "as_given": "Salvia officinalis",
+  "lookup": "Salvia officinalis",
+  "part": null,
+  "kew_id": 183353,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 183353,
+   "name": "Salvia officinalis",
+   "authors": "L.",
+   "family": "Lamiaceae",
+   "rank": "Species",
+   "powo": "456833-1",
+   "native_range": "SW. Germany to S. Europe",
+   "lifeform": "subshrub",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 170935,
+    "source": "sr",
+    "description": "Spices, sage, ground"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "thyme",
+  "label": "Thyme",
+  "as_given": "Thymus vulgaris",
+  "lookup": "Thymus vulgaris",
+  "part": null,
+  "kew_id": 205645,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 205645,
+   "name": "Thymus vulgaris",
+   "authors": "L.",
+   "family": "Lamiaceae",
+   "rank": "Species",
+   "powo": "461765-1",
+   "native_range": "SW. Europe, SE. Italy",
+   "lifeform": "subshrub",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 173470,
+    "source": "sr",
+    "description": "Thyme, fresh"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "turmeric",
+  "label": "Turmeric",
+  "as_given": "Curcuma longa",
+  "lookup": "Curcuma longa",
+  "part": "rhizome",
+  "kew_id": 235249,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 235249,
+   "name": "Curcuma longa",
+   "authors": "L.",
+   "family": "Zingiberaceae",
+   "rank": "Species",
+   "powo": "796451-1",
+   "native_range": "as a cultigen from SW. India",
+   "lifeform": "rhizomatous geophyte",
+   "climate": "seasonally dry tropical"
+  },
+  "foods": [
+   {
+    "fdc_id": 172231,
+    "source": "sr",
+    "description": "Spices, turmeric, ground"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "herbs",
+  "slug": "yarrow",
+  "label": "Yarrow",
+  "as_given": "Achillea millefolium",
+  "lookup": "Achillea millefolium",
+  "part": null,
+  "kew_id": 2908230,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2908230,
+   "name": "Achillea millefolium",
+   "authors": "L.",
+   "family": "Asteraceae",
+   "rank": "Species",
+   "powo": "2294-2",
+   "native_range": "Greenland, Subarctic & Temp. Eurasia",
+   "lifeform": "perennial",
+   "climate": "temperate"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "aspartame",
+  "label": "Aspartame",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "azodicarbonamide",
+  "label": "Azodicarbonamide",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "bha-bht",
+  "label": "BHA / BHT",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "bvo",
+  "label": "Brominated Vegetable Oil",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "carrageenan",
+  "label": "Carrageenan",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "high-fructose-corn-syrup",
+  "label": "High-Fructose Corn Syrup",
+  "as_given": null,
+  "lookup": "Zea mays",
+  "part": null,
+  "kew_id": 450362,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 450362,
+   "name": "Zea mays",
+   "authors": "L.",
+   "family": "Poaceae",
+   "rank": "Species",
+   "powo": "426810-1",
+   "native_range": "C. & SW. Mexico to W. Guatemala",
+   "lifeform": "annual",
+   "climate": "seasonally dry tropical"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "msg",
+  "label": "Monosodium Glutamate",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "natural-flavors",
+  "label": "\"Natural Flavors\"",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "olestra",
+  "label": "Olestra",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "potassium-bromate",
+  "label": "Potassium Bromate",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "propylparaben",
+  "label": "Propylparaben",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "red-40",
+  "label": "Red 40",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "sodium-benzoate",
+  "label": "Sodium Benzoate",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "sodium-nitrite",
+  "label": "Sodium Nitrite",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "tbhq",
+  "label": "TBHQ",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "ingredients",
+  "slug": "titanium-dioxide",
+  "label": "Titanium Dioxide",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "almonds",
+  "label": "Almonds",
+  "as_given": "Prunus dulcis",
+  "lookup": "Prunus amygdalus",
+  "part": "seed",
+  "kew_id": 2917141,
+  "method": "POWO 729673-1, almond homonym resolved by author",
+  "plant": {
+   "id": 2917141,
+   "name": "Prunus amygdalus",
+   "authors": "Batsch",
+   "family": "Rosaceae",
+   "rank": "Species",
+   "powo": "60439867-2",
+   "native_range": "as a cultigen from Transcaucasus",
+   "lifeform": "tree",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 170567,
+    "source": "sr",
+    "description": "Nuts, almonds"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "brazil",
+  "label": "Brazil Nuts",
+  "as_given": "Bertholletia excelsa",
+  "lookup": "Bertholletia excelsa",
+  "part": "seed",
+  "kew_id": 313577,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 313577,
+   "name": "Bertholletia excelsa",
+   "authors": "Bonpl.",
+   "family": "Lecythidaceae",
+   "rank": "Species",
+   "powo": "591270-1",
+   "native_range": "S. Trop. America",
+   "lifeform": "tree",
+   "climate": "wet tropical"
+  },
+  "foods": [
+   {
+    "fdc_id": 170569,
+    "source": "sr",
+    "description": "Nuts, brazilnuts, dried, unblanched"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "cashew",
+  "label": "Cashews",
+  "as_given": "Anacardium occidentale",
+  "lookup": "Anacardium occidentale",
+  "part": "seed",
+  "kew_id": 2635912,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2635912,
+   "name": "Anacardium occidentale",
+   "authors": "L.",
+   "family": "Anacardiaceae",
+   "rank": "Species",
+   "powo": "319068-2",
+   "native_range": "Trinidad to S. Trop. America",
+   "lifeform": "tree",
+   "climate": "seasonally dry tropical"
+  },
+  "foods": [
+   {
+    "fdc_id": 170162,
+    "source": "sr",
+    "description": "Nuts, cashew nuts, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "chia",
+  "label": "Chia Seeds",
+  "as_given": "Salvia hispanica",
+  "lookup": "Salvia hispanica",
+  "part": "seed",
+  "kew_id": 182829,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 182829,
+   "name": "Salvia hispanica",
+   "authors": "L.",
+   "family": "Lamiaceae",
+   "rank": "Species",
+   "powo": "456385-1",
+   "native_range": "Mexico to Guatemala",
+   "lifeform": "annual",
+   "climate": "subtropical"
+  },
+  "foods": [
+   {
+    "fdc_id": 170554,
+    "source": "sr",
+    "description": "Seeds, chia seeds, dried"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "flax",
+  "label": "Flax Seeds",
+  "as_given": "Linum usitatissimum",
+  "lookup": "Linum usitatissimum",
+  "part": "seed",
+  "kew_id": 2353429,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2353429,
+   "name": "Linum usitatissimum",
+   "authors": "L.",
+   "family": "Linaceae",
+   "rank": "Species",
+   "powo": "544772-1",
+   "native_range": "Türkiye to Iran",
+   "lifeform": "annual",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 169414,
+    "source": "sr",
+    "description": "Seeds, flaxseed"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "hazelnut",
+  "label": "Hazelnuts (Filberts)",
+  "as_given": "Corylus avellana",
+  "lookup": "Corylus avellana",
+  "part": "seed",
+  "kew_id": 47841,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 47841,
+   "name": "Corylus avellana",
+   "authors": "L.",
+   "family": "Betulaceae",
+   "rank": "Species",
+   "powo": "295446-1",
+   "native_range": "Europe to Caucasus",
+   "lifeform": "shrub or tree",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 170581,
+    "source": "sr",
+    "description": "Nuts, hazelnuts or filberts"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "hemp",
+  "label": "Hemp Hearts",
+  "as_given": "Cannabis sativa",
+  "lookup": "Cannabis sativa",
+  "part": "seed",
+  "kew_id": 2696480,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2696480,
+   "name": "Cannabis sativa",
+   "authors": "L.",
+   "family": "Cannabaceae",
+   "rank": "Species",
+   "powo": "306087-2",
+   "native_range": "C. Asia to Xinjiang and Pakistan",
+   "lifeform": "annual",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 170148,
+    "source": "sr",
+    "description": "Seeds, hemp seed, hulled"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "lentils",
+  "label": "Lentils",
+  "as_given": "Lens culinaris",
+  "lookup": "Lens culinaris",
+  "part": "seed",
+  "kew_id": 2452859,
+  "method": "Harvest Latin name / Species / via synonym",
+  "plant": {
+   "id": 2452859,
+   "name": "Vicia lens",
+   "authors": "(L.) Coss. & Germ.",
+   "family": "Fabaceae",
+   "rank": "Species",
+   "powo": "524872-1",
+   "native_range": "W. Medit., Iraq to W. Himalaya",
+   "lifeform": "scrambling annual or perennial",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 172420,
+    "source": "sr",
+    "description": "Lentils, raw"
+   },
+   {
+    "fdc_id": 172421,
+    "source": "sr",
+    "description": "Lentils, mature seeds, cooked, boiled, without salt"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "macadamia",
+  "label": "Macadamia Nuts",
+  "as_given": "Macadamia integrifolia",
+  "lookup": "Macadamia integrifolia",
+  "part": "seed",
+  "kew_id": 2508863,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2508863,
+   "name": "Macadamia integrifolia",
+   "authors": "Maiden & Betche",
+   "family": "Proteaceae",
+   "rank": "Species",
+   "powo": "705192-1",
+   "native_range": "SE. Queensland to NE. New South Wales",
+   "lifeform": "tree",
+   "climate": "wet tropical"
+  },
+  "foods": [
+   {
+    "fdc_id": 170178,
+    "source": "sr",
+    "description": "Nuts, macadamia nuts, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "pecans",
+  "label": "Pecans",
+  "as_given": "Carya illinoinensis",
+  "lookup": "Carya illinoinensis",
+  "part": "seed",
+  "kew_id": 2701784,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2701784,
+   "name": "Carya illinoinensis",
+   "authors": "(Wangenh.) K.Koch",
+   "family": "Juglandaceae",
+   "rank": "Species",
+   "powo": "442167-1",
+   "native_range": "C. & EC. U.S.A. to Mexico",
+   "lifeform": "tree",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 170182,
+    "source": "sr",
+    "description": "Nuts, pecans"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "pistachio",
+  "label": "Pistachios",
+  "as_given": "Pistacia vera",
+  "lookup": "Pistacia vera",
+  "part": "seed",
+  "kew_id": 2407011,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2407011,
+   "name": "Pistacia vera",
+   "authors": "L.",
+   "family": "Anacardiaceae",
+   "rank": "Species",
+   "powo": "70280-1",
+   "native_range": "NE. Iran to C. Asia and Afghanistan",
+   "lifeform": "tree",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 170184,
+    "source": "sr",
+    "description": "Nuts, pistachio nuts, raw"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "poppy",
+  "label": "Poppy Seeds",
+  "as_given": "Papaver somniferum",
+  "lookup": "Papaver somniferum",
+  "part": "seed",
+  "kew_id": 2561497,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2561497,
+   "name": "Papaver somniferum",
+   "authors": "L.",
+   "family": "Papaveraceae",
+   "rank": "Species",
+   "powo": "673724-1",
+   "native_range": "Macaronesia, W. & C. Medit.",
+   "lifeform": "annual",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 171330,
+    "source": "sr",
+    "description": "Spices, poppy seed"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "pumpkin",
+  "label": "Pumpkin Seeds (Pepitas)",
+  "as_given": "Cucurbita pepo",
+  "lookup": "Cucurbita pepo",
+  "part": "seed",
+  "kew_id": 2747186,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2747186,
+   "name": "Cucurbita pepo",
+   "authors": "L.",
+   "family": "Cucurbitaceae",
+   "rank": "Species",
+   "powo": "292416-1",
+   "native_range": "as a cultigen from Mexico",
+   "lifeform": "annual",
+   "climate": "subtropical"
+  },
+  "foods": [
+   {
+    "fdc_id": 170556,
+    "source": "sr",
+    "description": "Seeds, pumpkin and squash seed kernels, dried"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "sesame",
+  "label": "Sesame Seeds",
+  "as_given": "Sesamum indicum",
+  "lookup": "Sesamum indicum",
+  "part": "seed",
+  "kew_id": 2588550,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2588550,
+   "name": "Sesamum indicum",
+   "authors": "L.",
+   "family": "Pedaliaceae",
+   "rank": "Species",
+   "powo": "675971-1",
+   "native_range": "Indian Subcontinent",
+   "lifeform": "annual",
+   "climate": "seasonally dry tropical"
+  },
+  "foods": [
+   {
+    "fdc_id": 170150,
+    "source": "sr",
+    "description": "Seeds, sesame seeds, whole, dried"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "sunflower",
+  "label": "Sunflower Seeds",
+  "as_given": "Helianthus annuus",
+  "lookup": "Helianthus annuus",
+  "part": "seed",
+  "kew_id": 2910966,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2910966,
+   "name": "Helianthus annuus",
+   "authors": "L.",
+   "family": "Asteraceae",
+   "rank": "Species",
+   "powo": "119003-2",
+   "native_range": "SW. U.S.A. to Mexico",
+   "lifeform": "annual",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 170562,
+    "source": "sr",
+    "description": "Seeds, sunflower seed kernels, dried"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "seeds-nuts",
+  "slug": "walnuts",
+  "label": "Walnuts",
+  "as_given": "Juglans regia",
+  "lookup": "Juglans regia",
+  "part": "seed",
+  "kew_id": 2331747,
+  "method": "Harvest Latin name / Species",
+  "plant": {
+   "id": 2331747,
+   "name": "Juglans regia",
+   "authors": "L.",
+   "family": "Juglandaceae",
+   "rank": "Species",
+   "powo": "442427-1",
+   "native_range": "NE. & E. Türkiye to Lebanon and W. Himalaya",
+   "lifeform": "tree",
+   "climate": "temperate"
+  },
+  "foods": [
+   {
+    "fdc_id": 170187,
+    "source": "sr",
+    "description": "Nuts, walnuts, english"
+   }
+  ],
+  "nutrients": []
+ },
+ {
+  "section": "supplements",
+  "slug": "ashwagandha",
+  "label": "Ashwagandha",
+  "as_given": null,
+  "lookup": "Withania somnifera",
+  "part": null,
+  "kew_id": 2465599,
+  "method": "editorial association / Species",
+  "plant": {
+   "id": 2465599,
+   "name": "Withania somnifera",
+   "authors": "(L.) Dunal",
+   "family": "Solanaceae",
+   "rank": "Species",
+   "powo": "821709-1",
+   "native_range": "S. Europe to C. China, Africa to Myanmar",
+   "lifeform": "subshrub or shrub",
+   "climate": "subtropical"
+  },
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "supplements",
+  "slug": "cod-liver-oil",
+  "label": "Cod Liver Oil",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "supplements",
+  "slug": "collagen-peptides",
+  "label": "Collagen Peptides",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "supplements",
+  "slug": "creatine-monohydrate",
+  "label": "Creatine Monohydrate",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "supplements",
+  "slug": "electrolytes",
+  "label": "Electrolytes",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "supplements",
+  "slug": "magnesium-glycinate",
+  "label": "Magnesium Glycinate",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "supplements",
+  "slug": "multivitamin",
+  "label": "Multivitamin",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "supplements",
+  "slug": "probiotics",
+  "label": "Probiotics",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "supplements",
+  "slug": "vitamin-d3-k2",
+  "label": "Vitamin D3 + K2",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "supplements",
+  "slug": "whey-protein",
+  "label": "Whey Protein",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": []
+ },
+ {
+  "section": "vitamins",
+  "slug": "b12",
+  "label": "Vitamin B12",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1178,
+    "name": "Vitamin B-12",
+    "unit": "UG"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "b6",
+  "label": "Vitamin B6",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1175,
+    "name": "Vitamin B-6",
+    "unit": "MG"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "calcium",
+  "label": "Calcium",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1087,
+    "name": "Calcium, Ca",
+    "unit": "MG"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "folate",
+  "label": "Folate",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1177,
+    "name": "Folate, total",
+    "unit": "UG"
+   },
+   {
+    "id": 1190,
+    "name": "Folate, DFE",
+    "unit": "UG"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "iodine",
+  "label": "Iodine",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1100,
+    "name": "Iodine, I",
+    "unit": "UG"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "iron",
+  "label": "Iron",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1089,
+    "name": "Iron, Fe",
+    "unit": "MG"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "magnesium",
+  "label": "Magnesium",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1090,
+    "name": "Magnesium, Mg",
+    "unit": "MG"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "omega-3",
+  "label": "Omega-3 (EPA/DHA)",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1272,
+    "name": "PUFA 22:6 n-3 (DHA)",
+    "unit": "G"
+   },
+   {
+    "id": 1278,
+    "name": "PUFA 20:5 n-3 (EPA)",
+    "unit": "G"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "potassium",
+  "label": "Potassium",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1092,
+    "name": "Potassium, K",
+    "unit": "MG"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "selenium",
+  "label": "Selenium",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1103,
+    "name": "Selenium, Se",
+    "unit": "UG"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "vitamin-a",
+  "label": "Vitamin A",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1106,
+    "name": "Vitamin A, RAE",
+    "unit": "UG"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "vitamin-c",
+  "label": "Vitamin C",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1162,
+    "name": "Vitamin C, total ascorbic acid",
+    "unit": "MG"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "vitamin-d3",
+  "label": "Vitamin D3",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1112,
+    "name": "Vitamin D3 (cholecalciferol)",
+    "unit": "UG"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "vitamin-k2",
+  "label": "Vitamin K2",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1183,
+    "name": "Vitamin K (Menaquinone-4)",
+    "unit": "UG"
+   }
+  ]
+ },
+ {
+  "section": "vitamins",
+  "slug": "zinc",
+  "label": "Zinc",
+  "as_given": null,
+  "lookup": null,
+  "part": null,
+  "kew_id": null,
+  "method": null,
+  "plant": null,
+  "foods": [],
+  "nutrients": [
+   {
+    "id": 1095,
+    "name": "Zinc, Zn",
+    "unit": "MG"
+   }
+  ]
+ }
+]
