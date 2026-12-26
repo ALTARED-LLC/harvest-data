@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <meta
+    name="description"
+    content="Explore plant names, US county distributions, growing conditions and USDA foods. Free downloads and a public API from ALTARED."
+  /><title>Harvest Data · Free API</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f9f7ef;
+      color: #183b30;
+      font:
+        16px/1.55 system-ui,
+        sans-serif;
+    }
+    header {
+      background: #103c31;
+      color: #fff9e2;
+      padding: 16px 0;
+      border-bottom: 4px solid #b99754;
+    }
+    header a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .wrap {
+      max-width: 1080px;
+      width: 91%;
+      margin: auto;
+    }
+    .line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    small,
+    label,
+    nav,
+    footer {
+      font: 600 12px/1.6 system-ui;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+    small,
+    label {
+      color: #546954;
+    }
+    header small {
+      color: #e6d7a8;
+    }
+    .logo {
+      font:
+        30px Georgia,
+        serif;
+    }
+    svg {
+      vertical-align: middle;
+      margin-right: 9px;
+    }
+    h1,
+    h2,
+    h3 {
+      font:
+        normal clamp(35px, 5vw, 61px)/1.1 Georgia,
+        serif;
+      letter-spacing: -0.035em;
+      margin: 15px 0;
+      overflow-wrap: anywhere;
+    }
+    h2 {
+      font-size: 32px;
+    }
+    h3 {
+      font-size: 24px;
+      letter-spacing: -0.01em;
+    }
+    p {
+      max-width: 78ch;
+      margin: 8px 0 16px;
+    }
+    a {
+      color: #17573e;
+      text-underline-offset: 3px;
+    }
+    a:hover {
+      color: #99621e;
+    }
+    header a:hover {
+      color: #e6d7a8;
+    }
+    main {
+      padding: 38px 0;
+    }
+    form {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+    form input {
+      flex: 1;
+      min-width: 155px;
+    }
+    button,
+    select,
+    input {
+      font: inherit;
+      background: #fffefa;
+      color: inherit;
+      padding: 13px 16px;
+      border: 1px solid #c2c9b6;
+      border-radius: 7px;
+      max-width: 100%;
+    }
+    button {
+      background: #164e38;
+      border: 1px solid #164e38;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #286649;
+    }
+    #region {
+      align-items: end;
+    }
+    #region input,
+    #region select {
+      font: 15px system-ui;
+      color: #173a30;
+      letter-spacing: normal;
+      text-transform: none;
+    }
+    #region label {
+      flex: 1;
+    }
+    #region input {
+      min-width: 0;
+      width: 100%;
+    }
+    #filters summary {
+      color: #26543e;
+      font-weight: 500;
+    }
+    #suggestions {
+      font-size: 14px;
+      color: #506551;
+      margin: 10px 0 28px;
+    }
+    #suggestions a {
+      margin: 0 7px;
+    }
+    section {
+      border-top: 1px solid #c8c9b7;
+      padding-top: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+      gap: 14px;
+      margin: 20px 0;
+    }
+    .card {
+      display: block;
+      padding: 22px;
+      background: #fffef9;
+      border: 1px solid #d9d9c8;
+      border-radius: 10px;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+    .card:hover {
+      border-color: #719979;
+    }
+    .card span,
+    .result span {
+      display: block;
+      font-size: 14px;
+      color: #536855;
+    }
+    .card b {
+      font: normal 32px Georgia;
+      display: block;
+      margin: 14px 0 5px;
+    }
+    .result {
+      display: block;
+      padding: 14px 5px;
+      border-bottom: 1px solid #daddce;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+      font: 22px Georgia;
+    }
+    .result:hover {
+      background: #f4f0e3;
+    }
+    .result span {
+      font: 14px/1.5 system-ui;
+      margin-top: 4px;
+    }
+    #content {
+      min-height: 240px;
+    }
+    pre {
+      background: #efeee5;
+      padding: 18px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    summary {
+      cursor: pointer;
+    }
+    details {
+      margin: 20px 0;
+    }
+    footer {
+      border-top: 1px solid #cdcfbd;
+      padding: 15px 0 30px;
+      color: #536855;
+      font-size: 11px;
+    }
+    footer p {
+      font: 13px/1.6 system-ui;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 15px;
+    }
+    td,
+    th {
+      padding: 8px;
+      text-align: left;
+      border-bottom: 1px solid #dadccd;
+      overflow-wrap: anywhere;
+    }
+    th {
+      min-width: 110px;
+    }
+    td:last-child {
+      text-align: right;
+    }
+    @media (max-width: 620px) {
+      .logo {
+        font-size: 24px;
+      }
+      main {
+        padding-top: 22px;
+      }
+      header small {
+        display: none;
+      }
+      select {
+        width: 100%;
+      }
+      input,
+      select,
+      button {
+        padding: 11px;
+      }
+      nav {
+        font-size: 11px;
+      }
+      .wrap {
+        width: 90%;
+      }
+      .grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+      }
+      .card {
+        padding: 12px;
+      }
+      .card b {
+        font-size: 23px;
+      }
+      .card small {
+        letter-spacing: 0.025em;
+        font-size: 10px;
+      }
+      #suggestions a {
+        margin: 0 4px;
+      }
+      td,
+      th {
+        font-size: 13px;
+      }
+    }
+  </style>
+  <header>
+    <div class="wrap line">
+      <a class="logo" href="./#"
+        ><svg
+          width="32"
+          height="36"
+          viewBox="0 0 40 44"
+          aria-hidden="true"
+          fill="none"
+          stroke="#e5cf88"
+          stroke-width="1.8"
+        >
+          <path
+            d="M9 41Q18 24 27 8M17 27Q-1 22 5 6Q18 13 17 27ZM20 22Q17 4 36 3Q33 20 20 22ZM13 34Q24 20 36 24Q28 37 13 34Z"
+          /></svg
+        >Harvest Data</a
+      ><small>ALTARED / Reference library</small>
+      <nav>
+        <a href="./#harvest">Catalog</a>　<a href="./#sources">Sources</a>　<a
+          href="https://altared-llc.github.io/harvest-data/api.html"
+          >Free API ↗</a
+        >
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <small>Developer guide · version 1</small>
+    <h1>Harvest Data API</h1>
+    <p>
+      Use the same public records as the <a href="./">field guide</a>. No
+      account, API key or subscription required. Use the
+      <a href="https://github.com/ALTARED-LLC/harvest-data/releases/latest"
+        >SQLite download</a
+      >
+      for bulk research or a local mirror.
+    </p>
+    <pre>https://harvest.altared.org/api/public/v1/</pre>
+    <h2>Try a request</h2>
+    <p>
+      Choose an example to see the live response. Each link also opens as plain
+      JSON.
+    </p>
+    <select id="sample" aria-label="Example query"></select>
+    <button id="run">Run request</button>
+    <p><a id="link" href="#">Open JSON</a></p>
+    <pre
+      id="example"
+      style="max-height: 19rem; overflow: auto"
+      aria-live="polite"
+    >
+Select a request above.</pre>
+    <h2>Query guide</h2>
+    <p>
+      All routes use HTTPS GET. For paged results, use limit from 1 to 100 and
+      offset from zero. Follow data.next_offset until null. The envelope
+      includes the release and a source path. Cross-origin reads are enabled.
+      Preserve source credit when displaying results.
+    </p>
+    <a class="result" href="https://harvest.altared.org/api/public/v1/stats"
+      >Statistics<span>stats</span></a
+    ><a class="result" href="https://harvest.altared.org/api/public/v1/sources"
+      >Source credits and versions<span>sources</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/names?q=Echinacea&amp;status=Accepted&amp;rank=Species"
+      >Find a scientific name<span
+        >names?q=Echinacea&amp;status=Accepted&amp;rank=Species</span
+      ></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/names?rank=Species&amp;status=Accepted"
+      >Browse accepted species<span
+        >names?rank=Species&amp;status=Accepted</span
+      ></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/common?q=purple%20coneflower"
+      >Find a common name<span>common?q=purple%20coneflower</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/names/2616329"
+      >Red maple profile<span>names/2616329</span></a
+    ><a class="result" href="https://harvest.altared.org/api/public/v1/areas"
+      >Botanical areas<span>areas</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/names?area=TEX&amp;origin=native&amp;status=Accepted"
+      >Texas natives<span
+        >names?area=TEX&amp;origin=native&amp;status=Accepted</span
+      ></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/names/2616329/areas"
+      >Reported range<span>names/2616329/areas</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/names/2616329/synonyms"
+      >Synonyms<span>names/2616329/synonyms</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/names/2616329/related"
+      >Same genus<span>names/2616329/related</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/usda/ECPU"
+      >USDA checklist<span>usda/ECPU</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/regional/ECPU"
+      >Purple coneflower<span>regional/ECPU</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/regional/ECPU/counties"
+      >County distribution<span>regional/ECPU/counties</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/regional?state=OH&amp;nativity=Native&amp;color=Purple&amp;habit=Forb%2Fherb"
+      >Ohio native purple forbs<span
+        >regional?state=OH&amp;nativity=Native&amp;color=Purple&amp;habit=Forb%2Fherb</span
+      ></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/regional?county=48453&amp;nativity=Native&amp;habit=Tree"
+      >Travis County native trees<span
+        >regional?county=48453&amp;nativity=Native&amp;habit=Tree</span
+      ></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/counties/48453"
+      >County profile<span>counties/48453</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/counties?q=Travis&amp;state=TX"
+      >Find a county<span>counties?q=Travis&amp;state=TX</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/zip/78701"
+      >ZIP and hardiness<span>zip/78701</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/foods?q=almonds"
+      >Food lookup<span>foods?q=almonds</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/foods/170567?grams=28"
+      >28 grams of almonds<span>foods/170567?grams=28</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/nutrients?q=protein"
+      >Nutrient definitions<span>nutrients?q=protein</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/foods?nutrient=1090"
+      >Foods by nutrient<span>foods?nutrient=1090</span></a
+    ><a
+      class="result"
+      href="https://harvest.altared.org/api/public/v1/harvest/herbs/elderflower"
+      >Harvest botanical link<span>harvest/herbs/elderflower</span></a
+    ><a class="result" href="https://harvest.altared.org/api/public/v1/harvest"
+      >Harvest catalog<span>harvest</span></a
+    >
+    <h2>Filters and limits</h2>
+    <p>
+      Scientific name searches accept a prefix in q, rank and status.
+      Alternatively select area and optional origin (native or introduced). Use
+      a more specific prefix if a filtered search spans too many files. Common
+      names use prefix matching. Food searches use a substring and optional
+      source (sr or foundation). The grams parameter takes whole grams from 1 to
+      10,000. Original nutrient amounts remain per 100 g. Missing amounts stay
+      null.
+    </p>
+    <p>
+      Regional search accepts state or a five-digit county FIPS, nativity
+      (Native, Introduced, Both), habit, color, bloom, drought, shade, ph and
+      min_f. Use listing (Invasive, Noxious, Legal) with locality to check
+      listing records. Occurrence and listing locality are separate. Only 2,011
+      regional taxa have detailed growing traits. A seasonal bloom period does
+      not specify a month. Connecticut lacks county plant observations here.
+    </p>
+    <p>
+      Expect 400 for invalid filter combinations, 404 for unrecognized records
+      and 503 if the data host is unavailable. Cache results, retry temporary
+      failures with backoff and use the download for large analyses. Hosting
+      limits apply. Use a release identifier with every source key.
+    </p>
+    <p>
+      Records cannot establish edibility, safety, current presence or climate
+      suitability. Read <a href="./#sources">sources and terms</a> before
+      reusing data. Botanical records adapted from Royal Botanic Gardens, Kew
+      WCVP v16 under
+      <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. US
+      sources include USDA PLANTS via GBIF and Rootfast and USDA FoodData
+      Central.
+    </p>
+  </main>
+  <script>
+    const menu = document.querySelector("#sample"),
+      box = document.querySelector("#example"),
+      link = document.querySelector("#link"),
+      run = document.querySelector("#run");
+    for (const a of document.querySelectorAll("a.result"))
+      menu.add(new Option(a.firstChild.textContent, a.href));
+    menu.onchange = () => {
+      link.href = menu.value;
+      box.textContent = "GET " + menu.value;
+    };
+    menu.onchange();
+    run.onclick = async () => {
+      run.disabled = true;
+      menu.disabled = true;
+      box.textContent = "Loading…";
+      try {
+        let r = await fetch(menu.value);
+        box.textContent = JSON.stringify(await r.json(), null, 2);
+      } catch {
+        box.textContent =
+          "Request unavailable. Try the JSON link or return shortly.";
+      } finally {
+        run.disabled = false;
+        menu.disabled = false;
+      }
+    };
+  </script>
+</html>

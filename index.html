@@ -1,1 +1,905 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Harvest Data</title><body style="background:#f9f7ef;color:#123d31;margin:8% auto;max-width:48rem;padding:1rem;font:18px/1.6 system-ui"><b>ALTARED · Public reference library</b><h1 style="font:60px Georgia">Harvest Data</h1><p>365,813 accepted plant species worldwide. 2,501,631 county records. 8,217 foods.</p><p><a href="v1/stats.json">Coverage JSON</a> · <a href="v1/sources.json">Sources and attribution</a> · <a href="https://github.com/ALTARED-LLC/harvest-data/releases">Database downloads</a></p><p>Adapted from Royal Botanic Gardens, Kew, WCVP v16 (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>), USDA PLANTS via GBIF and Rootfast, and USDA FoodData Central.</p></body></html>
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <meta
+    name="description"
+    content="Explore plant names, US county distributions, growing conditions and USDA foods. Free downloads and a public API from ALTARED."
+  /><title>Harvest Data · Field guide</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f9f7ef;
+      color: #183b30;
+      font:
+        16px/1.55 system-ui,
+        sans-serif;
+    }
+    header {
+      background: #103c31;
+      color: #fff9e2;
+      padding: 16px 0;
+      border-bottom: 4px solid #b99754;
+    }
+    header a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .wrap {
+      max-width: 1080px;
+      width: 91%;
+      margin: auto;
+    }
+    .line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    small,
+    label,
+    nav,
+    footer {
+      font: 600 12px/1.6 system-ui;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+    small,
+    label {
+      color: #546954;
+    }
+    header small {
+      color: #e6d7a8;
+    }
+    .logo {
+      font:
+        30px Georgia,
+        serif;
+    }
+    svg {
+      vertical-align: middle;
+      margin-right: 9px;
+    }
+    h1,
+    h2,
+    h3 {
+      font:
+        normal clamp(35px, 5vw, 61px)/1.1 Georgia,
+        serif;
+      letter-spacing: -0.035em;
+      margin: 15px 0;
+      overflow-wrap: anywhere;
+    }
+    h2 {
+      font-size: 32px;
+    }
+    h3 {
+      font-size: 24px;
+      letter-spacing: -0.01em;
+    }
+    p {
+      max-width: 78ch;
+      margin: 8px 0 16px;
+    }
+    a {
+      color: #17573e;
+      text-underline-offset: 3px;
+    }
+    a:hover {
+      color: #99621e;
+    }
+    header a:hover {
+      color: #e6d7a8;
+    }
+    main {
+      padding: 38px 0;
+    }
+    form {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+    form input {
+      flex: 1;
+      min-width: 155px;
+    }
+    button,
+    select,
+    input {
+      font: inherit;
+      background: #fffefa;
+      color: inherit;
+      padding: 13px 16px;
+      border: 1px solid #c2c9b6;
+      border-radius: 7px;
+      max-width: 100%;
+    }
+    button {
+      background: #164e38;
+      border: 1px solid #164e38;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #286649;
+    }
+    #region {
+      align-items: end;
+    }
+    #region input,
+    #region select {
+      font: 15px system-ui;
+      color: #173a30;
+      letter-spacing: normal;
+      text-transform: none;
+    }
+    #region label {
+      flex: 1;
+    }
+    #region input {
+      min-width: 0;
+      width: 100%;
+    }
+    #filters summary {
+      color: #26543e;
+      font-weight: 500;
+    }
+    #suggestions {
+      font-size: 14px;
+      color: #506551;
+      margin: 10px 0 28px;
+    }
+    #suggestions a {
+      margin: 0 7px;
+    }
+    section {
+      border-top: 1px solid #c8c9b7;
+      padding-top: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+      gap: 14px;
+      margin: 20px 0;
+    }
+    .card {
+      display: block;
+      padding: 22px;
+      background: #fffef9;
+      border: 1px solid #d9d9c8;
+      border-radius: 10px;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+    .card:hover {
+      border-color: #719979;
+    }
+    .card span,
+    .result span {
+      display: block;
+      font-size: 14px;
+      color: #536855;
+    }
+    .card b {
+      font: normal 32px Georgia;
+      display: block;
+      margin: 14px 0 5px;
+    }
+    .result {
+      display: block;
+      padding: 14px 5px;
+      border-bottom: 1px solid #daddce;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+      font: 22px Georgia;
+    }
+    .result:hover {
+      background: #f4f0e3;
+    }
+    .result span {
+      font: 14px/1.5 system-ui;
+      margin-top: 4px;
+    }
+    #content {
+      min-height: 240px;
+    }
+    pre {
+      background: #efeee5;
+      padding: 18px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    summary {
+      cursor: pointer;
+    }
+    details {
+      margin: 20px 0;
+    }
+    footer {
+      border-top: 1px solid #cdcfbd;
+      padding: 15px 0 30px;
+      color: #536855;
+      font-size: 11px;
+    }
+    footer p {
+      font: 13px/1.6 system-ui;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 15px;
+    }
+    td,
+    th {
+      padding: 8px;
+      text-align: left;
+      border-bottom: 1px solid #dadccd;
+      overflow-wrap: anywhere;
+    }
+    th {
+      min-width: 110px;
+    }
+    td:last-child {
+      text-align: right;
+    }
+    @media (max-width: 620px) {
+      .logo {
+        font-size: 24px;
+      }
+      main {
+        padding-top: 22px;
+      }
+      header small {
+        display: none;
+      }
+      select {
+        width: 100%;
+      }
+      input,
+      select,
+      button {
+        padding: 11px;
+      }
+      nav {
+        font-size: 11px;
+      }
+      .wrap {
+        width: 90%;
+      }
+      .grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+      }
+      .card {
+        padding: 12px;
+      }
+      .card b {
+        font-size: 23px;
+      }
+      .card small {
+        letter-spacing: 0.025em;
+        font-size: 10px;
+      }
+      #suggestions a {
+        margin: 0 4px;
+      }
+      td,
+      th {
+        font-size: 13px;
+      }
+    }
+  </style>
+  <header>
+    <div class="wrap line">
+      <a class="logo" href="#"
+        ><svg
+          width="32"
+          height="36"
+          viewBox="0 0 40 44"
+          aria-hidden="true"
+          fill="none"
+          stroke="#e5cf88"
+          stroke-width="1.8"
+        >
+          <path
+            d="M9 41Q18 24 27 8M17 27Q-1 22 5 6Q18 13 17 27ZM20 22Q17 4 36 3Q33 20 20 22ZM13 34Q24 20 36 24Q28 37 13 34Z"
+          /></svg
+        >Harvest Data</a
+      ><small>ALTARED / Reference library</small>
+      <nav>
+        <a href="#harvest">Catalog</a>　<a href="#sources">Sources</a>　<a
+          href="https://altared-llc.github.io/harvest-data/api.html"
+          >Free API ↗</a
+        >
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <small>Plants &amp; food · December 2026</small>
+    <h1>Explore the collection</h1>
+    <p>
+      Search the world’s plant names, find plants recorded in a US county or
+      look up USDA food composition.
+      <a href="https://altared-llc.github.io/harvest-data/api.html"
+        >Use the free API</a
+      >
+      or
+      <a href="https://github.com/ALTARED-LLC/harvest-data/releases/latest"
+        >download the database</a
+      >.
+    </p>
+    <form>
+      <select id="kind" aria-label="Collection">
+        <option value="plants">Plant names</option>
+        <option value="foods">Food composition</option>
+        <option value="counties">US counties</option>
+        <option value="zip">US ZIP codes</option></select
+      ><input
+        type="search"
+        id="term"
+        aria-label="Search collection"
+        placeholder="Try red maple or Acer rubrum"
+        required
+        maxlength="90"
+      /><button>Search</button>
+    </form>
+    <div id="suggestions">
+      Try <a href="#plants?q=red+maple">red maple</a> ·
+      <a href="#harvest/seeds-nuts/almonds">almonds</a> ·
+      <a href="#regional?county=48453&nativity=Native&habit=Tree"
+        >native trees in Travis County</a
+      >
+    </div>
+    <details id="filters">
+      <summary>Find US plants by habitat and growing conditions</summary>
+      <form id="region">
+        <label
+          >State or territory<br /><input
+            name="state"
+            placeholder="TX"
+            size="6"
+            maxlength="2"
+            pattern="[A-Za-z]{2}"
+        /></label>
+        <label
+          >County FIPS<br /><input
+            name="county"
+            placeholder="48453"
+            size="8"
+            maxlength="5"
+            pattern="[0-9]{5}"
+        /></label>
+        <label
+          >Nativity<br /><select name="nativity">
+            <option value="">All records</option>
+            <option>Native</option>
+            <option>Introduced</option>
+            <option>Both</option>
+          </select></label
+        >
+        <label
+          >Habit<br /><select name="habit">
+            <option value="">Any habit</option>
+            <option>Tree</option>
+            <option>Shrub</option>
+            <option>Subshrub</option>
+            <option>Vine</option>
+            <option>Forb/herb</option>
+            <option>Graminoid</option>
+          </select></label
+        >
+        <label
+          >Flower color<br /><input
+            name="color"
+            size="9"
+            maxlength="25"
+            placeholder="Yellow"
+        /></label>
+        <label
+          >Bloom period<br /><select name="bloom">
+            <option value="">Any period</option>
+            <option>Late Winter</option>
+            <option>Winter</option>
+            <option>Early Spring</option>
+            <option>Mid Spring</option>
+            <option>Spring</option>
+            <option>Late Spring</option>
+            <option>Early Summer</option>
+            <option>Mid Summer</option>
+            <option>Summer</option>
+            <option>Late Summer</option>
+            <option>Fall</option>
+          </select></label
+        >
+        <label
+          >Soil pH<br /><input
+            name="ph"
+            type="number"
+            min="0"
+            max="14"
+            step="0.1"
+            placeholder="6.5"
+        /></label>
+        <label
+          >Cold minimum °F<br /><input
+            name="min_f"
+            type="number"
+            min="-100"
+            max="120"
+            placeholder="10"
+        /></label>
+        <button>Find plants</button>
+      </form>
+      <p>
+        Use a state or a county for nativity. Trait filters exclude missing
+        data. Only 2,011 regional taxa have detailed traits. A recorded minimum
+        temperature alone cannot predict survival.
+      </p>
+    </details>
+    <section id="content" aria-live="polite"></section>
+  </main>
+  <footer class="wrap">
+    Harvest Data　 /　
+    <a href="https://harvest.altared.org/">Harvest by ALTARED</a>　 /　
+    <a href="#stats">Coverage</a>　 /　
+    <a href="https://harvest.altared.org/api/public/v1/sources">Source API</a>
+    <p>
+      Adapted from Royal Botanic Gardens, Kew, WCVP v16 (<a
+        href="https://creativecommons.org/licenses/by/3.0/"
+        >CC BY 3.0</a
+      >), USDA PLANTS via GBIF and Rootfast, and USDA FoodData Central. Range
+      records do not establish current presence, safe use or edibility. Verify
+      local conditions before planting.
+    </p>
+  </footer>
+  <script type="module">
+    import { respond } from "./lookup.mjs";
+    const read = (url) =>
+      respond(new Request(url), new URL("./v1/", location.href).href);
+    const api = "https://harvest.altared.org/api/public/v1/",
+      out = document.querySelector("#content"),
+      kind = document.querySelector("#kind"),
+      term = document.querySelector("#term");
+    const safe = (x) =>
+      String(x ?? "").replace(/[&<>"']/g, (c) => "&#" + c.charCodeAt(0) + ";");
+    const a = (href, txt) =>
+      '<a href="' + safe(href) + '">' + safe(txt) + "</a>";
+    const row = (url, title, desc) =>
+      '<a class="result" href="#' +
+      safe(url) +
+      '">' +
+      safe(title) +
+      "<span>" +
+      safe(desc) +
+      "</span></a>";
+    const title = (tag, name, desc = "") =>
+      "<small>" +
+      safe(tag) +
+      "</small><h2>" +
+      safe(name) +
+      "</h2><p>" +
+      safe(desc) +
+      "</p>";
+    const fields = (obj) =>
+      "<table>" +
+      Object.entries(obj)
+        .filter(([k, v]) => v != null)
+        .map(
+          ([k, v]) =>
+            "<tr><th>" +
+            safe(k.replaceAll("_", " ")) +
+            "</th><td>" +
+            safe(v) +
+            "</td></tr>",
+        )
+        .join("") +
+      "</table>";
+    const pretty = (ds) => ds.filter(Boolean).join(" · ");
+    const raw = (x) =>
+      "<details><summary>Full record</summary><pre>" +
+      safe(JSON.stringify(x, null, 2)) +
+      "</pre></details>";
+    const page = (u, x) => {
+      if (x.next_offset == null) return "";
+      let [path, q] = u.split("?"),
+        p = new URLSearchParams(q);
+      p.set("offset", x.next_offset);
+      return "<p>" + a("#" + path + "?" + p, "More results →") + "</p>";
+    };
+    const fetchData = async (u) => {
+      let r = await read(api + u);
+      if (!r.ok)
+        throw Error(
+          r.status === 404
+            ? "No matching record."
+            : "Unable to load results. Check the search and try again.",
+        );
+      return (await r.json()).data;
+    };
+    kind.onchange = () => {
+      term.placeholder = {
+        plants: "Try red maple or Acer rubrum",
+        foods: "Try walnuts or carrots",
+        counties: "Try Travis",
+        zip: "Five digits, e.g. 78701",
+      }[kind.value];
+      term.value = "";
+      term.focus();
+    };
+    document.querySelector("form").onsubmit = (e) => {
+      e.preventDefault();
+      const v = term.value.trim();
+      if (v)
+        location.hash =
+          kind.value +
+          (kind.value === "zip" ? "/" : "?q=") +
+          encodeURIComponent(v);
+    };
+    document.querySelector("#region").onsubmit = (e) => {
+      e.preventDefault();
+      const ps = new URLSearchParams(
+        Array.from(new FormData(e.target)).filter(([k, v]) => v !== ""),
+      );
+      if (ps.has("county")) ps.delete("state");
+      if (ps.has("nativity") && !ps.has("county") && !ps.has("state")) {
+        out.textContent =
+          "Enter a two-letter state code or county FIPS to filter nativity.";
+        return;
+      }
+      location.hash = "regional?" + ps;
+      document.querySelector("#filters").open = false;
+    };
+    const listItem = (r) => {
+      if (r.section)
+        return row(
+          "harvest/" + r.section + "/" + r.slug,
+          r.label,
+          pretty([r.section, r.as_given || r.lookup]),
+        );
+      if (r.fdc_id)
+        return row(
+          "foods/" + r.fdc_id,
+          r.description,
+          pretty([
+            r.amount == null
+              ? r.category
+              : r.name + " · " + r.amount + " " + r.unit + " per 100 g",
+            r.source === "sr" ? "SR Legacy" : "Foundation Foods",
+            "FDC " + r.fdc_id,
+          ]),
+        );
+      if (r.county_fips)
+        return row(
+          "counties/" + r.county_fips,
+          r.county_name + ", " + r.state_code,
+          pretty([
+            r.nativity,
+            r.zone_code ? "Zone " + r.zone_code : null,
+            "FIPS " + r.county_fips,
+          ]),
+        );
+      if (r.usda_symbol)
+        return row(
+          "regional/" + r.usda_symbol,
+          r.common_name || r.name,
+          pretty([r.name, r.nativity, r.bloom_period]),
+        );
+      if (r.area && !r.area_code) return "<p>Area unspecified by source</p>";
+      if (r.area)
+        return row(
+          "names?area=" + r.area_code + "&status=Accepted",
+          r.area,
+          pretty([
+            r.introduced ? "Introduced" : "Native",
+            r.doubtful ? "Doubtful" : null,
+            r.extinct ? "Extinct" : null,
+          ]),
+        );
+      if (r.symbol)
+        return row(
+          "usda/" + r.symbol,
+          r.common_name || r.name,
+          pretty([r.name, r.authors, r.symbol]),
+        );
+      return row(
+        "names/" + r.id,
+        r.name,
+        pretty([r.authors, r.family, r.status, r.rank]),
+      );
+    };
+    async function render(u) {
+      if (!u) {
+        const x = await fetchData("stats");
+        return (
+          '<small>Browse the archive</small><div class="grid">' +
+          [
+            [
+              "names?status=Accepted&rank=Species",
+              "World flora",
+              x.accepted_species,
+              "Accepted species",
+            ],
+            [
+              "counties",
+              "US distribution",
+              x.counties_reporting,
+              "Counties with records",
+            ],
+            ["foods", "Food composition", x.food, "USDA food records"],
+            ["harvest", "Harvest", x.linked_pages, "Linked catalog pages"],
+          ]
+            .map(
+              ([url, k, v, d]) =>
+                '<a class="card" href="#' +
+                url +
+                '"><small>' +
+                k +
+                " ↗</small><b>" +
+                v.toLocaleString("en-US") +
+                "</b><span>" +
+                d +
+                "</span></a>",
+            )
+            .join("") +
+          "</div><p>Search scientific or common names, explore local growing conditions, or compare foods by preparation.</p>"
+        );
+      }
+      let [path, q] = u.split("?"),
+        [collection, id, sub] = path.split("/");
+      if (collection === "plants") {
+        const searches = ["common", "names", "regional"];
+        const data = await Promise.all(
+          searches.map((k) => fetchData(k + "?" + q)),
+        );
+        return (
+          data
+            .map((v, i) =>
+              v.items.length
+                ? title(
+                    "Search",
+                    [
+                      "Common names",
+                      "Scientific names",
+                      "US regional profiles",
+                    ][i],
+                  ) +
+                  v.items.map(listItem).join("") +
+                  page(searches[i] + "?" + q, v)
+                : "",
+            )
+            .join("") || "No match. Try a shorter prefix."
+        );
+      }
+      const d = await fetchData(u);
+      if (d.items)
+        return (
+          title(
+            "Browse",
+            sub ||
+              {
+                foods: "Food composition",
+                harvest: "Harvest catalog",
+                regional: "Regional plants",
+                names: "Scientific names",
+                common: "Common names",
+                counties: "County directory",
+              }[collection] ||
+              collection,
+            collection === "harvest"
+              ? "All 113 checked pages are listed. Open a record to see its available links."
+              : "",
+          ) +
+          (d.items.map(listItem).join("") || "No records in this snapshot.") +
+          page(u, d)
+        );
+      if (collection === "stats")
+        return title("Release", "Coverage") + fields(d);
+      if (collection === "sources")
+        return d
+          .map(
+            (s) =>
+              title(s.key, s.title, s.credit) +
+              a(s.url, "Source ↗") +
+              " · " +
+              safe(s.rights),
+          )
+          .join("<hr>");
+      if (collection === "zip")
+        return (
+          title(
+            "ZIP " + id,
+            d.zone?.description || "Zone unavailable",
+            "Counties by land share",
+          ) + d.counties.map(listItem).join("")
+        );
+      if (collection === "counties")
+        return (
+          title(
+            "FIPS " + id,
+            d.county_name + ", " + d.state_code,
+            d.description
+              ? "Hardiness zone " + d.description
+              : "No zone recorded",
+          ) +
+          (d.counts
+            .map((x) =>
+              row(
+                "regional?county=" + id + "&nativity=" + x.nativity,
+                x.nativity + " · " + x.taxa,
+                "Show reported taxa",
+              ),
+            )
+            .join("") || "No plant records here.") +
+          "<h3>County soil summary</h3>" +
+          fields(d.soil_summary || {}) +
+          raw(d)
+        );
+      if (collection === "harvest")
+        return (
+          title(d.section, d.label, d.part) +
+          a(
+            "https://harvest.altared.org/" + d.section + "/" + d.slug,
+            "Read on Harvest ↗",
+          ) +
+          (d.plant
+            ? row(
+                "names/" + d.plant.id,
+                d.plant.name,
+                pretty([d.plant.family, d.method]),
+              )
+            : "") +
+          (d.foods.length
+            ? "<h3>USDA examples</h3><p>Variety, preparation and sourcing may differ.</p>" +
+              d.foods.map(listItem).join("")
+            : "") +
+          d.nutrients
+            .map((x) =>
+              row("foods?nutrient=" + x.id, x.name, x.unit + " per 100 g"),
+            )
+            .join("") +
+          (!d.plant && !d.foods.length && !d.nutrients.length
+            ? "No reviewed association yet."
+            : "") +
+          raw(d)
+        );
+      if (collection === "foods")
+        return (
+          title(
+            d.source + " · FDC " + id,
+            d.description,
+            "USDA FoodData Central · per " + d.grams + " g",
+          ) +
+          a(
+            "https://fdc.nal.usda.gov/food-details/" + id + "/nutrients",
+            "USDA record ↗",
+          ) +
+          "<p>" +
+          [28, 50, 100, 150, 250]
+            .map((g) => a("#foods/" + id + "?grams=" + g, g + " g"))
+            .join("　") +
+          "</p>" +
+          fields(
+            Object.fromEntries(
+              d.nutrients
+                .filter((n) => n.amount_for_grams != null)
+                .map((n) => [n.name, n.amount_for_grams + " " + n.unit]),
+            ),
+          ) +
+          raw(d)
+        );
+      if (collection === "names")
+        return (
+          title(pretty([d.status, d.rank, d.family]), d.name, d.authors) +
+          fields({
+            native_range: d.native_range,
+            lifeform: d.lifeform,
+            climate: d.climate,
+            first_published: d.published,
+          }) +
+          (d.target && d.target.id !== d.id
+            ? row("names/" + d.target.id, d.target.name, d.target.status)
+            : "") +
+          ["areas", "synonyms", "related"]
+            .map((k) =>
+              row(
+                path + "/" + k,
+                {
+                  areas: "Distribution",
+                  synonyms: "Synonyms",
+                  related: "Same genus",
+                }[k],
+                "Kew · WCVP",
+              ),
+            )
+            .join("") +
+          d.usda
+            .map((x) =>
+              row(
+                (x.county_profile ? "regional/" : "usda/") + x.symbol,
+                "USDA " + x.symbol,
+                x.method,
+              ),
+            )
+            .join("") +
+          d.harvest.map(listItem).join("") +
+          raw(d)
+        );
+      if (collection === "usda") {
+        let r = await read(api + "regional/" + id);
+        return (
+          title("USDA " + id, d.name, d.authors) +
+          (r.ok
+            ? row("regional/" + id, "US distribution and growth", "County data")
+            : "") +
+          (d.kew_id ? row("names/" + d.kew_id, "Kew profile", d.method) : "") +
+          raw(d)
+        );
+      }
+      if (collection === "regional") {
+        let c = d.characteristics || {};
+        return (
+          title(
+            "USDA " + id,
+            d.common_name || d.scientific_name_canonical,
+            d.scientific_name,
+          ) +
+          row(
+            path + "/counties",
+            "County distribution",
+            d.states.length + " states or territories",
+          ) +
+          (d.link
+            ? row("names/" + d.link.kew_id, "Kew profile", d.link.method)
+            : "") +
+          (d.characteristics
+            ? fields({
+                bloom: c.bloom_period,
+                flower: c.flower_color,
+                shade: c.shade_tolerance,
+                drought: c.drought_tolerance,
+                ph_min: c.ph_min,
+                ph_max: c.ph_max,
+                temperature_min_f: c.temperature_min_f,
+                height_mature_ft: c.height_mature_ft,
+              })
+            : "<p>No detailed growing traits in this release.</p>") +
+          raw(d)
+        );
+      }
+      return raw(d);
+    }
+    let seq = 0;
+    async function load() {
+      const id = ++seq,
+        u = location.hash.slice(1);
+      out.textContent = "Loading…";
+      try {
+        if (!/^[a-z0-9/?&=+%._-]*$/i.test(u.split("?")[0]) || u.includes(".."))
+          throw Error("Invalid path");
+        let html = await render(u);
+        if (id === seq)
+          out.innerHTML =
+            html +
+            (u && !u.startsWith("plants?")
+              ? "<p>" + a(api + u, "View JSON ↗") + "</p>"
+              : "");
+      } catch (e) {
+        if (id === seq) out.textContent = e.message;
+      }
+    }
+    window.onhashchange = () => {
+      window.scrollTo(0, 0);
+      load();
+    };
+    load();
+  </script>
+</html>
