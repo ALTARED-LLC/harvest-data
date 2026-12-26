@@ -4,6 +4,14 @@ A free public plant and food reference from ALTARED. [Browse Harvest Data](https
 
 The December 2026 archive includes 365,813 species accepted by Kew worldwide and 2,501,631 distribution records for 27,678 US regional taxa. Those counts have different scopes. The US subset includes infraspecific records. Detailed growth traits are available for 2,011 regional taxa. Connecticut has no county plant records in this snapshot.
 
+## Local climate and strict Ohio search
+
+[179 standalone purple matches](v1/fine/strict.csv) · [References](v1/fine/ohio.json) · [Identification scores](v1/fine/benchmark.json) · [Matched photo files and hashes](v1/fine/replay.json)
+
+[Local climate](https://harvest.altared.org/field-guide#local) uses NASA NEX-DCP30-CMIP6, ACCESS-CM2, with 6,627 three-variable plant screens. See [tile layout and hashes](v1/fine/grid.json) and [source files](v1/fine/sources.json). Downscaled CMIP6 projections over CONUS at 30-arcsecond horizontal resolution was accessed on December 26, 2026 from https://registry.opendata.aws/nasa-nex-dcp30-cmip6.
+
+[Download](https://github.com/ALTARED-LLC/harvest-data/releases/tag/v2026.12.26-1) harvest-fine.sqlite.gz for the supplementary evidence, models and metadata. The raster tiles are in harvest-grid.zip. Keep the four prior databases. Run ohio-fine.sql from the folder containing harvest.sqlite with the four supplements uncompressed in field/.
+
 ## Sources and attribution
 
 - Board of Trustees of the Royal Botanic Gardens, Kew. [World Checklist of Vascular Plants v16](https://kew.iro.bl.uk/entities/product/998399a0-4b87-4a93-8303-6abc8a2de281), June 2026. Adapted into linked records and search indexes by ALTARED. Licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Preserve credit, license and changes.

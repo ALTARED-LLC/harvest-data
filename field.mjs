@@ -1,4 +1,4 @@
-import { lookup } from "./lookup.mjs";
+import { lookup } from "./lookup.mjs?v=4";
 const $ = (s) => document.querySelector(s),
   out = $("#results"),
   controls = $("#controls");
@@ -128,6 +128,9 @@ function cards(rows) {
               x.study_color && "Model " + x.study_color,
               x.reported_colors?.length &&
                 "Description · " + x.reported_colors.join(", "),
+              x.supplement?.colors &&
+                "Reference · " + x.supplement.colors.join(", "),
+              x.flowering_filter?.reviewed && "Ohio · open flowers reviewed",
               x.extension_colors && "Extension · " + x.extension_colors,
               x.color_match === "color family" && "Shade or grouped color",
               x.flowering_filter?.additional && "Ohio archive",
@@ -156,9 +159,23 @@ function flower(d) {
     "All records": d.months,
     ...d.flowering,
     ...d.community_flowering,
-    ...(d.oh_archive_only?.some(Boolean) || d.oh_vouchers?.length
-      ? { OH: true }
-      : {}),
+    ...((d.supplement?.colors
+      ? "<p>Reported flower colors · " +
+        esc(d.supplement.colors.join(", ")) +
+        " · " +
+        link(d.supplement.url, d.supplement.credit) +
+        ". Colors may be occasional or secondary.</p>"
+      : "") +
+      (d.supplement?.june
+        ? "<p>Open flowers visible in Ohio · " +
+          link(d.supplement.june.source, d.supplement.june.day) +
+          " · " +
+          link(d.supplement.june.photo, d.supplement.june.credit) +
+          ". Visual review, separate from the annotation totals.</p>"
+        : "") +
+      (d.oh_archive_only?.some(Boolean) || d.oh_vouchers?.length
+        ? { OH: true }
+        : {})),
   };
   return (
     '<div class="line">' +
@@ -234,6 +251,20 @@ async function plant(id, t) {
       (d.kew_id ? link("./#names/" + d.kew_id, "Kew record") : "") +
       "</div><section><h3>Bloom calendar</h3>" +
       flower(d) +
+      (d.supplement?.colors
+        ? "<p>Reported flower colors · " +
+          esc(d.supplement.colors.join(", ")) +
+          " · " +
+          link(d.supplement.url, d.supplement.credit) +
+          ". Colors may be occasional or secondary.</p>"
+        : "") +
+      (d.supplement?.june
+        ? "<p>Open flowers visible in Ohio · " +
+          link(d.supplement.june.source, d.supplement.june.day) +
+          " · " +
+          link(d.supplement.june.photo, d.supplement.june.credit) +
+          ". Visual review, separate from the annotation totals.</p>"
+        : "") +
       (d.oh_archive_only?.some(Boolean)
         ? "<p>Additional Ohio records from the earlier iNaturalist study · " +
           d.oh_archive_only
@@ -323,7 +354,10 @@ async function plant(id, t) {
               "</details>"
             : "") +
           "<p>" +
-          link("#climate?symbol=" + id, "Compare with projected climate →") +
+          link("#climate?symbol=" + id, "County projections →") +
+          (d.local_screen
+            ? " · " + link("#local?symbol=" + id, "Local climate fit →")
+            : "") +
           "</p></section>"
         : "") +
       '<section><h3>Reference photographs</h3><div id="pics" class="grid">' +
@@ -516,6 +550,9 @@ async function plant(id, t) {
 function photoID(t) {
   controls.innerHTML =
     "<article><h2>Identify a plant</h2><p>Choose one to three views of the same plant. Try the flower, leaves and whole plant. Images stay on this device.</p>" +
+    "<details><summary>Same-photo test · results and limits</summary><p>Google AIY ranked 68 of 100 catalog names first with a single photo and 72 with a pair. The first five suggestions included 84 and 89 respectively. Southwestern Europe scored 15 of 40 first with either input. These tests cover represented names only. Training overlap is unknown.</p><p>Flora API accepts trait descriptions, so no matching photo score is available. " +
+    link(api + "benchmark", "Protocol and test files") +
+    "</p></details>" +
     select("model", "Identification model", {
       general: "Google AIY · 2,101 labels · about 15 MB",
       europe: "Southwestern Europe · Pl@ntNet · 7,806 classes · about 61 MB",
@@ -630,11 +667,108 @@ function photoID(t) {
     }
   };
 }
+async function local(p, t) {
+  const lat = p.get("lat") ?? "39.9612",
+    lon = p.get("lon") ?? "-82.9988",
+    symbol = (p.get("symbol") ?? "ECPU").toUpperCase().replace(/^US-/, "us-");
+  controls.innerHTML =
+    "<h2>Local climate</h2><p>Enter decimal coordinates in the contiguous US. Use a negative longitude for west. The example shows Columbus, Ohio. Coordinates appear in the URL, so round private locations.</p>" +
+    form(
+      "coordinates",
+      input("lat", "Latitude", "39.9612", lat, 'required inputmode="decimal"') +
+        input("lon", "Longitude", "-82.9988", lon, "required") +
+        input("symbol", "Plant symbol · optional", "ECPU", symbol),
+      "Compare periods",
+    ) +
+    '<p class="muted">Find symbols in the ' +
+    link("#browse", "checklist") +
+    ". For monthly values and weather extremes, try " +
+    link("#climate", "county climate") +
+    ".</p>";
+  bind("coordinates", (params) => {
+    if (!params.has("symbol")) params.set("symbol", "");
+    go("local?" + params);
+  });
+  const query = new URLSearchParams({ lat, lon });
+  if (symbol) query.set("symbol", symbol);
+  const path = "local?" + query;
+  const d = await get(path);
+  const metric = (v, delta) =>
+    "<td>" +
+    fmt(v) +
+    (delta == null
+      ? ""
+      : "<br><small>" + (delta > 0 ? "+" : "") + fmt(delta) + "</small>") +
+    "</td>";
+  const labels = {
+    historical: "Baseline",
+    ssp245: "SSP2–4.5",
+    ssp585: "SSP5–8.5",
+  };
+  show(
+    '<article><span class="eyebrow">NASA · 30 arcseconds</span><h2>' +
+      d.grid.lat.toFixed(5) +
+      ", " +
+      d.grid.lon.toFixed(5) +
+      "</h2><p>Nearest cell center · about 0.93 km north to south and " +
+      (Math.cos((d.grid.lat * Math.PI) / 180) * 0.927).toFixed(2) +
+      " km east to west.</p>" +
+      (symbol
+        ? "<h3>" +
+          link(
+            "#plant/" + encodeURIComponent(symbol),
+            d.name + " · " + symbol,
+          ) +
+          "</h3>"
+        : "") +
+      '<div class="scroll"><table><thead><tr><th>Period</th><th>Daily high °C</th><th>Daily low °C</th><th>Precip. mm/yr</th>' +
+      (d.screen ? "<th>Climate fit</th>" : "") +
+      "</tr></thead><tbody>" +
+      d.periods
+        .map(
+          (a) =>
+            "<tr><th>" +
+            labels[a.scenario] +
+            "<br><small>" +
+            esc(a.period) +
+            "</small></th>" +
+            ["mean_daily_high_c", "mean_daily_low_c", "precip_mm"]
+              .map((k) => metric(a[k], a.change?.[k]))
+              .join("") +
+            (a.analog
+              ? "<td>" + (a.analog.similar ? "Similar" : "Outside") + "</td>"
+              : "") +
+            "</tr>",
+        )
+        .join("") +
+      "</tbody></table></div><p><small>Twenty-year averages. Smaller numbers show changes from 1995–2014. SSP2–4.5 represents intermediate emissions and SSP5–8.5 very high emissions.</small></p>" +
+      (d.screen
+        ? "<h3>How to read climate fit</h3><p>Similar means these three values fall within the historical climate threshold for this plant. The model uses " +
+          d.screen.training_cells +
+          " cells at recorded county centers. Spatial AUC " +
+          d.screen.spatial_auc.toFixed(3) +
+          " measures geographic discrimination. It cannot predict survival or confirm a local population.</p>"
+        : symbol
+          ? "<p>No validated local screen for this symbol. Climate values are still available.</p>"
+          : "") +
+      "<p>One downscaled model, ACCESS-CM2. Local terrain, soil and water can change conditions within a cell. Fine spacing does not guarantee local accuracy.</p><p>" +
+      link(api + path, "Data and changes in JSON") +
+      " · " +
+      link(d.reference, "NASA NEX-DCP30-CMIP6") +
+      "</p></article>",
+    t,
+  );
+}
+
 async function climate(p, t) {
   const id = p.get("county") || "48453",
     sym = (p.get("symbol") || "").toUpperCase().replace(/^US-/, "us-"),
     sc = p.get("scenario") || "ssp245";
   controls.innerHTML =
+    link(
+      "#local?symbol=" + encodeURIComponent(sym),
+      "Compare local projections at 30 arcseconds →",
+    ) +
     "<p>Compare county climate across four future periods. Start with a county name or ZIP, or enter a five-digit county code. The default example is Travis County, Texas.</p>" +
     form(
       "locate",
@@ -858,6 +992,10 @@ async function render() {
       photoID(t);
       return;
     }
+    if (mode === "local") {
+      await local(p, t);
+      return;
+    }
     if (mode === "climate") {
       await climate(p, t);
       return;
@@ -1073,6 +1211,11 @@ async function render() {
           "#region?state=OH&nativity=Native&habit=Forb%2Fherb&color=Purple&month=6&photo=true",
           "Try purple Ohio wildflowers in June →",
         ) +
+        " · " +
+        link(
+          "#region?state=OH&nativity=Native&habit=Forb%2Fherb&color=Purple&month=6&photo=true&color_mode=literal",
+          "Standalone labels only →",
+        ) +
         "</p>" +
         form(
           "region",
@@ -1117,7 +1260,8 @@ async function render() {
               "Evidence",
               {
                 "": "All sources",
-                atlas: "Atlas 2 · previous index",
+                season: "Season 3 · previous index",
+                atlas: "Atlas 2",
                 original: "Field 1 · original index",
               },
               val("evidence"),
@@ -1198,7 +1342,9 @@ async function render() {
       e.status === 400
         ? "Check the filter values and try again."
         : e.status === 404
-          ? "No records for this code or comparison. Check the field symbol or county FIPS."
+          ? mode === "local"
+            ? "No land cell or plant for this request. Check the coordinates and symbol."
+            : "No records for this code or comparison. Check the field symbol or county FIPS."
           : "Unable to load the archive. Check your connection and retry.",
       t,
     );

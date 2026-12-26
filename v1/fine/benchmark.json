@@ -1,0 +1,53 @@
+{
+ "checked": "2026-12-26",
+ "comparison": "No matched photo score. The documented Flora API accepts plant traits only. No photos were sent to Flora.",
+ "flora": {
+  "url": "https://api.floraapi.com/openapi.json",
+  "guide": "https://floraapi.com/guide",
+  "version": "1.1.0",
+  "sha256": "b40317eed0f6db313d94abe361e92fb42f50e6f82c2341ef54cac33560c15568",
+  "method": "GET /v1/identify",
+  "inputs": [
+   "state",
+   "plant_habit",
+   "flower_color",
+   "leaf_shape",
+   "leaf_arrangement",
+   "bloom_month",
+   "habitat",
+   "native_preference",
+   "max_results"
+  ],
+  "score": null
+ },
+ "harvest": {
+  "method": "Replay in Chrome using the same first image and then both images per observation. Top 5 includes correct top 1. Only names represented by each selected model. Not an independent estimate of performance on unseen species. Training overlap unknown.",
+  "cases": "https://altared-llc.github.io/harvest-data/v1/fine/replay.json",
+  "models": [
+   {
+    "name": "Google AIY",
+    "n": 100,
+    "one": {
+     "top1": 68,
+     "top5": 84
+    },
+    "two": {
+     "top1": 72,
+     "top5": 89
+    }
+   },
+   {
+    "name": "Pl@ntNet southwestern Europe",
+    "n": 40,
+    "one": {
+     "top1": 15,
+     "top5": 29
+    },
+    "two": {
+     "top1": 15,
+     "top5": 28
+    }
+   }
+  ]
+ }
+}

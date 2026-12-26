@@ -129,5 +129,20 @@
   "credit": "World Bank CCKP, WCRP, CMIP6 modeling groups and ESGF. County samples, 34-input geographic similarity models and threshold comparisons adapted by Harvest.",
   "rights": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
   "url": "https://altared-llc.github.io/harvest-data/v1/season/sources.json"
+ },
+ {
+  "key": "nex30",
+  "title": "NASA NEX-DCP30-CMIP6 · ACCESS-CM2",
+  "credit": "Downscaled CMIP6 projections over CONUS at 30-arcsecond horizontal resolution was accessed on December 26, 2026 from https://registry.opendata.aws/nasa-nex-dcp30-cmip6. ACCESS-CM2 r1i1p1f1, 20-year annual means and geographic similarity computed by Harvest.",
+  "rights": "NASA open dataset. Preserve source and model credit.",
+  "url": "https://doi.org/10.25966/427f-8370",
+  "inputs": "https://altared-llc.github.io/harvest-data/v1/fine/sources.json"
+ },
+ {
+  "key": "ohio4",
+  "title": "Additional flower colors and June evidence",
+  "credit": "USGS Wetland and Aquatic Research Center Plants of Louisiana, USDA NRCS, US EPA, Royal Horticultural Society, Midwest Groundcovers, What’s Blooming Now and credited iNaturalist observers. See each record for attribution.",
+  "rights": "Factual records and source links. Images remain subject to individual licenses.",
+  "url": "https://altared-llc.github.io/harvest-data/v1/fine/ohio.json"
  }
 ]

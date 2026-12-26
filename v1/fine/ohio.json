@@ -1,0 +1,987 @@
+{
+ "ACPA": {
+  "name": "Actaea pachypoda",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1950",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "AGAL5": {
+  "name": "Ageratina altissima",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2004",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "ALFA2": {
+  "name": "Aletris farinosa",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2035",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "ALCA3": {
+  "name": "Allium canadense",
+  "colors": [
+   "pink",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2038",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "ARTR": {
+  "name": "Arisaema triphyllum",
+  "colors": [
+   "green",
+   "purple"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2363",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "ARPL4": {
+  "name": "Arnoglossum plantagineum",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2858",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "ASTU": {
+  "name": "Asclepias tuberosa",
+  "colors": [
+   "orange",
+   "red",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3205",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "ASVI2": {
+  "name": "Asclepias viridis",
+  "colors": [
+   "green",
+   "purple"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2058",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "BAAL": {
+  "name": "Baptisia alba",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3228",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "BIBI7": {
+  "name": "Bidens bipinnata",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2313",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "CASC5": {
+  "name": "Camassia scilloides",
+  "colors": [
+   "blue",
+   "purple",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3623",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "CAPA12": {
+  "name": "Cardamine parviflora",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3651",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "CIMA2": {
+  "name": "Cicuta maculata",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/432",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "CILU": {
+  "name": "Circaea lutetiana",
+  "colors": [
+   "pink",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/429",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "CLVI3": {
+  "name": "Claytonia virginica",
+  "colors": [
+   "pink",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/459",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "COLA5": {
+  "name": "Coreopsis lanceolata",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/887",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "COTI3": {
+  "name": "Coreopsis tinctoria",
+  "colors": [
+   "brown",
+   "red",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/899",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "CYLA": {
+  "name": "Cynanchum laeve",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2332",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "DIVI4": {
+  "name": "Dioscorea villosa",
+  "colors": [
+   "green",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2518",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "DRIN3": {
+  "name": "Drosera intermedia",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2530",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "ECPR": {
+  "name": "Eclipta prostrata",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2554",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "ERAN": {
+  "name": "Erigeron annuus",
+  "colors": [
+   "blue",
+   "purple",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2984",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "ERPH": {
+  "name": "Erigeron philadelphicus",
+  "colors": [
+   "purple",
+   "white",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2993",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "ERYU": {
+  "name": "Eryngium yuccifolium",
+  "colors": [
+   "green",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3319",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "EUCO10": {
+  "name": "Euphorbia corollata",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3366",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "EUSP": {
+  "name": "Euphorbia spathulata",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3380",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "GAAP2": {
+  "name": "Galium aparine",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3820",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "GACI2": {
+  "name": "Galium circaezans",
+  "colors": [
+   "green",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3821",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "GAOB": {
+  "name": "Galium obtusum",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3743",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "GATI": {
+  "name": "Galium tinctorium",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1842",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "GAPU3": {
+  "name": "Gamochaeta purpurea",
+  "colors": [
+   "brown",
+   "green",
+   "white",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3811",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "GECA7": {
+  "name": "Geum canadense",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3847",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "GRNE": {
+  "name": "Gratiola neglecta",
+  "colors": [
+   "blue",
+   "purple",
+   "white",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3871",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "GRVI": {
+  "name": "Gratiola virginiana",
+  "colors": [
+   "pink",
+   "purple",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3874",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "HEAU": {
+  "name": "Helenium autumnale",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/9",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "HEAN3": {
+  "name": "Helianthus annuus",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/34",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "HEHE5": {
+  "name": "Heliopsis helianthoides",
+  "colors": [
+   "orange",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/42",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "HYRA": {
+  "name": "Hydrocotyle ranunculoides",
+  "colors": [
+   "green",
+   "white",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/97",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "HYUM": {
+  "name": "Hydrocotyle umbellata",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/103",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "HYPU": {
+  "name": "Hypericum punctatum",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/592",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "HYHI2": {
+  "name": "Hypoxis hirsuta",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/598",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "IMCA": {
+  "name": "Impatiens capensis",
+  "colors": [
+   "brown",
+   "green",
+   "orange",
+   "red",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/620",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "KRVI": {
+  "name": "Krigia virginica",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1087",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "LACA": {
+  "name": "Lactuca canadensis",
+  "colors": [
+   "orange",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1100",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "LEVI3": {
+  "name": "Lepidium virginicum",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1834",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "LIDU": {
+  "name": "Lindernia dubia",
+  "colors": [
+   "blue",
+   "purple"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1598",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "LIME2": {
+  "name": "Linum medium",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1317",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "LICA13": {
+  "name": "Lithospermum caroliniense",
+  "colors": [
+   "orange",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1617",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "LOIN": {
+  "name": "Lobelia inflata",
+  "colors": [
+   "blue",
+   "purple",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1612",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "LOSP": {
+  "name": "Lobelia spicata",
+  "colors": [
+   "blue",
+   "purple",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1633",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "MAUN": {
+  "name": "Malaxis unifolia",
+  "colors": [
+   "green"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2096",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "MAVI5": {
+  "name": "Manfreda virginica",
+  "colors": [
+   "green",
+   "purple"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2109",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "MEVI": {
+  "name": "Medeola virginiana",
+  "colors": [
+   "brown",
+   "green",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2181",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "MOVE": {
+  "name": "Mollugo verticillata",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2624",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "MOUN3": {
+  "name": "Monotropa uniflora",
+  "colors": [
+   "pink",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2644",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "MYMA": {
+  "name": "Myosotis macrosperma",
+  "colors": [
+   "blue",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2662",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "NELU": {
+  "name": "Nelumbo lutea",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2671",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "NYOD": {
+  "name": "Nymphaea odorata",
+  "colors": [
+   "pink",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3021",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "OEBI": {
+  "name": "Oenothera biennis",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3047",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "OEFR": {
+  "name": "Oenothera fruticosa",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3049",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "OELA": {
+  "name": "Oenothera laciniata",
+  "colors": [
+   "orange",
+   "pink",
+   "white",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3051",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "OESP2": {
+  "name": "Oenothera speciosa",
+  "colors": [
+   "pink",
+   "purple",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3068",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "OXCO": {
+  "name": "Oxalis corniculata",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2986",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "OXDI2": {
+  "name": "Oxalis dillenii",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2989",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "OXST": {
+  "name": "Oxalis stricta",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3094",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "PAGL17": {
+  "name": "Packera glabella",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3462",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "PAOB6": {
+  "name": "Packera obovata",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3463",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "PAPE5": {
+  "name": "Parietaria pensylvanica",
+  "colors": [
+   "green",
+   "red"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3470",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "PAIN3": {
+  "name": "Parthenium integrifolium",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2137",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "PALU2": {
+  "name": "Passiflora lutea",
+  "colors": [
+   "green",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3541",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "PESE6": {
+  "name": "Penthorum sedoides",
+  "colors": [
+   "brown",
+   "green",
+   "white",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2144",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "PHAM4": {
+  "name": "Phytolacca americana",
+  "colors": [
+   "pink",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/4083",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "PLAR3": {
+  "name": "Plantago aristata",
+  "colors": [
+   "green"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/4101",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "PLFL": {
+  "name": "Platanthera flava",
+  "colors": [
+   "green",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/4046",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "POPE": {
+  "name": "Podophyllum peltatum",
+  "colors": [
+   "pink",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/436",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "POOP": {
+  "name": "Pogonia ophioglossoides",
+  "colors": [
+   "pink",
+   "purple",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/493",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "PODO3": {
+  "name": "Polanisia dodecandra",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/494",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "POBI2": {
+  "name": "Polygonatum biflorum",
+  "colors": [
+   "green",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/530",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "POCO14": {
+  "name": "Pontederia cordata",
+  "colors": [
+   "blue",
+   "purple"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/563",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "PYMU": {
+  "name": "Pycnanthemum muticum",
+  "colors": [
+   "purple",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3448",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "RACO3": {
+  "name": "Ratibida columnifera",
+  "colors": [
+   "brown",
+   "orange",
+   "red",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/251",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "RAPI": {
+  "name": "Ratibida pinnata",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1493",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "RUVE3": {
+  "name": "Rumex verticillatus",
+  "colors": [
+   "green",
+   "white",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2258",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "SAAN": {
+  "name": "Sabatia angularis",
+  "colors": [
+   "pink"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2232",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "SAGR": {
+  "name": "Sagittaria graminea",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2176",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "SACA15": {
+  "name": "Sanicula canadensis",
+  "colors": [
+   "green",
+   "white",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2577",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "SACE": {
+  "name": "Saururus cernuus",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/2694",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "SIST": {
+  "name": "Silene stellata",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3688",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "SILA3": {
+  "name": "Silphium laciniatum",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3698",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "SIAN3": {
+  "name": "Sisyrinchium angustifolium",
+  "colors": [
+   "blue",
+   "purple",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3704",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "SOCA3": {
+  "name": "Solanum carolinense",
+  "colors": [
+   "blue",
+   "purple",
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/3737",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "STBI2": {
+  "name": "Stylosanthes biflora",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/305",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "TAIN": {
+  "name": "Taenidia integerrima",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/773",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "THBA": {
+  "name": "Thaspium barbinode",
+  "colors": [
+   "white",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/688",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "TORA2": {
+  "name": "Toxicodendron radicans",
+  "colors": [
+   "green",
+   "white",
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/798",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "TROH": {
+  "name": "Tradescantia ohiensis",
+  "colors": [
+   "blue",
+   "pink",
+   "purple"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/811",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "TYLA": {
+  "name": "Typha latifolia",
+  "colors": [
+   "brown",
+   "green"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1195",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "UTGI": {
+  "name": "Utricularia gibba",
+  "colors": [
+   "yellow"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1177",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "VARA": {
+  "name": "Valerianella radiata",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1234",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "VEUR": {
+  "name": "Verbena urticifolia",
+  "colors": [
+   "white"
+  ],
+  "url": "https://warcapps.usgs.gov/PlantID/Species/Details/1275",
+  "credit": "USGS Plants of Louisiana · Flower Color"
+ },
+ "VEVI4": {
+  "name": "Veronicastrum virginicum",
+  "colors": [
+   "purple"
+  ],
+  "credit": "Royal Horticultural Society · occasional color",
+  "url": "https://www.rhs.org.uk/plants/18873/veronicastrum-virginicum/details"
+ },
+ "CAAM18": {
+  "name": "Campanulastrum americanum",
+  "colors": [
+   "purple"
+  ],
+  "credit": "Midwest Groundcovers · Flower Color",
+  "url": "https://www.midwestgroundcovers.com/campanulastrum-americanum-ngn-plug-22515.38"
+ },
+ "TRSU2": {
+  "name": "Tradescantia subaspera",
+  "colors": [
+   "purple"
+  ],
+  "credit": "USDA NRCS Kentucky · Zig-Zag Spider-wort",
+  "url": "https://efotg.sc.egov.usda.gov/references/Delete/2016-7-23/KPH5.pdf#page=95"
+ },
+ "LUPE3": {
+  "name": "Lupinus perennis",
+  "colors": [
+   "purple"
+  ],
+  "credit": "US EPA archive · Flower Color",
+  "url": "https://archive.epa.gov/ecopage/web/pdf/lupinus_perennis.pdf#page=2"
+ },
+ "PHPU3": {
+  "name": "Phacelia purshii",
+  "colors": [
+   "purple"
+  ],
+  "credit": "What’s Blooming Now · Base Flower Color",
+  "url": "https://www.whatsbloomingnow.com/miami-mist-phacelia-purshii-buckley/"
+ },
+ "SCNE2": {
+  "name": "Scutellaria nervosa",
+  "colors": [
+   "purple"
+  ],
+  "credit": "What’s Blooming Now · Base Flower Color",
+  "url": "https://www.whatsbloomingnow.com/veined-skullcap-scutellaria-nervosa/"
+ },
+ "PELA8": {
+  "name": "Penstemon laevigatus",
+  "colors": [
+   "purple"
+  ],
+  "credit": "USDA NRCS Kentucky · Flower Color",
+  "url": "https://efotg.sc.egov.usda.gov/references/Delete/2016-7-23/KPH5.pdf#page=89"
+ },
+ "PHST3": {
+  "name": "Phlox stolonifera",
+  "june": {
+   "day": "2023-06-03",
+   "source": "https://www.inaturalist.org/observations/165413667",
+   "photo_id": 286302094,
+   "photo": "https://www.inaturalist.org/photos/286302094",
+   "license": "cc0",
+   "credit": "no rights reserved",
+   "method": "Open flowers observed in the photograph. Ohio, wild, research grade, exact named species. Separate visual review, no flowering annotation required."
+  }
+ },
+ "SCIN": {
+  "name": "Scutellaria incana",
+  "june": {
+   "day": "2026-06-08",
+   "source": "https://www.inaturalist.org/observations/370135432",
+   "photo_id": 676157526,
+   "photo": "https://www.inaturalist.org/photos/676157526",
+   "license": "cc-by",
+   "credit": "(c) Jason Parrish, some rights reserved (CC BY)",
+   "method": "Open flowers observed in the photograph. Ohio, wild, research grade, exact named species. Separate visual review, no flowering annotation required."
+  }
+ },
+ "RUCA4": {
+  "name": "Ruellia caroliniensis",
+  "june": {
+   "day": "2020-06-27",
+   "source": "https://www.inaturalist.org/observations/51118753",
+   "photo_id": 81201416,
+   "photo": "https://www.inaturalist.org/photos/81201416",
+   "license": "cc-by",
+   "credit": "(c) Adam Wilson, some rights reserved (CC BY)",
+   "method": "Open flowers observed in the photograph. Ohio, wild, research grade, exact named species. Separate visual review, no flowering annotation required."
+  }
+ },
+ "VEAM2": {
+  "name": "Veronica americana",
+  "june": {
+   "day": "2019-06-01",
+   "source": "https://www.inaturalist.org/observations/26224929",
+   "photo_id": 40704181,
+   "photo": "https://www.inaturalist.org/photos/40704181",
+   "license": "cc-by",
+   "credit": "(c) Summit Metro Parks, some rights reserved (CC BY)",
+   "method": "Open flowers observed in the photograph. Ohio, wild, research grade, exact named species. Separate visual review, no flowering annotation required."
+  }
+ }
+}

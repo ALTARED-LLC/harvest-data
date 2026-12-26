@@ -329,13 +329,14 @@
     <h1>US field guide</h1>
     <nav id="tabs">
       <a href="#browse">Checklist</a><a href="#us">US records</a><a href="#region">Flower finder</a
-      ><a href="#identify">Identify a photo</a><a href="#climate">Climate</a><a href="#outlook">County outlook</a>
+      ><a href="#identify">Identify a photo</a><a href="#local">Local climate</a><a href="#climate">County climate</a><a href="#outlook">County outlook</a>
     </nav>
     <div id="controls"></div>
     <div id="results" aria-live="polite" tabindex="-1"></div>
     <footer>
       <details>
         <summary>Sources, methods and limits</summary>
+        <p>Local projections from <a href="https://registry.opendata.aws/nasa-nex-dcp30-cmip6/">NASA NEX-DCP30-CMIP6</a>. Additional color records include <a href="https://warcapps.usgs.gov/PlantID/">USGS Plants of Louisiana</a>. See individual profiles for sources.</p>
         <p>Additional botanical traits adapted from <a href="https://data.nhm.ac.uk/dataset/angiosperm-functional-traits-extracted-from-botanical-descriptions">Araujo, Hartley and Brummit, Natural History Museum</a> (CC BY) and color facts from NC State Extension. <a href="./v1/season/vouchers.json">Ohio voucher credits</a> · <a href="./v1/season/sources.json">Monthly climate sources</a> · <a href="./flora/NOTICE.txt">Pl@ntNet and ONNX Runtime notices</a>.</p>
         <p>US records use the <a href="https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c">GBIF Backbone Taxonomy</a> and GBIF occurrence counts. Flower color models and community records use <a href="https://zenodo.org/records/14885028">McKenzie et al.</a> and iNaturalist contributors. Check the original before using any photo. Climate similarity estimates carry the same license as the climate grids.</p>
         <p>
@@ -382,5 +383,5 @@
       </p>
     </footer>
   </main>
-  <script type="module" src="./field.mjs"></script>
+  <script type="module" src="./field.mjs?v=4"></script>
 </html>

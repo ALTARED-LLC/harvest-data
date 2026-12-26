@@ -1,0 +1,1502 @@
+[
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1995.nc",
+  "sha256": "5754f7e29aeddc13cdb3737ded029277fae27c6f1c5237393de2295ee5766156",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1996.nc",
+  "sha256": "6b781a9e5556af5bfd890dfde57d0f8ebdcb90d0898e330f328aa22020f0bcc2",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1997.nc",
+  "sha256": "132a06acb07a98be80d8e8036eaf2dc51e1d7d000e908230bfb88ef42f25bd3c",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1998.nc",
+  "sha256": "6ede6ee602ff85a25e07c54182b8cdbe7ed6545136711b63bff49b731b1a6272",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1999.nc",
+  "sha256": "630e9538533cd8f10ebef3b637c39aa7166683f820107df56326fe87537599b3",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2000.nc",
+  "sha256": "258ad8844470ce005af449d20cdd2ac31eb6cdc0c1ce9cf3c701e5f9d6d2382e",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2001.nc",
+  "sha256": "3a856125f05fa5525c03e7e3d65c09c660b7f2f15fe0c7debe8fb737585e3479",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2002.nc",
+  "sha256": "daf11cba30913dd8dbe97d08ede8fbcf109b49f2058f33d0ee554941ca836a53",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2003.nc",
+  "sha256": "b665a098fdec55252481e67a55446bead5fea081c15c0ea3df205f94fc6f2744",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2004.nc",
+  "sha256": "0f1d9073f4ac576922bdb5f63e3613c65f955f1eae32f267bd1f87caec633168",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2005.nc",
+  "sha256": "8bb72c5ab97156b7c2632bf49e7f12db85943e75b87e23f79865fd56c9b4ced4",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2006.nc",
+  "sha256": "736f19e038261f5ae2ea9c6cf0cf18c7d89ddfc98e53a03ccb238cf86ed55868",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2007.nc",
+  "sha256": "1489aff9ca2da19e195e283fae11db446718754b59da9c12152d74c380756c50",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2008.nc",
+  "sha256": "7ab44e614e5d561d74f92f4b59ef0b45c5e3c6c96244ddfcab66adb4b2b793d1",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2009.nc",
+  "sha256": "89d51aa098397422ea3a9ef3c08271c9093bc47695765b927352ed4a893176ee",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2010.nc",
+  "sha256": "2db9f5a1542c404bd55c5a5fefb81ca56df4046a7e7a2353f372210508d5bf57",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2011.nc",
+  "sha256": "7d76221f6d9d915dec7d8f2a51d7b5dad1474e3e6d55043e0f903f5e7b9bd67a",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2012.nc",
+  "sha256": "9dc051a7b3be9b6e585e028a95bbd05364389b24c6b976192f57dbdf39e0379d",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2013.nc",
+  "sha256": "974ed92d353551fef3b7c3879bbcf4bce1820f612e3328048592b13e0c459aec",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/pr/pr_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2014.nc",
+  "sha256": "006987ebe850b8ccedd769e626cf2e2ade3c77fe46c0838a2624d4207645f5b2",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2040.nc",
+  "sha256": "009d3f1b98e393216288df49997f32723e514ea26c8a5a6835fe89a86dde1044",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2041.nc",
+  "sha256": "56b1c8d34dc8303bd3e417d53d99d42bb7966a844c70511360503d6144a479b3",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2042.nc",
+  "sha256": "ec849b95415a1e0cdd0ab8f27ff4cdd434f95d756b9a893236fca3c67883daf7",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2043.nc",
+  "sha256": "4b8746eb386ef13f7602d64569163c59d4cfb63f9cfadabbc146238e90169e89",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2044.nc",
+  "sha256": "bdd936e75c5f59707307e43a68dd2f318bea02c8a7cca1766c5f65a3572ede9b",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2045.nc",
+  "sha256": "6c408ad93f91900075ab00ceca650a29ceab593d9bbe1141a60cb0c1b46206bd",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2046.nc",
+  "sha256": "7c52ae4c04aec29e1765b4bb153e61a450cedf102ecddf24de1fb7a4a49af88d",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2047.nc",
+  "sha256": "ee699e1eccaa163cb42eafefa19ead1e72967c51a21031395940b45e0152238e",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2048.nc",
+  "sha256": "0586d8ecc38ef75f941217741ad5b251b763a291d7dddc6d8f2e2cb25b798b1f",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2049.nc",
+  "sha256": "6a3977ec1f59e62c367ee43ba699fc50d22a26b23db0f55eba822ebf5bb59d15",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2050.nc",
+  "sha256": "395fded09eeea77f0e8124e5ca2fc6f93b8631b0ed52c1c3a05dd4d2bf0035e2",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2051.nc",
+  "sha256": "0a27fcec4bdcdabbd47ff81fffc400aed7ce44662f918fc88bc7b22f64673c3b",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2052.nc",
+  "sha256": "64fd9c28b1da9868a7d1f1db8b3eb2682d1085cfd6c838ee7d2705f8aa9ca4f6",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2053.nc",
+  "sha256": "5cca37a39ed15d17c725f876b408a1fd0680027e39a1a6c18c0f22dfc8d18e74",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2054.nc",
+  "sha256": "9a4cdb938021c6e4b5ee3f021d05a3568132f7897391cdbdc0f52bfc746cbb71",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2055.nc",
+  "sha256": "1393af3ce96863dd56eb23b92184f63c67562b6ebad72eec2ba2a7db8fff73c3",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2056.nc",
+  "sha256": "227780a5d7b6b24a9d8783d2b80fc0ecc0ea520699381f8de5630dfe4e7581fd",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2057.nc",
+  "sha256": "dfdf531f1ce081502073a79b88d849ca9cd1e66c04bfe92648edffdf1509e9fa",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2058.nc",
+  "sha256": "7dc51bd729016b9246d71a55d09fcbf8d48b4539b8715e875715aa7cc5ee3f68",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2059.nc",
+  "sha256": "dff79bd60038b93a0fa6401de3b1a470716629a51a1465cbf7113dc1ad0cad7d",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2080.nc",
+  "sha256": "03dba818498b832ec2a771ff6fff9cbc3fab6a6a8abe55c1726be15b66711ce0",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2081.nc",
+  "sha256": "83e234d9d2d48db06c1bc3cfcf39bde4cbe96a1d0baaca930ca8e44c5059d455",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2082.nc",
+  "sha256": "3cdab91870619c28e27c2bcd6935317222ce73eac48fcd053648ab2396f7e504",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2083.nc",
+  "sha256": "92a2ef482e28ebff65fdc628d470b901a7b082f26ce78790dc7e28b002da5b8d",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2084.nc",
+  "sha256": "dcbdd6f372663516142afb71a3ab6f393bc0ef6ae6ecaa2ff18b76119a90e9ea",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2085.nc",
+  "sha256": "122d240fd31bb49a4a5197d89bcabdb4e514bba7619f73143b086efcd620c8de",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2086.nc",
+  "sha256": "6092e4312057a1287bcfac9cc99a1d8f13dd4fbd266e8f0cf0f7d4de780e9c61",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2087.nc",
+  "sha256": "0b2f41dde550e6bfe17f5457428732a1c47f87b1247aec22bc6dfd1cc54674c1",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2088.nc",
+  "sha256": "3c235656e7bd70643fbbd3979e8ba305bab806277f31638a7bc3181f85c95090",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2089.nc",
+  "sha256": "18ab7f5f3a2aeadf634812510bc019eb8bc17f0338066e28f39f0c9623fd9cf9",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2090.nc",
+  "sha256": "4ae1d803fc729b2cdf1fe0394a065ffb6dab9cea8fbe584d3ea7f46503310c34",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2091.nc",
+  "sha256": "0e843d6be2992009436ac0fcd71642ec12d4462637c654497413b1b1810a79bc",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2092.nc",
+  "sha256": "12b6cf16341c4c04781d09218e611aaf696c395f135dc28a29a9c7ded8ff6444",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2093.nc",
+  "sha256": "46f9edd8071e7be8c42bda9cd3da39e585136d7aab2fd77ddc5a39df413489d1",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2094.nc",
+  "sha256": "89a828d9ded26bfddb1e37cc80381a88b7d5424f0a1e0d9497eddbad3c279508",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2095.nc",
+  "sha256": "46c4267f8f9266dbf05c32830d1678290fff2b64a4f1b17c4f0cc32fe7b1f131",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2096.nc",
+  "sha256": "fd8a1a950cc3514dde31d2fca821395fdc5d3f1f1f20a217e9ebd2687d2281ad",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2097.nc",
+  "sha256": "0c01da129cce87989df41ac695e5b6497ad49a56840dfee79ec5073acfab74de",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2098.nc",
+  "sha256": "22a39562253af7e3ccaf77f96696208d5baf4adfa793e9ab41dd2d7a411d88fe",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2099.nc",
+  "sha256": "9ae5624aafa1ab9dcdfc67adf81f435fa6a394acef8ff46d98b8a58c18abd7be",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2040.nc",
+  "sha256": "5efea1e98c8b9099eee0ab4755c5ecb028cdd9e4fb021c250be943afd669378b",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2041.nc",
+  "sha256": "762d2dc82debef6353b00209ad3e01a3ecdfe8814e88a36b25f13b884387c4bf",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2042.nc",
+  "sha256": "18fb5a243d48392151e4daca5eb6ae2a0e0283bb90847fc57d87eb1ce8cddc50",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2043.nc",
+  "sha256": "9ad928395878de87798d5a5ad8082e94d9fd0db6b6a752286372b931fcf0329f",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2044.nc",
+  "sha256": "7a937e9b04660c87346e73c2e17896e750300a2e567958e9dddcd2fcd1360f49",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2045.nc",
+  "sha256": "c190abc056864ebc914f812e9db60486ae5c31631647b45f0ba740e7a2fd6419",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2046.nc",
+  "sha256": "6f358bc32d671d0ee2590a7553af8f847c8740ae91afa85bc7c9f1d4577df728",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2047.nc",
+  "sha256": "2ad0335240d47611f1e6dcb8b33a3d49873ed6b12fcb8b6d5e4f3d82f8956467",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2048.nc",
+  "sha256": "bd1d3c147d38813bd0472759f5cca00fa79e41bd08c24e1d0560d21e8598d527",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2049.nc",
+  "sha256": "a799de63c7fd98bf863494dd6e52572ec11a33fc418020231dcf90f1d5b330fb",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2050.nc",
+  "sha256": "a1d3f9e4e59f9e700fc1a59c81d5af85b004459776521f5b7495ea474924c3d0",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2051.nc",
+  "sha256": "a3f7e40bd70698555e1d58173b10759f85e9c8d509cd3caf995ca44aa2be783f",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2052.nc",
+  "sha256": "77479a9f6cf39c3f3dbd298e18913ad4f6fe95f65ce7bb4ea0d6bdfb0834107d",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2053.nc",
+  "sha256": "11e888dd0c9bfdbc540b878aa0a5645da3a0cd17078bf5895e8c7dc2fa225e7c",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2054.nc",
+  "sha256": "09a8ed267ef589c74ab6fb135c5ed5c59e9d22c5f2477380a28cd16842cc92d9",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2055.nc",
+  "sha256": "df460b2a6bf57494561a44869d59c8eb61e711306a5f6cbbbc761eb69be1dd35",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2056.nc",
+  "sha256": "db664331ec98d23913cd15af27224e7a099b24b1148ff7b1a54d3570505ae04e",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2057.nc",
+  "sha256": "b79238b1861e6fefeda46536c6890868cd94f8636d0eff5cc29c2a115b48aeda",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2058.nc",
+  "sha256": "56ffb9b8ba6054beb935140ac065f673dbc01a847d093e4b119291ac219e1ba8",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2059.nc",
+  "sha256": "cdd13735e78018dbe3588c26453ec3b412d066ec37858da6540ab549a87fcde5",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2080.nc",
+  "sha256": "65abb9e8fa678db208199cf38b864273d7762ee2e9598d9aea68e4fbf252725a",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2081.nc",
+  "sha256": "54e60e747ca2fc439316bbc9aa6efa3b10899fb7acc14949b97ee53357b46e85",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2082.nc",
+  "sha256": "6c6393147a0bc56a7f8f05e1f04dfbc1af8355406abf8fdcffff4138b9e5ac26",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2083.nc",
+  "sha256": "da8241464fb652c5f9e2b147aecb60e729a82131ce21820b8df8f99a68627c6a",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2084.nc",
+  "sha256": "f9b367c1973f7f0db2c014e97e15cd52a86592463cff3442c47d8023ad2b18dd",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2085.nc",
+  "sha256": "65a8506e12d36d4f34b5fe969c5c65908ee0af4b28ba10dee21084b85cfc55f5",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2086.nc",
+  "sha256": "455391490eb13300acc0293860e1bf7cf8aa315dcc6281f8c2c272bcd508e783",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2087.nc",
+  "sha256": "a1d469eb359af65f42e1d7f8c1d387a49931d2773771d6743be38f403d052cda",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2088.nc",
+  "sha256": "466fe48eeb7acaed54e406fc2d7850e45411c3e405dcf39f6f45791fe5a3163a",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2089.nc",
+  "sha256": "39eb21a6c3babe1d6b73d2f9d7cbdf82e5637cbb7cea00e66548649ae569107b",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2090.nc",
+  "sha256": "f9a964ff3ae7b7914cae6a58b315aeb498d0cfd7221bdd6456c2ecdc03e8a1f3",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2091.nc",
+  "sha256": "7820e817e3ba72bc9b7714ecf500f44742447c9f6e4767c14adc6910d8e0c10c",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2092.nc",
+  "sha256": "6c7d1c373c714fa2c5250b1e19a79fa65cf61fdf2e557ff01f2ccf6232d4a6d3",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2093.nc",
+  "sha256": "43af1fa23d716bd3be44bf45e08f0c1f9c6933fb177d2558f6d67c741ee11c16",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2094.nc",
+  "sha256": "c8e25788ff054e6e5607079c6d31937abec02f704913cb1576d49cf63998780b",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2095.nc",
+  "sha256": "7e4e7274b2f81c963dff87388b4f14598eab92e572c66670c30074781058e382",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2096.nc",
+  "sha256": "3ea62cbcfbc11a56db167af2ed40057a0975da0a8758393cb7962c3e04813fa6",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2097.nc",
+  "sha256": "26c15dd114b2f2c984d9c16963da776b6bde19fe7d13784e98cac7f811ccdb62",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2098.nc",
+  "sha256": "7d40660c64f813edd5029a441249b9ebb9717777f8f7d91a664e96996a537b93",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/pr/pr_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2099.nc",
+  "sha256": "eb58dcbb4f907db27ebefdfa4046423e4cec74891106d9e0aaf32f7aa51dadb1",
+  "units": "mm/yr"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1995.nc",
+  "sha256": "853997038649137fe754f112b85d067a9facbda680bbeb4c64d66414e7a37072",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1996.nc",
+  "sha256": "c72c2e56d6f4424298a81fe89e00a23631948abe15b165e05dc7e4ecbf78d449",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1997.nc",
+  "sha256": "2b45173ed1a4e4fc087d5841e3d507fefe94512b66b0a91b5ae00a349061d9ef",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1998.nc",
+  "sha256": "7b06bfb03660cbd76e938f1077548cc25843a7456c2bc7d3accb0abb2294c31c",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1999.nc",
+  "sha256": "96b52736b60cccaf88bd644fbd0a1c6c1e2b0d5b18709722c7f9efbedd439416",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2000.nc",
+  "sha256": "e28694d7ec2f1009ace01f40b71a6bfd378b8274b874657b3cae7af451f788d5",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2001.nc",
+  "sha256": "9aefd2ae8acdc6038e7bc78a900365d0a183bc3ba080c0f6a2920ffb593e6b4d",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2002.nc",
+  "sha256": "7931af2af31739c93b035f06b68891e0005f908025d337704dd54da7680f87f9",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2003.nc",
+  "sha256": "61acd870a2434d8b1020fd100bc0d3856c0e40728565e93b68b1c50ce81e783b",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2004.nc",
+  "sha256": "559e41baf5a482270fb320ad9d9858e82cb8f8cad0691837772dd13b52aa69cb",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2005.nc",
+  "sha256": "f0c10f15eca5d8c4a9b667f76bda50c182cea9b83de4cdbd8bd5efe069ce931a",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2006.nc",
+  "sha256": "5e15f11dce83d9d1187b3f44cfd02d0b4162e2f815157b4ee5458bf370980b2f",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2007.nc",
+  "sha256": "f1af18e684c2dce66af76f395a5dc87d40cfed1c839fe06074f23b79b985bed1",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2008.nc",
+  "sha256": "b661617542d0aedf95fc0d74d10b256b2dc7df5c78218904871f3c3bfc7add22",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2009.nc",
+  "sha256": "03c20df25c35970e92bbc5066c43404868bf55b9f25c076ca8870ff53aa06a2f",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2010.nc",
+  "sha256": "3042cafa4c3e02e8a7733cd3ff6a91c069b0e442935aaadbf776ca49d00ecdb5",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2011.nc",
+  "sha256": "70ba53714db17e1105fad41a6f57228e100ced8df14375238ec52b6cf68ce4f4",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2012.nc",
+  "sha256": "813be96ef48d8a85ee8bfd0fcd70d628897ea9b0404a5ec251553b0848506e64",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2013.nc",
+  "sha256": "8efd861b0fcbd17152ebb60fc6731cf8ef8bf3fd31451b166798ae5b6b034a10",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2014.nc",
+  "sha256": "0f071d02f30fbf2f88c799ab5fc9c194a5a807fbc9687ac200d50977d4821513",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2040.nc",
+  "sha256": "73b825bfaf6255672b5987e6a46b1bfa2f0550014fa8b34409c1834c72c98378",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2041.nc",
+  "sha256": "9ab9442ee8f8a804d9815063e25aa35effbf75c40f7090c6a9702ff0de90b35f",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2042.nc",
+  "sha256": "90902046c06c18bb1f9ff975e6162f5f5d717f852cf728ee60956b7655a04a8b",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2043.nc",
+  "sha256": "a8a823623de66fb4da7baf95ceab79015771880a65c38bc39eccd428abebedf9",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2044.nc",
+  "sha256": "68eb8d8ec7eee3516f221b278c14da33faec064868af6c0a961146a36c2a0119",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2045.nc",
+  "sha256": "2be5358bf4ef48840ac5ae6b37c822063b19a8ca656a8730445266e1beb4b356",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2046.nc",
+  "sha256": "36609423298c0ae9107ae4b3371efd86df283b89c6daf265e4258d1d031e486a",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2047.nc",
+  "sha256": "33fd959060e89356f9b09b2982e1b515c56b0f106b19d7d407914d86c65b209b",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2048.nc",
+  "sha256": "bf4cd612a183b1671d44fe60d280d22a67067faefa44ffa4ae4bf9e3d291464b",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2049.nc",
+  "sha256": "f636ef35d0e81cf3b5a414622a244bc0c50c47d5912b7c08efa99b0c2fd6c0aa",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2050.nc",
+  "sha256": "ba57381c3e08b00984ff0c252a075032334314f10cc4161c0d5b9c14f94df655",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2051.nc",
+  "sha256": "7a8cc8ebf7c18ab3e2b9b93058a9e7023c5362ce88fc1c6e1fa769d411531ea3",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2052.nc",
+  "sha256": "268b097e3ded4abf400ef6f12f30562efef243290d1213c928f1305f98c0d20c",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2053.nc",
+  "sha256": "29a855cf3991984e18acb33a26a21a3ccb0e0c091bb9f62be562afbe5f9914f8",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2054.nc",
+  "sha256": "a182aec49d87bb54f4e3719b46fe69fcc560b46d57b0df1381839f9cf6812121",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2055.nc",
+  "sha256": "8c3fba06c61f99a6fd41994c0de4804604248ae4445664360eb595b0abd9738b",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2056.nc",
+  "sha256": "3de279fd3fe58cd4b34456af0d85a525a16d9fe405f70656d465372e6d30daea",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2057.nc",
+  "sha256": "c432a178dcb8c3f86fa0658377e770a86b0ded475964a459ae4b4b2ac527c60d",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2058.nc",
+  "sha256": "9a5f0753dcb9fc9c68b078d43b732f89fbd078a27f3dd2dcde58e96d8d9e2519",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2059.nc",
+  "sha256": "f6576ebb3b0accd958f79202ccf7dc6e72d2ade27b65d971e58ac139a9907287",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2080.nc",
+  "sha256": "1f20e4107a4146b05891caa2d3d3d952e402c6fbcf889b62419e936cfd371639",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2081.nc",
+  "sha256": "d8bf34147e320a95dba80aea7d6d1b0b6ff9a7f6c272a755d9ab43e2dfe5dfed",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2082.nc",
+  "sha256": "068241da88a397e8798515925f0bd6f73358201a4f4c8e4400745b5cc5f9ed0b",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2083.nc",
+  "sha256": "dae50abc1d29e1b4fa7fd175056deaf3033c1fdab77ee7fe5d831fb450219d25",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2084.nc",
+  "sha256": "4cd13a3401aad8374f2371d12f9fb6b45fb71142399c1caef1f96c5ddaeaabe4",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2085.nc",
+  "sha256": "c3c2615537777a56eeaecdfd3622f9d69d36c74216e5bb47910f8d814d66803a",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2086.nc",
+  "sha256": "a385f634e26d9d86b0ee8c481c2db5602986892991e848cb6fb9a92c6eba60c1",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2087.nc",
+  "sha256": "687c9a81eaa23aab7bbf079c9257fd604dc965acafab3fbd1711a8a0d2427489",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2088.nc",
+  "sha256": "27eea74f98765bb020d2e2adeeab2dc09de776e1546dbcc6955c261b2f135c2e",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2089.nc",
+  "sha256": "6c90ee1239a7f1683b1898c7ad7dd43b5c42e652e250389b748e3fbe25f26ffe",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2090.nc",
+  "sha256": "c860e014aa4e9276af322333abb488772f88bad619092b3163aab72a0e1aa937",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2091.nc",
+  "sha256": "bb591b72ad923574ede9574b60aee0037c1792fe24e31c2efa60beb9a12190d9",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2092.nc",
+  "sha256": "17850f375fba7578c21911f1d51cb3536dc59a914c54cf21594117b168295055",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2093.nc",
+  "sha256": "b637f7ed0b4968a96a449d77b4dc5a11613f55f7e1b81b1126b11a8b67f14b05",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2094.nc",
+  "sha256": "e2efafd66628a03019f550bff6d8547d353eb85cfb0e97d440a4e60d35cde838",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2095.nc",
+  "sha256": "bc1c218aea764bae09579b709098b20647c5ad5e61ce41ae1d07b2cbb9ae4f57",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2096.nc",
+  "sha256": "6806d0915eff23c0cb3d2531775dd5c0047ed689741a4889801d77db506bf943",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2097.nc",
+  "sha256": "152a3b6a73c77771b559a364c8230a8b37d30dceab5be6d88a8af3c21cc418eb",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2098.nc",
+  "sha256": "c8fb066a9c3e98ce586fceacf977310804a2de63658640a2977a7b724b267397",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2099.nc",
+  "sha256": "e0ecc701baa3edf5b52ab8c1c54ac5fa7c072cd27d22abfcbede1fc22b3d0785",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2040.nc",
+  "sha256": "b5414e35e36c1649944b5e42b7e5c21a9d4aeb0c26313624d23a52945642c902",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2041.nc",
+  "sha256": "ee4d47b0bd2bf4ac57ce9786e2c4fd6c9d6d162fac490a5cbc6e77259aef5237",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2042.nc",
+  "sha256": "a9747d97129bcb1fcb06a70bd1cefc907f2811d2bc9cc71da620b56d85ad6704",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2043.nc",
+  "sha256": "f916845136546215f062dffbb80107cdda0023fa97c55295655847e53fd966b6",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2044.nc",
+  "sha256": "3966dc912d756c39f8a15535729979554f7f5840420c169a95039e713483d26e",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2045.nc",
+  "sha256": "a2af87c6f595eddc7e68812a31aa4a5272d3a69c2dc1bdaf426d51ed13e293bd",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2046.nc",
+  "sha256": "2acf0fda30e9b1f1fece2aebf12dbdf1135b0f9e900d08a723444a0b37385170",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2047.nc",
+  "sha256": "3be5509565bc8f1bf9d89b027f0602b7465d806a9b031d5d877db2cbba45a36e",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2048.nc",
+  "sha256": "0a935196e37be10726465d9fb08ad7223fc92969fb67ac2ca87cf6b2439926db",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2049.nc",
+  "sha256": "67c9a75309ea849d4e0f48f979d679de0884bb47ff82281d2d978989139b236f",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2050.nc",
+  "sha256": "0dd5cc59084d41f768ef8a4d0648b2e89052ba8653bd7f035f1dc204554b3095",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2051.nc",
+  "sha256": "e6ab565e8ddb3adc907e98c13150028ae06d0f5a5eda586a3b5a1bad3a37274a",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2052.nc",
+  "sha256": "e5a5b3d26126de0144697bf658d9c280bbb9e1747ec45994c98943acc39894e0",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2053.nc",
+  "sha256": "552e267ec2bc890101c82eaa11eff0ddad88850cce952a96c2267877c528ceeb",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2054.nc",
+  "sha256": "451eb45ac8cb7c78050d6c1650d57530c3fa8a416d80ca0231634dc386c9287d",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2055.nc",
+  "sha256": "a9c68a0eee934c1389750a0fc3c1a7f817182e5d4ca143377b25c6880bf0c607",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2056.nc",
+  "sha256": "901bfb7bde62f6e9b1a9c7953ab023f9862184c1abefffdfba1e3b35ef427b2f",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2057.nc",
+  "sha256": "b09451d2c28db9a0972766085f38bc65a33d049cd523389f0fa65d4c8e348e70",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2058.nc",
+  "sha256": "acc97bcb3b472932f28e7cf17e7c890e72d47fe8140e3d291cc37a320c135a44",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2059.nc",
+  "sha256": "ec87cab6d7db7951c2c4fb137ef3f1878f225273ea69d2c1266c486f059c4326",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2080.nc",
+  "sha256": "156021b0ecc2a09cc937f584a779f3ccf117f1bb8b478ee94e325ca8940ed291",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2081.nc",
+  "sha256": "bb0a45a36c5c490ddcc366107a6e611a423ef8470c997f9e4fc5194ef836bbe7",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2082.nc",
+  "sha256": "ce69612b9bf39731ae13adfbcbb6fccaeb2091ba55a945ab3bb62303eedb584b",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2083.nc",
+  "sha256": "2176f9487c6a937936174c945134d1b0d9778433c83eca8eb6db050d25a6ae0f",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2084.nc",
+  "sha256": "0d1aeec7a4828a81682545758fe138da1d0da872cae49a16691bb04271d7d155",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2085.nc",
+  "sha256": "59c4b1ff8b93ac22148d210e4efcbdf63ad942f61687adc7e141906d1bfd6f92",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2086.nc",
+  "sha256": "ab0a434528930f3d33fdc9607abc316d238c8e1ea576e984a82da4620dee97f7",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2087.nc",
+  "sha256": "75c678e70382691f0ad8576028cabef24299a2696203d1d2741d6fc9191bcb51",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2088.nc",
+  "sha256": "0b359fc571561cd7c5e573294495a74956aa1f9f7fa0abc4afc220fbd3e0d30a",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2089.nc",
+  "sha256": "9634f1a72802d1fc61f323bf3f1168b375929382ae99f06e9d74319ae06865be",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2090.nc",
+  "sha256": "046d4b9a0dac996f41f0d78e5a9c4523b2a324133b04b59ff02013d868baff35",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2091.nc",
+  "sha256": "ca38372a0494560b9d3e382d27fd800c39412bdd16a889797e48521f8f7cc023",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2092.nc",
+  "sha256": "5fa964b84276978a8b253d5efd1ad94e6ebf762189c39f740c549724ce58aa74",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2093.nc",
+  "sha256": "5b6177ac884e4dd0a487382cf06a2e078bd80a7bda5dd41fd69466a5aaa514ed",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2094.nc",
+  "sha256": "7df6c41ef0cf516a6621f0af60d8f16553019c9e517fa5d06e0d4e7676d261a0",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2095.nc",
+  "sha256": "7b77f74a4393e8fcdd5ad24e1dba4341ba75eacb7b8701ac3e0aaa0175305594",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2096.nc",
+  "sha256": "5b922be62ebc0a79e88c90e9273c45fc3d7cc8fbc91c343c0bf4563f98c6dcbe",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2097.nc",
+  "sha256": "22b7804ade3a204433aa8b1d63b295ca49e9b12f40d95442c60213fbf2e3958c",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2098.nc",
+  "sha256": "ad25f2454386f579b0a35a42a13fccd2af14bd1e323e47bc51861f66e2521915",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2099.nc",
+  "sha256": "b722f7387095ccad52d41042ce82abf362bae0f9a2bb45f54e2f5d18f0456c8a",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1995.nc",
+  "sha256": "5cd28eaee91c997cb3198811bcb7707e0687d3e8797da9a4955a70a5a12170db",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1996.nc",
+  "sha256": "da39d3a7186f1dcf67efe8a00d50610a87e6cf3e0cfc43e0971782d720cf7430",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1997.nc",
+  "sha256": "c4fc4c7bb49a8b3e506f4fd0a141b5d247fdb1096fec83ba40f1cd2dd0b61584",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1998.nc",
+  "sha256": "1c91607b1ae417ffc313a11ea6eb714476d7b5705a0e7ed2e42030b299630347",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_1999.nc",
+  "sha256": "7d90959e74c8e7494d6140781de4b0c6be81b771f95054651a38e2458d841d46",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2000.nc",
+  "sha256": "b4782387a20619247e4b1e20987526a4da9c524f25cebdc6cde6d016cbc8172a",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2001.nc",
+  "sha256": "be2d033ad1e589945f49e064b50fb71c428192cb0bf958c1aef0e21d9b30237a",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2002.nc",
+  "sha256": "28b44377a6344934d742b7923a32bcc37c7c9bc8a78fdf82635b13b35ba40a5d",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2003.nc",
+  "sha256": "744305a401f313983072a43574bfdba08c8596bb5d203da7108ec5437e82c5f8",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2004.nc",
+  "sha256": "e2451a6e9b4cf5fa5175923f8847aa4896f6a38b46a533dc535d6c1cc28abe04",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2005.nc",
+  "sha256": "43fc20f989f21c9c0c811c35bbcb0b9b5b2fa622cae408e433c2e9528631eff3",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2006.nc",
+  "sha256": "1a572b97d3fda89d8e01efe292d406bc675fd1f57ba68d3443cc9e1631480b58",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2007.nc",
+  "sha256": "137382150f44c1debee299517225eca60f63462c5b55fc4ff70ed7f3a4419a20",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2008.nc",
+  "sha256": "f5a663bd5670d5accae588884505f04a36580bd993f84d36829f9b7f7f99c4ba",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2009.nc",
+  "sha256": "81dbd4f3491b994f669e736c7e37fbc9469b2e7191277cb14b59bf50776c7acc",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2010.nc",
+  "sha256": "76aabc8f6bec32956c6bed81f39ae024b74fc918cba07112b3df09202c98753e",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2011.nc",
+  "sha256": "aa6ea5e44915bfffbf01a5106229d3ab87416d86f30e378451d993afe5901a26",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2012.nc",
+  "sha256": "f3b1ca8ecb61fd079731da04745a437703b1715310ea152253080be02ef4f1f3",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2013.nc",
+  "sha256": "458ec55849cc000724477dc57d6b066327b191863c33f521e86a342eb70f3a7f",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/historical/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_historical_r1i1p1f1_gn_2014.nc",
+  "sha256": "af65c4e33382bf17d2cd59a80094e8b17f79eb2f5574ba777ea5e0ad4d20d851",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2040.nc",
+  "sha256": "b366b03ae2d260cade79977e81f0d7a72ba203a12718e7e211e56ef3d4215a8e",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2041.nc",
+  "sha256": "b397c3a8749e9abffcffefd43d0abb2daf1dfab8d4b447e97a86abcde2ed03f6",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2042.nc",
+  "sha256": "0e5f62c91d159c14d1b2630e3c3feab3f19c7e94a2857dd42c7d198f3339c654",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2043.nc",
+  "sha256": "f2e8be1a954e07cc22a16449b6f350eeedfbfd29f2e2d8d3080a4601babbec76",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2044.nc",
+  "sha256": "b36aaa15cb20dc5ac3c4f91506b58d5f90040af38d400ab6db3efddd4790f64b",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2045.nc",
+  "sha256": "7f5abbb1fc8aa290bc14201363952f0ca71e19715280166d207befd600f263d7",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2046.nc",
+  "sha256": "6bd2d15a7ce2dcd7ac79e27a4ce903ab6233b2ca4f8fc84adbab1b1edf9c0576",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2047.nc",
+  "sha256": "9561e99ba03f01265902f39e1e336855612cfd186c91d210500ae3ba14b21187",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2048.nc",
+  "sha256": "17498a6e2980d5501fad7a4b2521babf57ff7c382e2a284951c36e6101e6f078",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2049.nc",
+  "sha256": "adf00fcfb4d368c5d372cdfc1fea6a8c0748b42e757288d6f690929a0c1c91ef",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2050.nc",
+  "sha256": "b3298c4b7b21acec817ebced5103e96820ef9d1e4a04529207e3d7bcaedf1845",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2051.nc",
+  "sha256": "874d39b9fc79b46e2c543f92d522e0e597484168ee41d1e79465bd59525d999b",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2052.nc",
+  "sha256": "ad387d6c3070a53239215fb30a55073f127445a682a696a790e06b60164f9e0d",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2053.nc",
+  "sha256": "3c6a48f516b1ddd756d026818877863fd4068f1014ecd6a74bf5522a226b0e62",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2054.nc",
+  "sha256": "fd982ee5205da36ac73bece28bd1ef462dc279917a27a0f3e148828b146e06ac",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2055.nc",
+  "sha256": "f5de78cdf4258bd6e846cfdb3e7189d089954001185931192d9f6a08397f8329",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2056.nc",
+  "sha256": "7c1e972d6941846cf096b76fdd9100bf35cd172464e5f7abbabaca4e7eeb3d5d",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2057.nc",
+  "sha256": "3d413cc221f02ea220de25ca66273deb925691083007858f5e2763949c664c4a",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2058.nc",
+  "sha256": "ddeb70baae50bafd8f715fdfda56599f44a3c264e61c6d4382a932ef2cef7b56",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2059.nc",
+  "sha256": "21668a7431ff28c9b7ed8ff119bd8450bce12100bb1d6f3a36046d013b37a646",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2080.nc",
+  "sha256": "7519118d0c6a684092bb418cd04f748f73a35f4485987efed5f7459979e08a45",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2081.nc",
+  "sha256": "737609daaa6ceacaf210024e15673f30eb267e4f7208b26445487fef9c985bc6",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2082.nc",
+  "sha256": "893c5234873d5091fcdf88feb84dcf4a0f36bb469b7e50bafb37569da3b938a4",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2083.nc",
+  "sha256": "e9cdab818f6827d157249be07382de9ed9e211ea63e76bd5226f74eef3f72e5f",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2084.nc",
+  "sha256": "845fc7df9f186714c65ca33254e23c631897e3c2e4a6057355c6cf5b4acd4822",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2085.nc",
+  "sha256": "8e8395fc4a95b9e793c7bf6e6db9fd68b475c3cb23ba6b2ac27d349e4c83c81c",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2086.nc",
+  "sha256": "54dd12f5789e3b1da94b49efe729cd2313389f1123efb41d2952ed0db2cb7709",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2087.nc",
+  "sha256": "361773b187222f7a2048d84b0f68c94097de6acd1f9ac681d13f8af1f4b58e8e",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2088.nc",
+  "sha256": "e90182f7e5f4ca3f786b14a0a788eb4cd8773d9d1b54876ee0d579097ec5a953",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2089.nc",
+  "sha256": "32053cde471e7d2d53d4707096e4967c23f25b1686654faa63ec325d29a180be",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2090.nc",
+  "sha256": "c709c7d4706203d235767420e59952f03a9f6667e1ea8e6f1d0cef29065f0b0a",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2091.nc",
+  "sha256": "5a9dbd5327b0f0d691ac8c1d86638af28cda508b089237bcef45069d7c18ed28",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2092.nc",
+  "sha256": "d146f9b02b2798c749ef6dd60a178a78c354de986b51e8c3dc8811bf9650b80f",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2093.nc",
+  "sha256": "74f90759fe77454c7061817bcea3584aa8224084e0e2c809714b245ceaf09da3",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2094.nc",
+  "sha256": "1f6e3673de2a3583a902bfc54ea69a0ba2075cba395c3f830b7e209b8213a8af",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2095.nc",
+  "sha256": "729a34adec2b42e5272dc97d69e499fe30b864b3fef259d5cc19289c11819e3c",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2096.nc",
+  "sha256": "37c7ea5170e1956ac70472da402d1d8a042c7683e7bbc91dc33e9959f199734a",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2097.nc",
+  "sha256": "43b4ea8bda5bc23ee0700b0be22ffc7a61a60854124b923e9a3fc82a333800c4",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2098.nc",
+  "sha256": "111302b8b8db44c6483d57f86fbb46830b7f73ad1d4942e91f1484bab633036f",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp245/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp245_r1i1p1f1_gn_2099.nc",
+  "sha256": "06471950d11940e14256abd4276da18dc5e3861e111724fd9ce3514eb259c885",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2040.nc",
+  "sha256": "a2d2773f88e2affcb57b0fda33a31d1647b7badf3db8f2baaafd9bf4ef20c310",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2041.nc",
+  "sha256": "0b5d0fb5fa261c0bd42cdea22b67a643031d8de67c83a40d9f5e059c3b239a2d",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2042.nc",
+  "sha256": "8de38df4bac5406d5966f68740fd1fefbf9b346e8f06eb2a08748a85b2e5725d",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2043.nc",
+  "sha256": "ccb1c05baa22849e89c16217a9dab791de9e42976f40eb24a4c9f0cfcc213b2d",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2044.nc",
+  "sha256": "807068a7156c09ce011292ae6583051c63a33c5fbba74c3dbc4d94d35740b528",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2045.nc",
+  "sha256": "8699524e4203a4d224bbac98aa1c206dcb001643c728ab202c84638e3dc43195",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2046.nc",
+  "sha256": "2c963ef388d293bc4197420251bc62753b590acc5237b852444727c06b125176",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2047.nc",
+  "sha256": "a20b1b883a0366de47cbe2beb7a9d3f4e871cf7783631c748c6684d0ba5ada58",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2048.nc",
+  "sha256": "fa667712a4d169746f713bffb6843b51006db1f525902bd87fd7881e63b7fb86",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2049.nc",
+  "sha256": "75982c1fa397446d16969b7faf286e30a8c7c85d2a574bab3fccd11a75406673",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2050.nc",
+  "sha256": "37b197ea780661bc234c8c749bbdc0c1cb1b0b193cf15605f2a8a60ca4e674a6",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2051.nc",
+  "sha256": "fd6544be0a9aae5a8d736ba25c097b096eaf7b34ffb6c7b8df52fe7cdaaed98c",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2052.nc",
+  "sha256": "85ab802f59105a7076af4f17a2857fb13e7cc629c090bf9586813d3b9a36e558",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2053.nc",
+  "sha256": "8f52f8a960d86e5ec4fefad71965de59cb61f9c81ab512e17ce21a68df66ee0c",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2054.nc",
+  "sha256": "4571183ebc7f2a0428bf0293f845cde02ef1a374e0244136b449684e2c9c073c",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2055.nc",
+  "sha256": "d9e131904cb95f4421762b408367bc41747bf31855aa61574e68a9d94c0d402e",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2056.nc",
+  "sha256": "8e681ceee957fd6075c8c2ccef170e98195ddeabda56c50a4d8c29885ddfd026",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2057.nc",
+  "sha256": "c91844b93c8e610cbd996429f10a927e3b079af906ef7c5e4102a6cdb04cc7a3",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2058.nc",
+  "sha256": "c109f1e3eb61f485fc88ac4d4f636a88be2761e11deae82af492d9d8e6b4d13c",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2059.nc",
+  "sha256": "6863dc60dff57edfa749019aad26ba42901089042cf64eadefaf2b960bf97571",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2080.nc",
+  "sha256": "13daef0bac93a5cd214800fa9a35c651e7392030805a3eb03b2311a52fd1b678",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2081.nc",
+  "sha256": "72e73838d8f0e4496623c8871d42a64de75e7d3bffca4e50d7103158c5bb0295",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2082.nc",
+  "sha256": "25952192dd5b615875a5ab5da0b6d63af8f85b8a89125c010b814272519f5300",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2083.nc",
+  "sha256": "64a64471c1676509729a4c0c71ba5a94e97243367e9620e99ebde91740c45f2c",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2084.nc",
+  "sha256": "20d1e22d7ba05db421df7d9ba278b0f3a9218249b343769332e420af6551f155",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2085.nc",
+  "sha256": "ca5f2bbe2cf49f33d64fdbaf0f75c9712cfa18899eb0ab513e0e88901e98cab5",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2086.nc",
+  "sha256": "b48f69df391b6c9bdd55f0139298ba1cdfdd81398688135a2047a4ed710a8fb4",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2087.nc",
+  "sha256": "24e935f3d1527bebeb0e729463e689a60be5ca6fcf6e8ca5b0e20d5b83862d6b",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2088.nc",
+  "sha256": "f54274f0e0dd6fd0aeebef0cb68b7006e676d945508615dffc351b7f9fa7a10c",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2089.nc",
+  "sha256": "41b16a2e5bc6c2f13b629a83cb6aa7c96ca29a41ad695a5532e62ba48e59ce3c",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2090.nc",
+  "sha256": "85ce0ea46aa0953495fdac464ff35349a4bccc41390377e68f34c3d85963952e",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2091.nc",
+  "sha256": "49f61d2009b790bae955adafa591caf4366c82c2fc3c14d9831cc06affa41fd7",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2092.nc",
+  "sha256": "c0c3bfa065f15ac008609fbecbe9ee95d2793fc706e28e72a80741d56a71f092",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2093.nc",
+  "sha256": "0e48e699d7e54ba5049e24f9f84c001c6b096da1db4957a53556729eca0dc0f1",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2094.nc",
+  "sha256": "642be8c2930d4a095d8f759314f0b35b03eaec44428fcf36ec3d469b02dacb73",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2095.nc",
+  "sha256": "959755db683f5d5af5faa1c746c27922378a88f3d4abf5268d34151c67c506ea",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2096.nc",
+  "sha256": "5afd0dd763e15674384e3fba9b02044e46507e95054d1513d939b3874401a1fc",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2097.nc",
+  "sha256": "94208ff31d68fe6097482cb4e7d97f7e9689e6ef1573259120b7cf11817cc396",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2098.nc",
+  "sha256": "28e46d18d5701b5c86906c7c4d9132c7968a43b2e3de32dacdebca446751ed7e",
+  "units": "C"
+ },
+ {
+  "url": "https://nasa-nex-dcp30-cmip6.s3.amazonaws.com/annual/ACCESS-CM2/ssp585/r1i1p1f1/tasmin/tasmin_ann_ACCESS-CM2_ssp585_r1i1p1f1_gn_2099.nc",
+  "sha256": "d367a0839a3bd786612d2a3032dfddcfa611badc96744b9e8e391e847058e470",
+  "units": "C"
+ }
+]
