@@ -140,16 +140,135 @@ export async function lookup(url, root = base) {
     }
     return list(found, 0);
   }
+  if (kind === "outlook") {
+    if (sub) missing();
+    assert(/^\d{5}$/.test(id), "Provide a five-digit county FIPS");
+    const scenario = opt("scenario", /^ssp(126|245|370|585)$/) || "ssp245",
+      period = opt("period", /^(2020-2039|2040-2059|2060-2079|2080-2099)$/) || "2040-2059",
+      change = opt("change", /^(similar|outside|gain|loss)$/),
+      nativity = opt("nativity", /^(Native|Introduced|Both)$/),
+      habit = lower(opt("habit")),
+      q = lower(opt("q"));
+    end();
+    const bit =
+      1 +
+      4 * ["ssp126", "ssp245", "ssp370", "ssp585"].indexOf(scenario) +
+      ["2020-2039", "2040-2059", "2060-2079", "2080-2099"].indexOf(period);
+    const [regions, plants] = await Promise.all([
+      bin("atlas/outlook-" + id.slice(0, 2)),
+      bin("atlas/outlook-plants"),
+    ]);
+    if (!has(regions, id)) missing();
+    const rows = [],
+      counts = { similar: 0, outside: 0, gain: 0, loss: 0 };
+    for (const packed of regions[id]) {
+      const k = Math.floor(packed / 131072),
+        status = ["Native", "Introduced", "Both"][k % 3];
+      const [symbol, name, common, rank, habits, spatial_auc] = plants[Math.floor(k / 3)];
+      if (
+        (nativity && nativity !== status) ||
+        (habit && !habits.some((h) => lower(h) === habit)) ||
+        (q && !lower(name).startsWith(q) && !lower(common).startsWith(q) && lower(symbol) !== q)
+      )
+        continue;
+      const baseline_similar = !!(packed & 1),
+        future_similar = !!(packed & (1 << bit)),
+        trend = baseline_similar
+          ? future_similar
+            ? "similar"
+            : "loss"
+          : future_similar
+            ? "gain"
+            : "outside";
+      counts[trend]++;
+      if (change && change !== trend) continue;
+      rows.push({
+        symbol,
+        name,
+        common,
+        rank,
+        habits,
+        nativity: status,
+        spatial_auc,
+        baseline_similar,
+        future_similar,
+        change: trend,
+      });
+    }
+    return {
+      county_fips: id,
+      scenario,
+      period,
+      counts,
+      total: rows.length,
+      ...list(rows),
+      method:
+        "Only locally recorded taxa with a climate screen. Gain and loss describe crossing the historical similarity threshold. Neither forecasts survival or local abundance.",
+    };
+  }
+  if (kind === "us") {
+    if (id || sub) missing();
+    const q = lower(opt("q")),
+      family = lower(opt("family")),
+      phylum = lower(opt("phylum")),
+      min = number("min_records", 1, 1, 999999999);
+    end();
+    const matches = (await bin("atlas/us")).filter(
+      ([key, name, , f, h, n]) =>
+        n >= min &&
+        (!q || lower(name).startsWith(q) || String(key) === q) &&
+        (!family || lower(f) === family) &&
+        (!phylum || lower(h) === phylum),
+    );
+    const page = list(matches);
+    return {
+      total: matches.length,
+      next_offset: page.next_offset,
+      items: page.items.map(
+        ([gbif_key, name, authored_name, family, phylum, records, field_symbol]) => ({
+          gbif_key,
+          name,
+          authored_name,
+          family,
+          phylum,
+          records,
+          field_symbol,
+          source: "https://www.gbif.org/species/" + gbif_key,
+          occurrences:
+            "https://www.gbif.org/occurrence/search?country=US&taxon_key=" +
+            gbif_key +
+            "&has_coordinate=true&has_geospatial_issue=false&occurrence_status=PRESENT&basis_of_record=HUMAN_OBSERVATION&basis_of_record=PRESERVED_SPECIMEN",
+        }),
+      ),
+    };
+  }
   if (kind === "field" || kind === "climate" || kind === "checklist") {
     const plant = async (sym) => {
       assert(/^(us-)?[A-Z0-9-]{1,20}$/.test(sym), "Expected a field symbol");
-      const group = await bin("field/profile-" + bucket(sym, 128));
-      return has(group, sym) ? group[sym] : missing();
+      const k = bucket(sym, 128);
+      const [group, addition] = await Promise.all([
+        bin("field/profile-" + k),
+        bin("atlas/detail-" + k),
+      ]);
+      if (!has(group, sym) || !has(addition, sym)) missing();
+      const { photo_links, analog_model, ...extra } = addition[sym];
+      const detail = { ...group[sym], ...extra };
+      if (kind === "climate") return { ...detail, analog_model };
+      return {
+        ...detail,
+        climate_screen: !!analog_model,
+        photo_links: photo_links.map(([photo_id, observation_id]) => ({
+          photo_id,
+          observation_id,
+          source: "https://www.inaturalist.org/photos/" + photo_id,
+          observation: "https://www.inaturalist.org/observations/" + observation_id,
+        })),
+      };
     };
     if (sub) missing();
     if (kind === "field") {
       end();
-      return id ? plant(id) : meta("field/summary");
+      return id ? plant(id) : meta("atlas/summary");
     }
     if (kind === "checklist") {
       if (id) missing();
@@ -159,14 +278,26 @@ export async function lookup(url, root = base) {
         photo = opt("photo", /^true$/),
         flower = opt("flower", /^true$/);
       end();
-      const rows = (await bin("field/catalog")).filter(
-        ([symbol, name, common, f, r, p, b]) =>
-          (!family || lower(f) === family) &&
-          (!regional || r) &&
-          (!photo || p) &&
-          (!flower || b) &&
-          (!q || lower(name).startsWith(q) || lower(common).startsWith(q) || lower(symbol) === q),
-      );
+      const [catalog, flags] = await Promise.all([bin("field/catalog"), bin("atlas/flags")]);
+      const rows = catalog
+        .map(([s, n, c, f, r, , b, l]) => [
+          s,
+          n,
+          c,
+          f,
+          r,
+          !!flags[s]?.[0],
+          b || !!Object.keys(flags[s]?.[1] || {}).length,
+          l,
+        ])
+        .filter(
+          ([symbol, name, common, f, r, p, b]) =>
+            (!family || lower(f) === family) &&
+            (!regional || r) &&
+            (!photo || p) &&
+            (!flower || b) &&
+            (!q || lower(name).startsWith(q) || lower(common).startsWith(q) || lower(symbol) === q),
+        );
       return {
         total: rows.length,
         ...list(
@@ -195,6 +326,28 @@ export async function lookup(url, root = base) {
     if (!has(group, id)) missing();
     const d = group[id],
       p = sym ? await plant(sym) : null;
+    const model = p?.analog_model;
+    const scale = model ? await bin("atlas/scale") : null;
+    function analog(values) {
+      if (!model) return null;
+      const v = [
+        "mean_c",
+        "precip_mm",
+        "frost_days",
+        "hot35_days",
+        "growing_days",
+        "coldest_c",
+      ].map((k) => values[k]);
+      if (!v.every(Number.isFinite) || v[1] <= 0) return null;
+      v[1] = Math.log(v[1]);
+      const z = v.map((x, i) => (x - scale.base[i]) / scale.scale[i] - model.center[i]);
+      const distance = z.reduce(
+        (sum, y, i) => sum + y * model.precision[i].reduce((a, b, j) => a + b * z[j], 0),
+        0,
+      );
+      return { squared_distance: +distance.toFixed(4), similar: distance <= model.cutoff };
+    }
+    const historical = analog(d.baseline);
     const rows = [];
     for (const [sc, years] of Object.entries(d.projections)) {
       if (scenario && sc !== scenario) continue;
@@ -211,6 +364,7 @@ export async function lookup(url, root = base) {
           }
         }
         rows.push({
+          analog: analog(values),
           scenario: sc,
           period: year,
           values,
@@ -224,6 +378,16 @@ export async function lookup(url, root = base) {
       baseline_period: "1995-2014",
       projections: rows,
       symbol: sym || null,
+      climate_screen: model
+        ? {
+            baseline: historical,
+            training_cells: model.n,
+            spatial_auc: model.auc,
+            cutoff: model.cutoff,
+            method:
+              "Regularized squared Mahalanobis distance. Similar means within the 90th percentile of geographically held-out occurrence distances. AUC compares presences to background, not survival. See methods.",
+          }
+        : null,
       historical_counties: p?.sample_count ?? null,
       p10_median_p90: p?.range ?? null,
       method:
@@ -248,6 +412,8 @@ export async function lookup(url, root = base) {
         "harvest",
         "sources",
         "stats",
+        "us",
+        "outlook",
         "checklist",
         "field",
         "climate",
@@ -311,7 +477,8 @@ export async function lookup(url, root = base) {
       const habit = lower(opt("habit")),
         listing = opt("listing", /^(Invasive|Noxious|Legal)$/),
         locality = lower(opt("locality"));
-      const color = lower(opt("color")),
+      const original = opt("evidence", /^original$/),
+        color = lower(opt("color")),
         shade = lower(opt("shade")),
         bloom = lower(opt("bloom")),
         drought = lower(opt("drought"));
@@ -324,7 +491,11 @@ export async function lookup(url, root = base) {
           (!locality || listing) &&
           Number(ph) <= 14,
       );
-      const evidence = month || photo ? await bin("field/flags") : null;
+      const [evidence, atlas, regional] = await Promise.all([
+        bin("field/flags"),
+        original ? null : bin("atlas/flags"),
+        bin("regional"),
+      ]);
       let location = null;
       if (state) {
         if (!(await meta("states")).includes(state)) return list([]);
@@ -352,21 +523,20 @@ export async function lookup(url, root = base) {
             .filter((a) => !nat || a[1].nativity === nat),
         );
       }
-      let skip = offset;
+      let total = 0;
       const result = [];
-      for (const [key, usda_symbol, name, common_name, rank, habits, a, flags] of await bin(
-        "regional",
-      )) {
+      for (const [key, usda_symbol, name, common_name, rank, habits, a, flags] of regional) {
         if (location && !location.has(key)) continue;
-        const f = evidence?.[usda_symbol];
-        if (photo && !f?.[0]) continue;
-        if (
-          month &&
-          !(state ? [f?.[1]?.[state]] : Object.values(f?.[1] || {})).some(
-            (m) => m & (1 << (month - 1)),
-          )
-        )
-          continue;
+        const f = evidence[usda_symbol],
+          e = atlas?.[usda_symbol];
+        const photo_count = e?.[0] ?? f?.[0] ?? 0;
+        if (photo && !photo_count) continue;
+        const hasMonth = (arr) =>
+          !!month &&
+          (state ? [arr?.[state]] : Object.values(arr || {})).some((m) => m & (1 << (month - 1)));
+        const specimens = hasMonth(f?.[1]),
+          community = hasMonth(e?.[1]);
+        if (month && !specimens && !community) continue;
         if (q && !lower(name).startsWith(q) && !lower(common_name).startsWith(q)) continue;
         if (habit && !habits.some((h) => lower(h) === habit)) continue;
         if (
@@ -375,7 +545,7 @@ export async function lookup(url, root = base) {
         )
           continue;
         if (
-          (color && lower(a?.flower_color) !== color) ||
+          (color && lower(a?.flower_color) !== color && lower(e?.[2]) !== color) ||
           (shade && lower(a?.shade_tolerance) !== shade) ||
           (bloom && lower(a?.bloom_period) !== bloom) ||
           (drought && lower(a?.drought_tolerance) !== drought)
@@ -384,10 +554,7 @@ export async function lookup(url, root = base) {
         if (ph && (a?.ph_min == null || a.ph_max == null || a.ph_min > +ph || a.ph_max < +ph))
           continue;
         if (minF && (a?.temperature_min_f == null || a.temperature_min_f > +minF)) continue;
-        if (skip) {
-          skip--;
-          continue;
-        }
+        if (total++ < offset || result.length >= limit) continue;
         result.push({
           usda_symbol,
           name,
@@ -395,20 +562,24 @@ export async function lookup(url, root = base) {
           rank,
           habits,
           ...location?.get(key),
-          ...(f
-            ? {
-                photo_count: f[0],
-                flowering_filter: month ? { month, scope: state || "US and Puerto Rico" } : null,
-              }
-            : {}),
+          photo_count,
+          photo_link_count: e?.[3] || 0,
+          study_color: e?.[2] || null,
+          color_subjectivity: e?.[5] || null,
+          flowering_filter: month
+            ? { month, scope: state || "all sampled regions", specimens, community }
+            : null,
           bloom_period: a?.bloom_period ?? null,
           flower_color: a?.flower_color ?? null,
           drought_tolerance: a?.drought_tolerance ?? null,
           temperature_min_f: a?.temperature_min_f ?? null,
         });
-        if (result.length > limit) break;
       }
-      return list(result, 0);
+      return {
+        total,
+        items: result,
+        next_offset: offset + result.length < total ? offset + limit : null,
+      };
     }
     missing();
   }
@@ -531,7 +702,7 @@ export async function respond(request, root = base) {
   try {
     const data = await lookup(new URL(request.url), root);
     return Response.json(
-      { release, sources: prefix + "sources", data },
+      { release, edition: "atlas-2", sources: prefix + "sources", data },
       {
         headers: {
           ...headers,

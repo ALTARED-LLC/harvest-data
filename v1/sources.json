@@ -66,5 +66,33 @@
   "credit": "Google AIY, MediaPipe Tasks Vision. Local inference.",
   "rights": "Apache 2.0 https://www.apache.org/licenses/LICENSE-2.0",
   "url": "https://www.kaggle.com/models/google/aiy/tfLite/vision-classifier-plants-v1/3"
+ },
+ {
+  "key": "gbif-us",
+  "title": "US occurrences by accepted species",
+  "credit": "GBIF Secretariat. GBIF Backbone Taxonomy (2023), doi:10.48580/d477p. GBIF.org occurrence counts accessed 26 December 2026. See methods for filters.",
+  "rights": "Aggregated counts only. See GBIF for attribution and rights on individual datasets.",
+  "url": "https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c"
+ },
+ {
+  "key": "mckenzie",
+  "title": "Flower color and flowering observations",
+  "credit": "Patrick McKenzie and coauthors (2025), iNaturalist contributors. Exact-name matches to GPT color labels and state/month totals derived from flowering observations. US Census 2024 state boundaries.",
+  "rights": "Copyright (c) 2023 Patrick McKenzie. MIT license at https://altared-llc.github.io/harvest-data/color-LICENSE.txt. Media rights separate.",
+  "url": "https://zenodo.org/records/14885028"
+ },
+ {
+  "key": "inat-oh",
+  "title": "Ohio flowering observations",
+  "credit": "iNaturalist contributors. Research-grade flowering counts by taxon and month, Ohio place 31, term 12 value 13. Retrieved 26 December 2026.",
+  "rights": "Aggregate counts. Photo links confer no license to the media.",
+  "url": "https://www.inaturalist.org/observations?place_id=31&term_id=12&term_value_id=13&quality_grade=research"
+ },
+ {
+  "key": "analog",
+  "title": "County climate similarity and outlook",
+  "credit": "Harvest calculations derived from World Bank CCKP CMIP6, WCRP, CMIP6 modeling groups and ESGF. Recorded county centers, six indicators, spatial validation.",
+  "rights": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://registry.opendata.aws/wbg-cckp/"
  }
 ]

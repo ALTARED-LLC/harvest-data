@@ -324,10 +324,10 @@
     <a href="field.html">← US field guide</a>
     <h1>Coverage and methods</h1>
     <p>
-      Field 1 is an extension to Harvest Data 2026.12.26-1.
+      Atlas 2 and Field 1 are extensions to Harvest Data 2026.12.26-1.
       <a
         href="https://github.com/ALTARED-LLC/harvest-data/releases/tag/v2026.12.26-1"
-        >Download both SQLite files and checksums</a
+        >Download the three SQLite files and checksums</a
       >. Tables in the supplement include profiles, flowering, photos, climate
       and metadata. The web API reads compressed JSON indexes derived from the
       same records.
@@ -351,7 +351,12 @@
       surroundings. Annual minimum temperatures, moisture and growing-season
       statistics from a county cannot establish a plant's biological limits.
     </p>
-    <h2>Bloom evidence</h2>
+    <h2>US occurrence index</h2>
+<p>We matched 41,152,347 records to 45,829 accepted species keys in the <a href="https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c">GBIF backbone</a>, including 39,540 vascular species. Of those vascular species, 31,717 have at least two records. Counts come from the GBIF occurrence API on 26 December 2026, grouped by species across plant orders. We required country US, present status, coordinates, no flagged geospatial issues and a human observation or preserved specimen. We kept the largest count for any repeated key across pages. Names and family matches to Harvest are candidates. Counts can include repeated reports of the same individual, cultivated plants and errors. They do not determine native status or establish a wild population.</p>
+<h2>Flower color and community observations</h2>
+<p>We matched <a href="https://zenodo.org/records/14885028">McKenzie et al.</a> to unambiguous species names. We kept machine labels with a flower present and a named color. The study classifies a reference image, so other color forms may be absent. Across 9,528 names with color evidence, 402 have differing USDA and study labels. Both labels are searchable. See <a href="color-LICENSE.txt">Patrick McKenzie’s MIT notice</a>.</p>
+<p>We grouped iNaturalist research-grade flowering records by month and <a href="https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html">2024 Census state boundaries</a>, dropping duplicate IDs, records marked cultivated or obscured, and unresolved matches. For Ohio we replaced the archive totals with the December 2026 iNaturalist species-count snapshot using place 31, flowering annotation 12/13 and research grade. The result includes 1,319,265 linked observations. Together these catalogs provide monthly evidence for 17,027 names. Specimen and observation counts remain separate. One record is sufficient for a month match.</p>
+<h2>Bloom evidence</h2>
     <p>
       Isaac Park, Susan Mazer, Aaron Ellison, Charles Davis, Sydne Record and
       Tadeo Ramirez-Parada (2023),
@@ -370,7 +375,7 @@
     </p>
     <h2>Photos and visual identification</h2>
     <p>
-      3,004 distinct reference photos link to 2,928 profiles. We omitted photos
+      15,301 distinct credited gallery photos link to 8,566 profiles. The separate index adds 213,445 external photo IDs from the North American research archive, up to 50 per name. These include records outside the US. Follow each original link to check current identification, availability and rights. Only credited galleries count toward the photo filter. Live previews check the current taxon and allow CC0, CC BY and CC BY-SA. We omitted photos
       reused across names in the initial import and supplemented selected
       species through the iNaturalist API. Photo matches are candidates.
       Individual photographers retain their rights. Check each linked original
@@ -385,14 +390,18 @@
         >Google AIY Plants V1 v3</a
       >
       with 2,101 plant labels plus a background class. MediaPipe runs in the
-      browser. Scores below 0.5 and background-first results are marked
+      browser. Scores average four views, with ranks beyond the first 64 set to zero in each view. Scores below 0.5, fewer than three agreeing views and background-first results are marked
       uncertain. Even a high score can be wrong, especially for similar species
       or plants outside the model. Check <a href="vision/labels.txt">labels</a>,
       <a href="vision/NOTICE.txt">credits</a> and
       <a href="vision/LICENSE.txt">Apache 2.0</a>. The score threshold is an
       interface choice, not a measured error rate.
     </p>
-    <h2>Climate</h2>
+    <p>On 36 development images the top suggestion matched 32 catalog names, up from 29 with the single view. On 60 different species sampled from available CC BY and CC0 reference images matching the label set, 36 matched first and 47 appeared in the first five. Four wrong first choices were not flagged uncertain. Catalog assignments were not independently reviewed and training overlap is unknown. This test excludes plants outside the label set.</p>
+<h2>Climate similarity</h2>
+<p>We evaluated 9,488 profiles and published 8,194 screens. A screen needs 30 distinct occupied historical grid cells, at least four spatial folds and at least 15 training cells per fold. We standardized six indicators over 3,034 unique sampled cells, using log precipitation. We used squared Mahalanobis distance with 0.15 added to the standardized covariance diagonal. Geographic blocks of four degrees share a fold, assigned by latitude block plus twice the longitude block modulo five.</p>
+<p>In each fold we ranked held-out occurrences against background grid cells in that fold, averaging over occurrences and counting ties as half. The publication threshold was 0.70 AUC. Background includes occupied cells. This is a geographic discrimination check, with no confirmed absences or independent future observations. The distance cutoff uses the 90th percentile of held-out distances. The final model is refit to all occupied cells. County outlooks compare baseline and future distances against this fixed threshold for 1,580,915 recorded taxon and county pairs in 3,176 counties or equivalents. The comparison cannot establish survival or population trends. Climate derivatives use the CC BY-SA license below.</p>
+<h2>Climate</h2>
     <p>
       We sampled 102 annual climatology grids from the World Bank Climate Change
       Knowledge Portal CMIP6 ensemble, using nearest 0.25° grid points to 3,230

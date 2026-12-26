@@ -124,6 +124,10 @@ function cards(rows) {
               x.photo || x.photo_count ? "Photo" : "",
               x.lifeform,
               x.bloom_period,
+              x.flower_color && "USDA " + x.flower_color,
+              x.study_color && "Model " + x.study_color,
+              x.flowering_filter?.specimens && "Specimen",
+              x.flowering_filter?.community && "iNaturalist",
             ]
               .filter(Boolean)
               .join(" · "),
@@ -135,14 +139,18 @@ function cards(rows) {
   );
 }
 function flower(d) {
-  if (!d.months)
-    return "<p>No linked flowering specimens for this name. Missing data cannot rule out bloom.</p>";
-  const data = { "All records": d.months, ...d.flowering };
+  if (!d.months && !d.community_months)
+    return "<p>No linked flowering records for this name. Missing data cannot rule out bloom.</p>";
+  const data = {
+    "All records": d.months,
+    ...d.flowering,
+    ...d.community_flowering,
+  };
   return (
     '<div class="line">' +
     select(
       "scope",
-      "Specimen location",
+      "Observation location",
       Object.fromEntries(
         Object.keys(data)
           .sort()
@@ -150,7 +158,7 @@ function flower(d) {
       ),
       "All records",
     ) +
-    '</div><div class="months" id="bars"></div><small>Flowering specimens by collection month. A dash means no linked observation. Counts reflect collector activity as well as plant biology.</small>'
+    '</div><h4>Herbarium specimens</h4><div class="months" id="bars"></div><h4>iNaturalist flowering observations</h4><div class="months" id="community"></div><small>A dash means no linked record. Sampling varies by place and season. The Ohio community series uses the December 2026 snapshot. Other states use records through 2023.</small>'
   );
 }
 async function plant(id, t) {
@@ -164,7 +172,10 @@ async function plant(id, t) {
     Duration: d.duration?.join(", "),
     "Life form": d.lifeform,
     "Kew climate": d.climate,
-    "Flower color": c.flower_color,
+    "USDA flower color": c.flower_color,
+    "Study color · machine label":
+      d.study_color &&
+      d.study_color + " (" + d.color_subjectivity + " subjectivity)",
     "Bloom season": c.bloom_period,
     "Shade tolerance": c.shade_tolerance,
     "Drought tolerance": c.drought_tolerance,
@@ -259,6 +270,15 @@ async function plant(id, t) {
         ? "Open the source to verify the taxon and license."
         : "No open photo indexed.") +
       "</p>" +
+      (d.photo_links?.length
+        ? "<details><summary>" +
+          d.photo_links.length +
+          ' more flowering photo references</summary><p>Open the original for current identification, credit and reuse terms. These external links are separate from the licensed gallery. Fetching previews sends public observation IDs to iNaturalist.</p><button id="previewLinks">Check licenses and load previews</button><div id="previewMsg" role="status"></div><div class="line">' +
+          d.photo_links
+            .map((p, i) => link(p.source, "Photo " + (i + 1)))
+            .join("") +
+          "</div></details>"
+        : "") +
       (d.taxon_id
         ? '<button id="more">Check iNaturalist for more photos</button><p><small>Requests public taxon ' +
           Number(d.taxon_id) +
@@ -267,24 +287,95 @@ async function plant(id, t) {
       "</section></article>",
     t,
   );
-  if (d.months) {
+  if (d.months || d.community_months) {
     const picker = $("select[name=scope]");
     picker.onchange = () => {
-      $("#bars").innerHTML = (d.flowering[picker.value] || d.months)
-        .map(
-          (n, i) =>
-            '<div class="month ' +
-            (n ? "yes" : "") +
-            '">' +
-            months[i] +
-            "<b>" +
-            (n || "—") +
-            "</b></div>",
-        )
-        .join("");
+      for (const [element, group, totals] of [
+        ["#bars", d.flowering, d.months],
+        ["#community", d.community_flowering, d.community_months],
+      ]) {
+        const values =
+          picker.value === "All records" ? totals : group?.[picker.value];
+        $(element).innerHTML = (values || Array(12).fill(0))
+          .map(
+            (n, i) =>
+              '<div class="month ' +
+              (n ? "yes" : "") +
+              '">' +
+              months[i] +
+              "<b>" +
+              (n || "—") +
+              "</b></div>",
+          )
+          .join("");
+      }
     };
     picker.onchange();
   }
+  const seen = new Set(d.photos.map((x) => Number(x.id)));
+  const preview = $("#previewLinks");
+  let offset = 0;
+  if (preview)
+    preview.onclick = async () => {
+      preview.disabled = true;
+      const msg = $("#previewMsg"),
+        batch = d.photo_links.slice(offset, offset + 12);
+      msg.textContent = "Checking photo credits…";
+      try {
+        const ids = batch.map((x) => Number(x.observation_id)).join(",");
+        const res = await fetch(
+          "https://api.inaturalist.org/v1/observations/" + ids,
+          {
+            credentials: "omit",
+            referrerPolicy: "no-referrer",
+            signal: AbortSignal.timeout(18000),
+          },
+        );
+        if (!res.ok) throw Error();
+        const hits = (await res.json()).results;
+        if (turn !== t) return;
+        let count = 0;
+        for (const item of hits) {
+          if (item.quality_grade !== "research" || item.taxon?.name !== d.name)
+            continue;
+          for (const ph of item.photos || []) {
+            if (
+              !ph.attribution ||
+              !ph.url ||
+              seen.has(ph.id) ||
+              !batch.some(
+                (x) => x.observation_id === item.id && x.photo_id === ph.id,
+              )
+            )
+              continue;
+            const html = picture({
+              url: ph.url.replace("/square.", "/medium."),
+              id: ph.id,
+              credit: ph.attribution,
+              license: ph.license_code,
+            });
+            if (!html) continue;
+            seen.add(ph.id);
+            count++;
+            $("#pics").insertAdjacentHTML("beforeend", html);
+          }
+        }
+        offset += batch.length;
+        msg.textContent =
+          "Checked " +
+          batch.length +
+          " references. Added " +
+          count +
+          " credited previews above.";
+        preview.textContent = "Check next references";
+        preview.hidden = offset >= d.photo_links.length;
+      } catch {
+        msg.textContent =
+          "Previews unavailable. You can still open the original photos below.";
+      } finally {
+        preview.disabled = false;
+      }
+    };
   if ($("#more"))
     $("#more").onclick = async (e) => {
       e.target.disabled = true;
@@ -305,20 +396,16 @@ async function plant(id, t) {
           item.name === d.name
             ? item.taxon_photos
                 .map((r) => r.photo)
-                .filter(
-                  (p) =>
-                    !d.photos.some((x) => x.id === p.id) &&
-                    p.medium_url &&
-                    p.attribution,
-                )
-                .map((p) =>
-                  picture({
+                .filter((p) => !seen.has(p.id) && p.medium_url && p.attribution)
+                .map((p) => {
+                  seen.add(p.id);
+                  return picture({
                     url: p.medium_url,
                     id: p.id,
                     credit: p.attribution,
                     license: p.license_code,
-                  }),
-                )
+                  });
+                })
                 .join("")
             : "";
         $("#pics").insertAdjacentHTML("beforeend", more);
@@ -377,7 +464,7 @@ function photoID(t) {
             : r.uncertain
               ? "Uncertain match"
               : "Possible matches") +
-          '</h2><p>Scores rank candidates and can be wrong. Compare leaves, flowers and range before accepting a name.</p><div class="grid">' +
+          '</h2><p>Scores average four views of this photo. Compare leaves, flowers and range before accepting a name. <a href="#region">Narrow candidates by flower color, month and state</a>.</p><div class="grid">' +
           r.suggestions
             .map(
               (x) =>
@@ -387,7 +474,9 @@ function photoID(t) {
                 esc(x.name) +
                 "</b><span>Score " +
                 x.score.toFixed(3) +
-                " · Search checklist →</span></a>",
+                " · " +
+                x.agreeing_views +
+                "/4 views agree · Search checklist →</span></a>",
             )
             .join("") +
           "</div>",
@@ -540,6 +629,46 @@ async function climate(p, t) {
               " recorded county points in 1995–2014. Local conditions and survival can differ from these historical ranges.</p>"
             : "<p>Too few matched counties for a comparison.</p>")
         : "") +
+      (d.climate_screen
+        ? '<section><h3>Climate similarity</h3><p>How closely does this county resemble the climates where the plant was recorded?</p><div class="scroll"><table><tr><th>Period</th><th>Climate match</th><th>Distance²</th></tr>' +
+          [
+            ["1995–2014", d.climate_screen.baseline],
+            ...d.projections.map((row) => [row.period, row.analog]),
+          ]
+            .map(
+              ([date, a]) =>
+                "<tr><th>" +
+                esc(date) +
+                "</th><td>" +
+                (!a
+                  ? "Unavailable"
+                  : a.similar
+                    ? "Similar"
+                    : "Outside typical range") +
+                "</td><td>" +
+                fmt(a?.squared_distance) +
+                "</td></tr>",
+            )
+            .join("") +
+          "</table></div><p>Lower distances mean a closer match. The cutoff is " +
+          d.climate_screen.cutoff.toFixed(2) +
+          " across " +
+          d.climate_screen.training_cells +
+          " distinct grid cells. Spatial test AUC " +
+          d.climate_screen.spatial_auc.toFixed(3) +
+          " measures how well the model distinguishes recorded locations from background climates. It cannot predict survival.</p></section>"
+        : sym
+          ? "<p>Climate similarity unavailable. The model needs enough distinct locations and must pass geographic testing.</p>"
+          : "") +
+      "<p>" +
+      link(
+        "#outlook?county=" +
+          encodeURIComponent(id) +
+          "&scenario=" +
+          encodeURIComponent(sc),
+        "Compare plants recorded in this county →",
+      ) +
+      "</p>" +
       link(api + path, "See full values and changes in JSON") +
       "</article>",
     t,
@@ -572,6 +701,189 @@ async function render() {
       controls.innerHTML = link("#browse", "← US checklist");
       if (!/^(us-)?[A-Z0-9-]{1,20}$/.test(id)) throw { status: 400 };
       await plant(id, t);
+      return;
+    }
+    if (mode === "outlook") {
+      const county = p.get("county") || "48453";
+      const scenarios = {
+        ssp126: "SSP1–2.6",
+        ssp245: "SSP2–4.5",
+        ssp370: "SSP3–7.0",
+        ssp585: "SSP5–8.5",
+      };
+      const windows = ["2020-2039", "2040-2059", "2060-2079", "2080-2099"];
+      const trends = {
+        similar: "Similar in both periods",
+        loss: "Moves outside range",
+        gain: "Moves into range",
+        outside: "Outside both periods",
+      };
+      controls.innerHTML =
+        "<p>Compare the 1995–2014 climate with a future scenario for locally recorded plants that passed geographic testing. Changes describe climate similarity. They do not predict local disappearance or survival. " +
+        link(
+          "#climate?county=" + encodeURIComponent(county),
+          "Find a county by ZIP →",
+        ) +
+        "</p>" +
+        form(
+          "outlook",
+          input(
+            "county",
+            "County FIPS",
+            "48453",
+            county,
+            'required pattern="[0-9]{5}"',
+          ) +
+            input("q", "Plant name or symbol", "Try oak", p.get("q")) +
+            select(
+              "scenario",
+              "Scenario",
+              scenarios,
+              p.get("scenario") || "ssp245",
+            ) +
+            select(
+              "period",
+              "Future period",
+              Object.fromEntries(windows.map((w) => [w, w])),
+              p.get("period") || windows[1],
+            ) +
+            select(
+              "nativity",
+              "County status",
+              {
+                ...any,
+                Native: "Native",
+                Introduced: "Introduced",
+                Both: "Both",
+              },
+              p.get("nativity"),
+            ) +
+            select(
+              "change",
+              "Climate comparison",
+              { ...any, ...trends },
+              p.get("change"),
+            ),
+          "Compare plants",
+        );
+      bind("outlook", (x) => go("outlook?" + x));
+      if (!/^\d{5}$/.test(county)) throw { status: 400 };
+      const args = new URLSearchParams(p);
+      args.delete("county");
+      args.set("limit", 18);
+      const path = "outlook/" + county + "?" + args,
+        d = await get(path),
+        off = Number(p.get("offset") || 0);
+      function page(n, label) {
+        const q = new URLSearchParams(p);
+        q.set("offset", n);
+        return link("#outlook?" + q, label);
+      }
+      show(
+        '<div class="line spaced"><h3>' +
+          fmt(d.total) +
+          " matches · " +
+          esc(d.period) +
+          "</h3>" +
+          link(api + path, "View JSON") +
+          '</div><div class="grid">' +
+          d.items
+            .map(
+              (x) =>
+                '<a class="result" href="#climate?county=' +
+                county +
+                "&amp;scenario=" +
+                esc(d.scenario) +
+                "&amp;symbol=" +
+                esc(x.symbol) +
+                '"><small>' +
+                esc(trends[x.change]) +
+                "</small><b>" +
+                esc(x.name) +
+                "</b><span>" +
+                esc(x.common || x.symbol) +
+                "</span><small>" +
+                esc(x.nativity) +
+                " · Spatial AUC " +
+                x.spatial_auc.toFixed(3) +
+                "</small></a>",
+            )
+            .join("") +
+          '</div><p class="line">' +
+          (off ? page(Math.max(0, off - 18), "← Previous") : "") +
+          (d.next_offset ? page(d.next_offset, "Next →") : "") +
+          "</p>",
+        t,
+      );
+      return;
+    }
+    if (mode === "us") {
+      controls.innerHTML =
+        "<p>Explore US plant records in GBIF. Counts include observations and specimens, which can include cultivated plants or misidentifications. Use the flower finder for native status.</p>" +
+        form(
+          "occurrences",
+          input("q", "Scientific name or GBIF key", "Echinacea", p.get("q")) +
+            input("family", "Family", "Asteraceae", p.get("family")) +
+            select(
+              "phylum",
+              "Plant group",
+              { ...any, Tracheophyta: "Vascular plants" },
+              p.get("phylum"),
+            ) +
+            select(
+              "min_records",
+              "Record minimum",
+              {
+                1: "One or more",
+                2: "Two or more",
+                10: "Ten or more",
+                100: "100 or more",
+              },
+              p.get("min_records"),
+            ),
+          "Find records",
+        );
+      bind("occurrences", (x) => go("us?" + x));
+      p.set("limit", 18);
+      const path = "us?" + p,
+        d = await get(path),
+        off = Number(p.get("offset") || 0);
+      function page(n, label) {
+        const q = new URLSearchParams(p);
+        q.set("offset", n);
+        return link("#us?" + q, label);
+      }
+      show(
+        '<div class="line spaced"><h3>' +
+          fmt(d.total) +
+          " species with US records</h3>" +
+          link(api + path, "View JSON") +
+          '</div><div class="grid">' +
+          d.items
+            .map(
+              (x) =>
+                '<article class="result"><b>' +
+                esc(x.name) +
+                "</b><span>" +
+                esc([x.family, x.phylum].filter(Boolean).join(" · ")) +
+                "</span>" +
+                link(x.occurrences, fmt(x.records) + " records ↗") +
+                link(x.source, "GBIF " + x.gbif_key) +
+                (x.field_symbol
+                  ? link(
+                      "#plant/" + x.field_symbol,
+                      "Matched name in field guide →",
+                    )
+                  : "") +
+                "</article>",
+            )
+            .join("") +
+          '</div><p class="line">' +
+          (off ? page(Math.max(0, off - 18), "← Previous") : "") +
+          (d.next_offset ? page(d.next_offset, "Next →") : "") +
+          "</p>",
+        t,
+      );
       return;
     }
     if (!regional && !p.size && !location.hash.includes("?"))
@@ -635,10 +947,19 @@ async function render() {
               val("habit"),
             ) +
             input("color", "Flower color", "Purple", val("color")) +
+            select(
+              "evidence",
+              "Evidence",
+              {
+                "": "All sources",
+                original: "Original USDA, specimens and gallery",
+              },
+              val("evidence"),
+            ) +
             photo,
           "Find plants",
         ) +
-        '<p class="muted">A state limits the bloom observations to that state. Nativity needs a state. Missing traits exclude a record when filtered. Connecticut lacks county observations.</p>';
+        '<p class="muted">All sources accepts either USDA or study color and either specimen or community evidence of bloom. Model colors can be wrong. A state limits bloom observations to that state. Nativity needs a state. Missing traits exclude a record when filtered. Connecticut lacks county observations.</p>';
     } else {
       controls.innerHTML =
         "<p>35,315 accepted USDA species records · 34,545 distinct scientific names. This checklist includes nonvascular plants and territories. A listing alone does not confirm a local occurrence.</p>" +
@@ -683,7 +1004,8 @@ async function render() {
       '<div class="line spaced"><h3>' +
         (d.total == null
           ? "Regional results"
-          : d.total + " checklist matches") +
+          : fmt(d.total) +
+            (regional ? " regional matches" : " checklist matches")) +
         "</h3>" +
         link(api + path, "View JSON") +
         "</div>" +
@@ -701,7 +1023,7 @@ async function render() {
       e.status === 400
         ? "Check the filter values and try again."
         : e.status === 404
-          ? "No record for this code. Check the field symbol or county FIPS."
+          ? "No records for this code or comparison. Check the field symbol or county FIPS."
           : "Unable to load the archive. Check your connection and retry.",
       t,
     );

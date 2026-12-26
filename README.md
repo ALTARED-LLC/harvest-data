@@ -22,3 +22,23 @@ The JSON metadata under v1 is directly readable. Binary lookup files are compres
 The supplementary SQLite file covers checklist records, flowering observations, credited photo links and conditional climate projections. Use the original core database alongside it. Only join matching concepts. The us- prefix distinguishes conflicting checklist symbols. The browser classifier processes photos locally and is not a verified species determination.
 
 Flowering data adapted from Park et al. (2023), [Herbarium-Derived Phenological Data in North America](https://doi.org/10.5281/zenodo.8323155), CC BY 4.0. Climate tables and derived environmental percentiles adapted from World Bank CCKP, WCRP and participating CMIP6 modeling groups, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit iNaturalist photographers separately per record. Model and runtime notices are in vision/NOTICE.txt. See methods.html for full attribution, processing and limitations.
+
+## Atlas 2
+
+[US species records](https://harvest.altared.org/field-guide#us) · [County outlook](https://harvest.altared.org/field-guide#outlook) · [Methods and limitations](https://altared-llc.github.io/harvest-data/methods.html)
+
+The national index contains 45,829 accepted GBIF species keys with US observations or specimens. Of 39,540 vascular plant species, 31,717 have multiple records. The USDA checklist, county profiles and GBIF results overlap. Do not add their totals. An observation alone cannot establish native status.
+
+The new supplement adds color evidence across 9,528 plant names and 1,319,265 iNaturalist flowering observations. The two bloom collections together cover 17,027 names. Gallery entries include 15,301 credited images across 8,566 profiles. A separate index provides 213,445 additional photo references, subject to the rights and availability of the originals.
+
+The free API supports us, field, regional, climate and outlook queries. No account or API key is required. The county outlook covers 1,580,915 recorded taxon and county pairs. Geographic testing compares known occurrences with background climates. No survival outcome was measured.
+
+### Download and reproduce
+
+Keep harvest.sqlite in the parent directory and the two supplements harvest-field.sqlite and harvest-atlas.sqlite inside a folder named field. Decompress the three .gz files first. Run `sqlite3 -readonly harvest.sqlite < field/ohio-atlas.sql` from the parent directory. The original USDA and specimen subset remains available with `evidence=original`.
+
+Atlas tables include us, color, community, gallery, photo_links, analog, outlook and metadata. The gallery replaces the original photo list. Community months supplement the original specimen series. Metadata contains rights, feature order, scaling values and the outlook bit definitions.
+
+### Credits
+
+US totals derived from GBIF.org and [GBIF Secretariat, Backbone Taxonomy](https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c). Flowering observations and machine color assignments from [McKenzie et al.](https://zenodo.org/records/14885028), Patrick McKenzie ([MIT license](https://altared-llc.github.io/harvest-data/color-LICENSE.txt)), iNaturalist contributors and Census boundaries. Media licenses remain individual. Climate tables, model parameters and outlooks adapted from World Bank CCKP, WCRP, CMIP6 modeling groups and ESGF under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the [source manifest](https://altared-llc.github.io/harvest-data/v1/sources.json) for full attribution.
