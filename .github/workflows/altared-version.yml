@@ -1,0 +1,36 @@
+name: ALTARED project version
+on:
+  push:
+    branches: ["**"]
+  pull_request_target:
+    types: [closed]
+    branches: ["**"]
+  release:
+    types: [published]
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      change:
+        type: choice
+        options: [update, upgrade, publish]
+        required: true
+permissions:
+  id-token: write
+jobs:
+  record:
+    if: >-
+      (github.event_name != 'push' || github.event.head_commit.message != 'Launch ALTARED network Version 1') &&
+      (github.event_name != 'pull_request_target' || github.event.pull_request.merged == true) &&
+      (github.event_name != 'deployment_status' || github.event.deployment_status.state == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      # No checkout, repository write token, third-party actions or PR code.
+      - name: Record version in ALTARED Hub
+        env:
+          CATEGORY: ${{ inputs.change }}
+        run: |
+          set -euo pipefail
+          jwt=$(curl --fail --silent --show-error -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https%3A%2F%2Faltared.io%2Fversions" | jq -er .value)
+          echo "::add-mask::$jwt"
+          jq -n --arg change "$CATEGORY" '{change:$change}' | curl --retry 4 --retry-all-errors --fail-with-body -sS -H "Authorization: Bearer $jwt" -H 'Content-Type: application/json' --data-binary @- https://altared.io/api/public/releases/version

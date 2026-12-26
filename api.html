@@ -493,6 +493,13 @@ Select a request above.</pre>
       Central.
     </p>
   </main>
+  <div class="wrap"><a data-site-version href="https://altared.io/changelog?project=harvest-data#versions">Version 1</a></div>
+  <script type="module">
+    fetch("https://altared.io/api/public/releases/version?site=harvest-data", {credentials:"omit", referrerPolicy:"no-referrer"})
+      .then(r=>r.json()).then(({version})=>{
+        if(Number.isSafeInteger(version) && version>0) document.querySelector("[data-site-version]").textContent="Version "+version;
+      }).catch(()=>{});
+  </script>
   <script>
     const menu = document.querySelector("#sample"),
       box = document.querySelector("#example"),
