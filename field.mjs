@@ -160,7 +160,7 @@ async function plant(id, t) {
   const c = r?.characteristics || {},
     symbol = id.replace(/^us-/, "");
   const attrs = {
-    "Growth habit": r?.habits?.join?.(", "),
+    "Growth habit": r?.growth_habits?.map((x) => x.growth_habit).join(", "),
     Duration: d.duration?.join(", "),
     "Life form": d.lifeform,
     "Kew climate": d.climate,
@@ -175,19 +175,33 @@ async function plant(id, t) {
     "Soil pH minimum": c.ph_min,
     "Soil pH maximum": c.ph_max,
     "Frost-free days required": c.frost_free_days_min,
+    "Minimum precipitation (in)": c.precipitation_min_in,
+    "Maximum precipitation (in)": c.precipitation_max_in,
+    "Minimum root depth (in)": c.root_depth_min_in,
+    "Soil fertility": c.fertility_requirement,
+    "Salt tolerance": c.salinity_tolerance,
+    "Fire tolerance": c.fire_tolerance,
+    "Propagation methods": Object.entries(c)
+      .filter(([k, v]) => k.startsWith("propagated_by_") && v === 1)
+      .map(([k]) => k.slice(14).replaceAll("_", " "))
+      .join(", "),
+    "Cold stratification":
+      c.cold_stratification_required == null
+        ? null
+        : c.cold_stratification_required
+          ? "Required"
+          : "Not required",
   };
   const rows = Object.entries(attrs).filter(([, v]) => v != null && v !== "");
   show(
     '<article><div class="eyebrow">' +
       esc(d.family) +
       " · " +
-      esc(symbol) +
+      esc(id) +
       "</div><h2>" +
       esc(d.name) +
       "</h2><p>" +
-      esc(d.common) +
-      " " +
-      esc(d.authors) +
+      esc([d.common, d.authors].filter(Boolean).join(" · ")) +
       '</p><div class="line">' +
       link(api + "field/" + id, "Field JSON") +
       (r ? link("./#regional/" + id, "Regional profile") : "") +
@@ -327,6 +341,7 @@ function photoID(t) {
     run = $("#run");
   $("#file").onchange = async (e) => {
     run.disabled = true;
+    img.removeAttribute("src");
     out.innerHTML = "";
     const file = e.target.files[0];
     if (!file) return;
@@ -362,7 +377,7 @@ function photoID(t) {
             : r.uncertain
               ? "Uncertain match"
               : "Possible matches") +
-          '</h2><p>Model scores are ranking signals, not verified probabilities. Compare leaves, flowers and range before accepting a name.</p><div class="grid">' +
+          '</h2><p>Scores rank candidates and can be wrong. Compare leaves, flowers and range before accepting a name.</p><div class="grid">' +
           r.suggestions
             .map(
               (x) =>
@@ -397,9 +412,19 @@ async function climate(p, t) {
     sym = (p.get("symbol") || "").toUpperCase().replace(/^US-/, "us-"),
     sc = p.get("scenario") || "ssp245";
   controls.innerHTML =
-    "<p>Choose a county FIPS and optionally a field symbol. The example county is Travis, Texas. " +
-    link("./#counties?q=Travis", "Find a county code") +
-    "</p>" +
+    "<p>Compare county climate across four future periods. Start with a county name or ZIP, or enter a five-digit county code. The default example is Travis County, Texas.</p>" +
+    form(
+      "locate",
+      input(
+        "place",
+        "County name or ZIP",
+        "Try Franklin or 78701",
+        "",
+        "required",
+      ),
+      "Find county",
+    ) +
+    '<div id="locations" class="line" aria-live="polite" style="margin-block:12px"></div>' +
     form(
       "scenario",
       input(
@@ -423,6 +448,41 @@ async function climate(p, t) {
         ),
       "Compare",
     );
+  bind("locate", async (params) => {
+    const place = params.get("place");
+    if (!place) return;
+    const locations = $("#locations");
+    locations.textContent = "Looking up counties…";
+    try {
+      const matches = /^[0-9]{5}$/.test(place)
+        ? (await get("zip/" + place)).counties
+        : (
+            await get(
+              "counties?limit=100&q=" +
+                encodeURIComponent(place.replace(/ county$/i, "")),
+            )
+          ).items;
+      if (turn !== t) return;
+      if (!matches.length) throw Error();
+      locations.replaceChildren();
+      for (const c of matches) {
+        const a = document.createElement("a");
+        a.href =
+          "#climate?" +
+          new URLSearchParams({
+            county: c.county_fips,
+            scenario: $("#scenario select").value,
+            symbol: $("#scenario input[name=symbol]").value.trim(),
+          });
+        a.textContent =
+          c.county_name + ", " + c.state_code + " · " + c.county_fips;
+        locations.append(a);
+      }
+    } catch {
+      locations.textContent =
+        "No county could be loaded. Check the name or ZIP and try again.";
+    }
+  });
   bind("scenario", (params) => go("climate?" + params));
   const path =
     "climate/" +
@@ -477,7 +537,7 @@ async function climate(p, t) {
           (d.p10_median_p90
             ? "<p>* Outside the 10th–90th percentile range across " +
               d.historical_counties +
-              " recorded county points in 1995–2014. This is a comparison of places, not a prediction of survival.</p>"
+              " recorded county points in 1995–2014. Local conditions and survival can differ from these historical ranges.</p>"
             : "<p>Too few matched counties for a comparison.</p>")
         : "") +
       link(api + path, "See full values and changes in JSON") +
@@ -510,9 +570,12 @@ async function render() {
     }
     if (mode === "plant" && id) {
       controls.innerHTML = link("#browse", "← US checklist");
+      if (!/^(us-)?[A-Z0-9-]{1,20}$/.test(id)) throw { status: 400 };
       await plant(id, t);
       return;
     }
+    if (!regional && !p.size && !location.hash.includes("?"))
+      p.set("q", "Echinacea");
     const val = (k) => p.get(k) || "";
     const q = input("q", "Name", "Try Echinacea", val("q"));
     const photo = select(
@@ -606,7 +669,7 @@ async function render() {
       show("Choose a state to filter by nativity.", t);
       return;
     }
-    if (!regional && !p.size) p.set("q", "Echinacea");
+
     p.set("limit", "18");
     const path = (regional ? "regional?" : "checklist?") + p;
     const d = await get(path);
