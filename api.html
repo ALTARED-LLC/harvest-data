@@ -335,7 +335,7 @@
       for bulk research or a local mirror.
     </p>
     <pre>https://harvest.altared.org/api/public/v1/</pre>
-    <h2>Try a request</h2>
+    <p>Explore the <a href="field.html">US field guide</a> or read the <a href="methods.html">coverage and methods</a>. The base SQLite release and the <a href="https://github.com/ALTARED-LLC/harvest-data/tree/main/v1/field">Field 1 supplement</a> are separate downloads.</p><h2>Try a request</h2>
     <p>
       Choose an example to see the live response. Each link also opens as plain
       JSON.
@@ -459,7 +459,15 @@ Select a request above.</pre>
     ><a class="result" href="https://harvest.altared.org/api/public/v1/harvest"
       >Harvest catalog<span>harvest</span></a
     >
-    <h2>Filters and limits</h2>
+    <a class="result" href="https://harvest.altared.org/api/public/v1/field">Field coverage<span>field</span></a><a class="result" href="https://harvest.altared.org/api/public/v1/checklist?q=Echinacea">USDA species checklist<span>checklist?q=Echinacea</span></a><a class="result" href="https://harvest.altared.org/api/public/v1/field/ECPU">Bloom, growth, photos and county climate range<span>field/ECPU</span></a><a class="result" href="https://harvest.altared.org/api/public/v1/regional?state=OH&amp;nativity=Native&amp;habit=Forb%2Fherb&amp;color=Purple&amp;month=6&amp;photo=true">Ohio native purple forbs in June with open photos<span>regional?state=OH&amp;nativity=Native&amp;habit=Forb%2Fherb&amp;color=Purple&amp;month=6&amp;photo=true</span></a><a class="result" href="https://harvest.altared.org/api/public/v1/climate/48453">Travis County projections<span>climate/48453</span></a><a class="result" href="https://harvest.altared.org/api/public/v1/climate/48453?symbol=ECPU&amp;scenario=ssp245&amp;period=2040-2059">Coneflower climate comparison<span>climate/48453?symbol=ECPU&amp;scenario=ssp245&amp;period=2040-2059</span></a><h2>US field data</h2>
+<p>Use checklist with q, family, regional=true, flower=true or photo=true. Request field/{symbol} using the exact symbol returned by the checklist, including any us- prefix. Flowering arrays begin in January. Each number counts linked specimens. Regional search accepts month=1 through 12 and photo=true. With a state filter, the month must have observations in that state. Otherwise, months cover the whole sampled region, including for county queries.</p>
+<p>Climate uses a five-digit county FIPS, optional symbol, scenario (ssp126, ssp245, ssp370 or ssp585) and period (2020-2039, 2040-2059, 2060-2079 or 2080-2099). The comparison flags indicator values outside a species’ historical county distribution. These are not survival probabilities.</p>
+<h2>Photo identification in the browser</h2>
+<p>Use a decoded HTML image or canvas. The function runs on the device, downloads model assets on first use and returns ranked suggestions. It does not send pictures to a server. Host the module and vision directory together or use the public import below.</p>
+<pre>import { identify } from
+  "https://altared-llc.github.io/harvest-data/identify.mjs"
+const result = await identify(imageElement)</pre>
+<p><a href="field.html#identify">Try a photo</a> · <a href="methods.html">Model limits, credits and reuse</a></p><h2>Filters and limits</h2>
     <p>
       Scientific name searches accept a prefix in q, rank and status.
       Alternatively select area and optional origin (native or introduced). Use
@@ -474,8 +482,7 @@ Select a request above.</pre>
       (Native, Introduced, Both), habit, color, bloom, drought, shade, ph and
       min_f. Use listing (Invasive, Noxious, Legal) with locality to check
       listing records. Occurrence and listing locality are separate. Only 2,011
-      regional taxa have detailed growing traits. A seasonal bloom period does
-      not specify a month. Connecticut lacks county plant observations here.
+      regional taxa have detailed growing traits. Bloom periods use seasonal categories. Month filters use a separate specimen archive. Connecticut lacks county plant observations here.
     </p>
     <p>
       Expect 400 for invalid filter combinations, 404 for unrecognized records

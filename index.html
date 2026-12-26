@@ -326,6 +326,7 @@
   <main class="wrap">
     <small>Plants &amp; food · December 2026</small>
     <h1>Explore the collection</h1>
+<p style="display:flex;flex-wrap:wrap;gap:12px;margin:18px 0"><a class="result" style="flex:auto;margin:0" href="./field.html">US field guide ↗<span>Checklists and bloom calendars</span></a><a class="result" style="flex:auto;margin:0" href="./field.html#identify">Identify a plant ↗<span>On-device photo matching</span></a><a class="result" style="flex:auto;margin:0" href="./field.html#climate">Future climate ↗<span>Compare four scenarios</span></a></p>
     <p>
       Search the world’s plant names, find plants recorded in a US county or
       look up USDA food composition.
@@ -441,7 +442,7 @@
       </form>
       <p>
         Use a state or a county for nativity. Trait filters exclude missing
-        data. Only 2,011 regional taxa have detailed traits. A recorded minimum
+        data. USDA supplies 2,011 detailed trait records. The <a href="./field.html">US field guide</a> adds observed bloom months and climate summaries. A recorded minimum
         temperature alone cannot predict survival.
       </p>
     </details>
@@ -857,6 +858,7 @@
             "County distribution",
             d.states.length + " states or territories",
           ) +
+          a("./field.html#plant/"+id,"Bloom observations, photographs and climate →") +
           (d.link
             ? row("names/" + d.link.kew_id, "Kew profile", d.link.method)
             : "") +

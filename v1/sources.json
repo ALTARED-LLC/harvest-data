@@ -38,5 +38,33 @@
   "rights": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
   "url": "https://kew.iro.bl.uk/entities/product/998399a0-4b87-4a93-8303-6abc8a2de281",
   "sha256": "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa"
+ },
+ {
+  "key": "bloom",
+  "title": "Herbarium-Derived Phenological Data in North America",
+  "credit": "Park, Mazer, Ellison, Davis, Record and Ramirez-Parada (2023). Flowering records grouped by month, species and state.",
+  "rights": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://doi.org/10.5281/zenodo.8323155"
+ },
+ {
+  "key": "climate",
+  "title": "World Bank Climate Change Knowledge Portal CMIP6",
+  "credit": "World Bank CCKP, WCRP, CMIP6 modeling groups and ESGF. County grid samples and derived percentile ranges.",
+  "rights": "Climate tables CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://registry.opendata.aws/wbg-cckp/"
+ },
+ {
+  "key": "photos",
+  "title": "iNaturalist open photographs",
+  "credit": "Credit the individual creator and follow each linked photo license.",
+  "rights": "Per-image license and credit on each record.",
+  "url": "https://www.inaturalist.org/pages/developers"
+ },
+ {
+  "key": "id",
+  "title": "Google AIY Plants V1 v3",
+  "credit": "Google AIY, MediaPipe Tasks Vision. Local inference.",
+  "rights": "Apache 2.0 https://www.apache.org/licenses/LICENSE-2.0",
+  "url": "https://www.kaggle.com/models/google/aiy/tfLite/vision-classifier-plants-v1/3"
  }
 ]

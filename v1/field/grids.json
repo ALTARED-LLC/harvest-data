@@ -1,0 +1,614 @@
+[
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-historical/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-historical_climatology_median_1995-2014.nc",
+  "sha256": "738a97ea41aa12556a3c15ed6c5371aadef0d095ecce1fc62e43c1337f8359bd",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-historical/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-historical_climatology_median_1995-2014.nc",
+  "sha256": "e4566d8ce8ae9ad9ae4f753d7bedca4686e186a955a2f8149bfb83547d386cc7",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-historical/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-historical_climatology_median_1995-2014.nc",
+  "sha256": "ff984aa8196659d89a321107b0af3d09b39da9631822760e16dd4687c3ca584c",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-historical/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-historical_climatology_median_1995-2014.nc",
+  "sha256": "14d5bfc7066d6faba59b687610bc30027395fc58cfe5656b9d55f5bc42a11bc6",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-historical/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-historical_climatology_median_1995-2014.nc",
+  "sha256": "3f045b63865aa4672a843abf2e113f14938253334b59ee1d420b9e51411c8fc3",
+  "variable": "annual climatology of ensemble of GSL : annual length of growing season (first 5+ days > 5C to first 5+ days < 5C)",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-historical/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-historical_climatology_median_1995-2014.nc",
+  "sha256": "f9bd038d5ed4381b5c88573877c2f600f58ba6a5403b2537f5c8891399078d93",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp126/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2020-2039.nc",
+  "sha256": "3de12959e60249c6450b2e8174286f971882222f745bbc3e8208d94df82db82a",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp126/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2020-2039.nc",
+  "sha256": "6aac4d05c79f890191421717a3cca1f2fe0a7b79386a7bf64c57d0aae27bfa19",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp126/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2020-2039.nc",
+  "sha256": "063b6d39bdef63f63661e106e48d458141a7b0c02dc4e63937270f5c030b62df",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp126/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2020-2039.nc",
+  "sha256": "53a4c6095f15b8a2bbbd98bf5c4b846f8015e6308ad7b4ae845a75421e0fd17b",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp126/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2020-2039.nc",
+  "sha256": "42d41e92019e30f73523db4fcf8bd225ce36073b2643228d921d15f724e8c49e",
+  "variable": "annual climatology of ensemble of growing season length in days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp126/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2020-2039.nc",
+  "sha256": "8d3e81e4cf449a4ef6c4e6f421b29f5368244eaf0dcc76b59a7cef70298d040f",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp126/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2040-2059.nc",
+  "sha256": "04305dd0c0b3f245cf58ca3ee341d93945ff311995955834580398a96f2dfc08",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp126/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2040-2059.nc",
+  "sha256": "2abd25ad18cf376a632010c7e56005093d796fcf351ce224f1069ccbd12f60a8",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp126/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2040-2059.nc",
+  "sha256": "6fcc3d07a989618419ccf75e28d0abfd3558fae54cc11739f6b510f7835a539f",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp126/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2040-2059.nc",
+  "sha256": "9320b033ac80520d4fc7676ddb21fe8bbd6864ea659cc2d71c888303bea06209",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp126/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2040-2059.nc",
+  "sha256": "fcad74cd83635b31c508d63a75c155f162541464f190d6aacf8bdb796e0e5ff7",
+  "variable": "annual climatology of ensemble of growing season length in days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp126/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2040-2059.nc",
+  "sha256": "7990899dd1552aaff610a1c0976bee4420d546fc2db6aebfc225a41bafddf495",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp126/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2060-2079.nc",
+  "sha256": "c5d9a72e27a2c4c64521325bdf4ddc13d314b416ad5c6f85c373d053806b6cef",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp126/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2060-2079.nc",
+  "sha256": "34466ab20dc78e0165ea49472e9d3ad738ec2a15f9ffcafd719a797012a9b40e",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp126/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2060-2079.nc",
+  "sha256": "7181899ca02715ec5a9092da39981c9784260cacdbd62a6da10a1a35f9c9d989",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp126/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2060-2079.nc",
+  "sha256": "bf717855d8f05991316d1bb57c9790aec67dcc0f7a889816e8623246cbaa6cc9",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp126/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2060-2079.nc",
+  "sha256": "9036f2d1212a3c6dae693d8ac7812f4e706799e3bf454a33ebc29ef625d8ac95",
+  "variable": "annual climatology of ensemble of growing season length in days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp126/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2060-2079.nc",
+  "sha256": "99f9422d343e335485d6b7dd035d803ad40224a895ed0d8e9c70b4211e342486",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp126/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2080-2099.nc",
+  "sha256": "42e338826892aa45c4811a2183192a67c28e6ae07a546971b84179d906e22e83",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp126/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2080-2099.nc",
+  "sha256": "451322792f54bd8b397a99675e7945fed5295c15e09d5d35a93f5579d10cbeac",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp126/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2080-2099.nc",
+  "sha256": "1c96c3ad920d30fee7d0fc34c9a90f67aadb497f5058759e5dd39664a319dd62",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp126/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2080-2099.nc",
+  "sha256": "d7da61f66e04da4c449f6c75584038e01f7b6daf5ccde7076c676dc600aa7f28",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp126/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2080-2099.nc",
+  "sha256": "048b22d16c1681b90e6f9f89016572b9932f7eabefd0459ea408acb107ed54b5",
+  "variable": "annual climatology of ensemble of growing season length in days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp126/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2080-2099.nc",
+  "sha256": "3f24224a5f86529be4e711a69aec77561cc564de8b0a5fe72846b4c716a720d1",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp245/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2020-2039.nc",
+  "sha256": "4b5c0274e8973678f7663b2c5621d5d9dd02fdb8e74809cc525b5329853e4d6c",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp245/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2020-2039.nc",
+  "sha256": "44a55f3f008e3eebec7355b4bc4849b7443a1c03d6a9948676371a3f8df73f38",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp245/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2020-2039.nc",
+  "sha256": "cc3f9355bf359bf06a6bb07bd31b7b3e323f17b69a80eee960fe59610c26d4e7",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp245/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2020-2039.nc",
+  "sha256": "b131b33481ca847f6c2de26d77084b0c9b6dfa9cf333008c2c0a4035affbc00d",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp245/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2020-2039.nc",
+  "sha256": "d543bf1efcf8d2047297cc109d07bba7755f06933297620cc793d89ceb6321a4",
+  "variable": "annual climatology of ensemble of GSL : annual length of growing season (first 5+ days > 5C to first 5+ days < 5C)",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp245/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2020-2039.nc",
+  "sha256": "0a69a3ea13dcef38e3d52d05d0a569e8df1dc8de5aaed870e6f76be4fa8d972a",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp245/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2040-2059.nc",
+  "sha256": "65bdc1f3f0e85d443e3023336673a34ec00e213ba8c5ce57420b29171f4a6aa2",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp245/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2040-2059.nc",
+  "sha256": "2248e3f0b620164f2e47451820afcb48dca1831369fe0b9d3a29c501ef73663d",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp245/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2040-2059.nc",
+  "sha256": "d1d09a81400ef7082b81fb3e585c0d125dee8a1fc0e991f0a7c5a9c7a1179126",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp245/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2040-2059.nc",
+  "sha256": "21cd1bbeb1b1e97efa3298b41ab0e08618ed1aac062f2b090ad97a8a59e18638",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp245/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2040-2059.nc",
+  "sha256": "5656f90b2c9bd610c391f9b31f724150deb03ac58a073a012b741b82ba52ad57",
+  "variable": "annual climatology of ensemble of GSL : annual length of growing season (first 5+ days > 5C to first 5+ days < 5C)",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp245/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2040-2059.nc",
+  "sha256": "affde0f3c071fc25a0b751fa5d11e7c74d1c3d0d537541a7b5f6c7223fe25720",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp245/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2060-2079.nc",
+  "sha256": "11ffb9f47255387ccfb541731b4d42403788693b49031caaf7051833436b74c4",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp245/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2060-2079.nc",
+  "sha256": "3895dee23dde4a45383957fc10f13826cf67cdc23747ce7f7d81578bb3d0377d",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp245/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2060-2079.nc",
+  "sha256": "ef05b96dbef1b5f0ae4ee3129bc7770ea21208758045fb4cf0da68f46b4caa97",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp245/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2060-2079.nc",
+  "sha256": "586e9f0ebf3951c89f7914dca99ff1b90e35ddbafca5ca5a42a2b7aecc5c3527",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp245/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2060-2079.nc",
+  "sha256": "acf8c729316f4fb510f80ef9f288d84c0a078abc8a139bb6af803afc0ff119a8",
+  "variable": "annual climatology of ensemble of GSL : annual length of growing season (first 5+ days > 5C to first 5+ days < 5C)",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp245/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2060-2079.nc",
+  "sha256": "a472f33f7f824ea191b66628554c2a04dd72a89e2db2caf64fb5ef9f7d8fe2a7",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp245/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2080-2099.nc",
+  "sha256": "692d3300fbea8a8afbf52b108ed2d9198e0f0907e7e8b55bf5ece262341be3d8",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp245/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2080-2099.nc",
+  "sha256": "d360df1cf8316ee412ac9872202b3088cd7ad9c7db8073cca4bc4200c4b6d630",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp245/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2080-2099.nc",
+  "sha256": "4ec2dc8a5a824659261471591a8a96e5376bd3a44141ddb16b5355230a7cec06",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp245/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2080-2099.nc",
+  "sha256": "8c4235bcac1401704c4c23c5143ea33d47a9deae49a1dcdaa24834648e36fbbc",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp245/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2080-2099.nc",
+  "sha256": "16a5d504c9eff666fa76cebb06e0b668f88f366afe58b453a5cac4016179a7ef",
+  "variable": "annual climatology of ensemble of GSL : annual length of growing season (first 5+ days > 5C to first 5+ days < 5C)",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp245/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2080-2099.nc",
+  "sha256": "d498a1a0b5668947fb96f7c937ab4ed7e6e364ee0f71900468c8dfcc4d54854b",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp370/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2020-2039.nc",
+  "sha256": "330e9d7bb6036d9e91c8dc276e29a73dfffd3b4285060d29c35e362130263829",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp370/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2020-2039.nc",
+  "sha256": "64b3b22e3d09ae522d5ff3dfb34569d8b93da088244d3ce07942fe4a7dbc4d6d",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp370/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2020-2039.nc",
+  "sha256": "758108e0b9cdf4d89681090ebc615a33e50f7552bfb405ffb587abd6d03127d7",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp370/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2020-2039.nc",
+  "sha256": "ec1195d769b05a758e9bdfc6e8ec90e436d8350027ca9186f998ed3d9ad031ed",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp370/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2020-2039.nc",
+  "sha256": "d858a677f73981ebd601604172dc409058fb275df51a366efd5dda8650ac1274",
+  "variable": "annual climatology of ensemble of GSL : annual length of growing season (first 5+ days > 5C to first 5+ days < 5C)",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp370/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2020-2039.nc",
+  "sha256": "021acfbf09f06db4dd06dc3e2bf62f9d1d4e1cb9ddd91bd416e1a43340d27a64",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp370/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2040-2059.nc",
+  "sha256": "795ffd5c5056f5d5dc3b01c066cf900f16179d994efbbeb7ae8b3ae7acc985e4",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp370/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2040-2059.nc",
+  "sha256": "90699d5e7428f925db200eeebadfa1e38cbc4aeedb9a79019d23844cb4a8f60e",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp370/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2040-2059.nc",
+  "sha256": "954e0f12bc388a7fd92e2a0ac1848dc09fdbebfea0587848302580c4e9993e64",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp370/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2040-2059.nc",
+  "sha256": "46d880352714606201f27586cb0aa07ff19560bcfed6ea20c0dd1f41eaefa805",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp370/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2040-2059.nc",
+  "sha256": "a550f34570e4496dda5329c2d9e524309d226ef57f08e496a33259da855524ec",
+  "variable": "annual climatology of ensemble of GSL : annual length of growing season (first 5+ days > 5C to first 5+ days < 5C)",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp370/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2040-2059.nc",
+  "sha256": "8bbd573e9f4a2549f4d525f5e31ad199b67a1e7ea6f1f8651de941cbb33accaf",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp370/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2060-2079.nc",
+  "sha256": "e5fef975369d33c089e60383b0ac30f58c561bffb89be2ad6789c6703a5dd335",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp370/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2060-2079.nc",
+  "sha256": "cfa5082123845f74def35e8246ce206cc24f5f21719376edfc79a3ca56ddd73a",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp370/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2060-2079.nc",
+  "sha256": "ccea82260a52e34e1e272fe60f9196c85962038c0dcb607eeccdc5016f0ef462",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp370/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2060-2079.nc",
+  "sha256": "9703dbedef886043d7069a81c0f02f2c7bd12bf4aac5424666210d8b26b70164",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp370/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2060-2079.nc",
+  "sha256": "74d6b9bad79a3d4b62323411eeba1044cd48759a919e3c4949301e2a21aa718c",
+  "variable": "annual climatology of ensemble of GSL : annual length of growing season (first 5+ days > 5C to first 5+ days < 5C)",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp370/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2060-2079.nc",
+  "sha256": "51aa6325ca5429873d42851f520d9047f6a1854a7823437c29ee947e2714c4ae",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp370/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2080-2099.nc",
+  "sha256": "4452558b14317c606006c42fd08c0c7e0b776c8703bd3b24fec8d0391b40d410",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp370/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2080-2099.nc",
+  "sha256": "a8a58f39ddbe6fbfaf70b3817a5fe98ab9f8dfb9bd4976191cdd8e0b5a71d78a",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp370/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2080-2099.nc",
+  "sha256": "d49fa25577a90ab270e4aa4bd75da2e91b87825fc779e181b62225a2a6e0abdd",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp370/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2080-2099.nc",
+  "sha256": "6d0d5fc5ef9a6988d6caaad64feebb73b77e337ef74797937de291f6fad1bda4",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp370/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2080-2099.nc",
+  "sha256": "59194eedd7ed93faeae3b30579605807651338ff24d1b5f68aa8e926b1325447",
+  "variable": "annual climatology of ensemble of GSL : annual length of growing season (first 5+ days > 5C to first 5+ days < 5C)",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp370/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2080-2099.nc",
+  "sha256": "d2bd28f9a9fab3742c8e795af71a12ce86a2175a60cc709a346ed1a472dda10d",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp585/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2020-2039.nc",
+  "sha256": "d5a2cf8a010e79cad4224c043f50ec2e41582d7e6dfa0938663e32fa4acf62e1",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp585/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2020-2039.nc",
+  "sha256": "28cf15afdc1de717fc1630eeaadd1d4c5d71f0e6a211f22be9bd0d968ca0a007",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp585/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2020-2039.nc",
+  "sha256": "6208e54e16e8c9dd6dc1b0baec3aad3b787ef4fad58403e0a45f436645aedc4f",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp585/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2020-2039.nc",
+  "sha256": "255113436486586d2b7f0a23a15500b384565f3bb07c0cc54ac6a71e684905a1",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp585/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2020-2039.nc",
+  "sha256": "f758dab14c26cd07b96ce57236a26499a133a44581e2521f7d26e6ef7cd19830",
+  "variable": "annual climatology of ensemble of GSL : annual length of growing season (first 5+ days > 5C to first 5+ days < 5C)",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp585/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2020-2039.nc",
+  "sha256": "ddd60f33e12739bd8dda2e2e871fc47cbf94189019ccb0cc8d62c5543ade28f5",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp585/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2040-2059.nc",
+  "sha256": "7dd4ec45ba9bcf2a563b274ff450e81868b268baf0ad0c05ed4e58e90a1f0f78",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp585/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2040-2059.nc",
+  "sha256": "39c6bd8b077a975ed94c7bbbd7915b96028d14a0f95bbd1cb5a5ebc1e25b982c",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp585/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2040-2059.nc",
+  "sha256": "6a6166a49eee2545e1e69fa561e385f1c44d14fca6e725e205137899be127cfb",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp585/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2040-2059.nc",
+  "sha256": "4b934e5b3b483ca504923a9c51e2849123995255d19ba64cef931846dae41e6f",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp585/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2040-2059.nc",
+  "sha256": "462a89fccba946e25d576e5ef7ef70fb8ad39b9dc3f2b8cfbe45cda947e7b3fb",
+  "variable": "annual climatology of ensemble of GSL : annual length of growing season (first 5+ days > 5C to first 5+ days < 5C)",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp585/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2040-2059.nc",
+  "sha256": "c30bb22d5ddd1596b97b80b4b3ca580ece4c1218e8aa24f725e3b8b765da22e8",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp585/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2060-2079.nc",
+  "sha256": "88b6542760ed27d5fe90af6c6cbc940bb57f794774ef30c4f43456164024822a",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp585/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2060-2079.nc",
+  "sha256": "09c8a0fbace46d2d7ae3dc28d212f689c8e71640ada03bc1a00f117a4a0862c5",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp585/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2060-2079.nc",
+  "sha256": "5a85f0747dd7f0f99963d218cc174c92a27d875e0811b366ac9e44a86a653b70",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp585/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2060-2079.nc",
+  "sha256": "aef9edc4604605b079c62700143bf90255203607080801ff4e080373d5accc7a",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp585/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2060-2079.nc",
+  "sha256": "ab3df0d1cd6dcf62a8778872f96992a7dd3377bd907494c3d44d06e3446269ac",
+  "variable": "annual climatology of ensemble of GSL : annual length of growing season (first 5+ days > 5C to first 5+ days < 5C)",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp585/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2060-2079.nc",
+  "sha256": "4f3e125b4b5b30b58644e310a9fef09d082a86f1044857e418f2140b25f1da0c",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp585/climatology-tas-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2080-2099.nc",
+  "sha256": "84f577684d99ae2edbae40eb75f749022fda7528771b483883cafd26af1f0934",
+  "variable": "ensemble of Daily Near-Surface Air Temperature",
+  "units": "degC"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp585/climatology-pr-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2080-2099.nc",
+  "sha256": "d5040ceba4dc09031e9e7fd91b39042adfdca63346a442814bfb26ae8a286aa8",
+  "variable": "ensemble of Precipitation",
+  "units": "mm"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/fd/ensemble-all-ssp585/climatology-fd-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2080-2099.nc",
+  "sha256": "3ed770c48cebf9dc5d0f866d9068e8c6422c8fe301e6354eff22dcc90c3e1fc1",
+  "variable": "annual climatology of ensemble of fd: number of frost days",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hd35/ensemble-all-ssp585/climatology-hd35-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2080-2099.nc",
+  "sha256": "3667462940d329969808198467ce07af6a01a5d75751b19c5e782f88a36bb60a",
+  "variable": "annual climatology of ensemble of hd35: hot days with 35 degC and higher",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/gsl/ensemble-all-ssp585/climatology-gsl-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2080-2099.nc",
+  "sha256": "7902d5eb17356693781867282b49319f28ede0c4e61155f7f2a66417040ded2d",
+  "variable": "annual climatology of ensemble of GSL : annual length of growing season (first 5+ days > 5C to first 5+ days < 5C)",
+  "units": "days"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tnn/ensemble-all-ssp585/climatology-tnn-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2080-2099.nc",
+  "sha256": "e58da56ab2b8b23ab035a222339da5d7d8b40a2bea2e11c42e08f069b841f049",
+  "variable": "annual climatology of ensemble of tnn: minimum of daily minimum temperatures in period",
+  "units": "degC"
+ }
+]

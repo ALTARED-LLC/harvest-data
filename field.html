@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>US field guide · Harvest Data</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #f8f6ee;
+      color: #153e32;
+      margin: 0;
+      font:
+        16px/1.55 system-ui,
+        sans-serif;
+    }
+    header,
+    button,
+    .button {
+      background: #153e32;
+      color: #fff;
+    }
+    header .wrap,
+    nav,
+    .line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    header .wrap {
+      justify-content: space-between;
+      padding-block: 18px;
+    }
+    header a {
+      color: white;
+      text-decoration: none;
+    }
+    header nav a {
+      color: #e4d6a7;
+      font-size: 0.92rem;
+    }
+    .brand {
+      font: 26px Georgia;
+    }
+    .wrap {
+      width: min(1120px, 92%);
+      margin: auto;
+    }
+    main {
+      padding: 34px 0;
+    }
+    h1,
+    h2,
+    h3 {
+      font: normal clamp(30px, 4vw, 56px)/1.12 Georgia;
+      margin: 8px 0 14px;
+      overflow-wrap: anywhere;
+    }
+    h2 {
+      font-size: 32px;
+    }
+    h3 {
+      font-size: 23px;
+    }
+    p {
+      max-width: 76ch;
+      margin: 9px 0 16px;
+    }
+    small,
+    .muted,
+    figcaption {
+      font-size: 14px;
+      color: #4b635a;
+    }
+    a {
+      color: #185b45;
+      text-underline-offset: 3px;
+    }
+    #tabs {
+      margin: 25px 0 20px;
+      gap: 5px;
+      border-bottom: 1px solid #b2baab;
+    }
+    #tabs a {
+      padding: 11px 15px;
+      text-decoration: none;
+      border-bottom: 3px solid transparent;
+    }
+    #tabs a.active {
+      border-color: #99682f;
+      color: #704516;
+      font-weight: 650;
+    }
+    label {
+      display: grid;
+      gap: 5px;
+      font-size: 14px;
+      font-weight: 550;
+      flex: 1;
+      min-width: 135px;
+    }
+    select,
+    input,
+    button,
+    .button {
+      font: inherit;
+      min-height: 44px;
+      padding: 9px 12px;
+      border: 1px solid #819888;
+      border-radius: 7px;
+      min-width: 0;
+      max-width: 100%;
+    }
+    input,
+    select {
+      width: 100%;
+      background: white;
+      color: inherit;
+      font-size: 16px;
+    }
+    button,
+    .button {
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      font-weight: 550;
+      border-color: #153e32;
+    }
+    button:hover,
+    .button:hover {
+      background: #286049;
+    }
+    button:disabled {
+      opacity: 0.65;
+    }
+    form {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: end;
+    }
+    article,
+    .panel {
+      background: #fffefa;
+      padding: clamp(16px, 2.6vw, 30px);
+      border: 1px solid #d9dece;
+      border-radius: 14px;
+      margin: 16px 0;
+    }
+    #results {
+      margin-top: 24px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 265px), 1fr));
+      gap: 14px;
+    }
+    .result {
+      text-decoration: none;
+      background: #fffefa;
+      border: 1px solid #d9dece;
+      border-radius: 12px;
+      display: grid;
+      gap: 5px;
+      padding: 17px;
+      align-content: start;
+      overflow-wrap: anywhere;
+    }
+    .result:hover {
+      border-color: #185b45;
+    }
+    .result b {
+      font: 22px Georgia;
+    }
+    .result small {
+      display: block;
+    }
+    .eyebrow {
+      font-weight: 650;
+      color: #87571e;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+    }
+    figure {
+      margin: 0;
+      max-width: 420px;
+    }
+    img {
+      width: 100%;
+      max-height: 360px;
+      border-radius: 9px;
+      object-fit: contain;
+      background: #ebeee5;
+    }
+    figcaption {
+      overflow-wrap: anywhere;
+    }
+    section {
+      margin: 28px 0;
+    }
+    .months {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 6px;
+      text-align: center;
+      margin: 12px 0;
+    }
+    .month {
+      background: #eaede5;
+      border-radius: 6px;
+      padding: 8px 2px;
+      font-size: 14px;
+    }
+    .month b {
+      display: block;
+    }
+    .month.yes {
+      background: #1e5845;
+      color: white;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-variant-numeric: tabular-nums;
+      font-size: 15px;
+    }
+    td,
+    th {
+      text-align: right;
+      padding: 10px 5px;
+      border-bottom: 1px solid #dee4d9;
+    }
+    td:first-child,
+    th:first-child {
+      text-align: left;
+    }
+    tr.flag {
+      background: #fff1d2;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+    footer {
+      border-top: 1px solid #ccd1c4;
+      margin-top: 35px;
+      padding: 24px 0 60px;
+    }
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: 3px solid #c07817;
+      outline-offset: 2px;
+    }
+    #preview {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      margin: 12px auto;
+    }
+    #preview:not([src]) {
+      display: none;
+    }
+    #results:focus {
+      outline: none;
+    }
+    .scroll {
+      overflow-x: auto;
+    }
+    .spaced {
+      justify-content: space-between;
+    }
+    @media (max-width: 620px) {
+      .months {
+        grid-template-columns: repeat(6, 1fr);
+      }
+      .line {
+        gap: 10px;
+      }
+      #tabs a {
+        padding: 8px;
+        font-size: 14px;
+      }
+      td,
+      th {
+        font-size: 13px;
+        padding: 8px 4px;
+      }
+      header .wrap {
+        gap: 8px;
+      }
+      main {
+        padding-top: 25px;
+      }
+      form button {
+        width: 100%;
+      }
+      label {
+        min-width: 125px;
+      }
+      #region label {
+        flex-basis: 42%;
+      }
+      .panel {
+        padding: 14px;
+      }
+    }
+  </style>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="./">Harvest Data</a>
+      <nav>
+        <a href="./">World flora & food</a><a href="api.html">Free API</a
+        ><a href="https://harvest.altared.org/">Harvest ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <span class="eyebrow">United States · Plant records</span>
+    <h1>US field guide</h1>
+    <nav id="tabs">
+      <a href="#browse">Checklist</a><a href="#region">Flower finder</a
+      ><a href="#identify">Identify a photo</a><a href="#climate">Climate</a>
+    </nav>
+    <div id="controls"></div>
+    <div id="results" aria-live="polite" tabindex="-1"></div>
+    <footer>
+      <details>
+        <summary>Sources, methods and limits</summary>
+        <p>
+          USDA PLANTS via
+          <a
+            href="https://www.gbif.org/dataset/705922f7-5ba5-49ab-a75d-722e3090e690"
+            >GBIF</a
+          >
+          and
+          <a
+            href="https://github.com/cjscrofani/rootfast/releases/tag/data-v2026.05"
+            >Rootfast</a
+          >. A checklist record alone cannot establish presence. Connecticut
+          county records are missing. Kew WCVP v16 life forms and climate
+          categories are linked by name, with some provisional links. Adapted
+          from the Board of Trustees of the Royal Botanic Gardens, Kew under
+          <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.
+        </p>
+        <p>
+          Flowering counts adapted from
+          <a href="https://doi.org/10.5281/zenodo.8323155">Park et al. 2023</a>,
+          CC BY 4.0. Collections are uneven in space and time. Species matches
+          use unambiguous scientific names. State observations do not establish
+          county bloom times.
+        </p>
+        <p>
+          Climate indicators derived from
+          <a href="https://registry.opendata.aws/wbg-cckp/"
+            >World Bank CCKP CMIP6</a
+          >, accessed December 26, 2026. Credit to WCRP, participating modeling
+          groups and ESGF. Climate tables and derived ranges are available under
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+            >CC BY-SA 4.0</a
+          >. <a href="v1/field/grids.json">Grid sources and hashes</a>. No
+          location-specific survival, edibility or medical claims.
+        </p>
+      </details>
+      <p>
+        <a href="methods.html">Coverage and methods</a> ·
+        <a href="https://harvest.altared.org/api/public/v1/field"
+          >Live counts</a
+        >
+        · <a href="https://github.com/ALTARED-LLC/harvest-data">Public data</a>
+      </p>
+    </footer>
+  </main>
+  <script type="module" src="./field.mjs"></script>
+</html>

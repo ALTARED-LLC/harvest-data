@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Methods · Harvest Data</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #f8f6ee;
+      color: #153e32;
+      margin: 0;
+      font:
+        16px/1.55 system-ui,
+        sans-serif;
+    }
+    header,
+    button,
+    .button {
+      background: #153e32;
+      color: #fff;
+    }
+    header .wrap,
+    nav,
+    .line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    header .wrap {
+      justify-content: space-between;
+      padding-block: 18px;
+    }
+    header a {
+      color: white;
+      text-decoration: none;
+    }
+    header nav a {
+      color: #e4d6a7;
+      font-size: 0.92rem;
+    }
+    .brand {
+      font: 26px Georgia;
+    }
+    .wrap {
+      width: min(1120px, 92%);
+      margin: auto;
+    }
+    main {
+      padding: 34px 0;
+    }
+    h1,
+    h2,
+    h3 {
+      font: normal clamp(30px, 4vw, 56px)/1.12 Georgia;
+      margin: 8px 0 14px;
+      overflow-wrap: anywhere;
+    }
+    h2 {
+      font-size: 32px;
+    }
+    h3 {
+      font-size: 23px;
+    }
+    p {
+      max-width: 76ch;
+      margin: 9px 0 16px;
+    }
+    small,
+    .muted,
+    figcaption {
+      font-size: 14px;
+      color: #4b635a;
+    }
+    a {
+      color: #185b45;
+      text-underline-offset: 3px;
+    }
+    #tabs {
+      margin: 25px 0 20px;
+      gap: 5px;
+      border-bottom: 1px solid #b2baab;
+    }
+    #tabs a {
+      padding: 11px 15px;
+      text-decoration: none;
+      border-bottom: 3px solid transparent;
+    }
+    #tabs a.active {
+      border-color: #99682f;
+      color: #704516;
+      font-weight: 650;
+    }
+    label {
+      display: grid;
+      gap: 5px;
+      font-size: 14px;
+      font-weight: 550;
+      flex: 1;
+      min-width: 135px;
+    }
+    select,
+    input,
+    button,
+    .button {
+      font: inherit;
+      min-height: 44px;
+      padding: 9px 12px;
+      border: 1px solid #819888;
+      border-radius: 7px;
+      min-width: 0;
+      max-width: 100%;
+    }
+    input,
+    select {
+      width: 100%;
+      background: white;
+      color: inherit;
+      font-size: 16px;
+    }
+    button,
+    .button {
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      font-weight: 550;
+      border-color: #153e32;
+    }
+    button:hover,
+    .button:hover {
+      background: #286049;
+    }
+    button:disabled {
+      opacity: 0.65;
+    }
+    form {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: end;
+    }
+    article,
+    .panel {
+      background: #fffefa;
+      padding: clamp(16px, 2.6vw, 30px);
+      border: 1px solid #d9dece;
+      border-radius: 14px;
+      margin: 16px 0;
+    }
+    #results {
+      margin-top: 24px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 265px), 1fr));
+      gap: 14px;
+    }
+    .result {
+      text-decoration: none;
+      background: #fffefa;
+      border: 1px solid #d9dece;
+      border-radius: 12px;
+      display: grid;
+      gap: 5px;
+      padding: 17px;
+      align-content: start;
+      overflow-wrap: anywhere;
+    }
+    .result:hover {
+      border-color: #185b45;
+    }
+    .result b {
+      font: 22px Georgia;
+    }
+    .result small {
+      display: block;
+    }
+    .eyebrow {
+      font-weight: 650;
+      color: #87571e;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+    }
+    figure {
+      margin: 0;
+      max-width: 420px;
+    }
+    img {
+      width: 100%;
+      max-height: 360px;
+      border-radius: 9px;
+      object-fit: contain;
+      background: #ebeee5;
+    }
+    figcaption {
+      overflow-wrap: anywhere;
+    }
+    section {
+      margin: 28px 0;
+    }
+    .months {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 6px;
+      text-align: center;
+      margin: 12px 0;
+    }
+    .month {
+      background: #eaede5;
+      border-radius: 6px;
+      padding: 8px 2px;
+      font-size: 14px;
+    }
+    .month b {
+      display: block;
+    }
+    .month.yes {
+      background: #1e5845;
+      color: white;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-variant-numeric: tabular-nums;
+      font-size: 15px;
+    }
+    td,
+    th {
+      text-align: right;
+      padding: 10px 5px;
+      border-bottom: 1px solid #dee4d9;
+    }
+    td:first-child,
+    th:first-child {
+      text-align: left;
+    }
+    tr.flag {
+      background: #fff1d2;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+    footer {
+      border-top: 1px solid #ccd1c4;
+      margin-top: 35px;
+      padding: 24px 0 60px;
+    }
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: 3px solid #c07817;
+      outline-offset: 2px;
+    }
+    #preview {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      margin: 12px auto;
+    }
+    #preview:not([src]) {
+      display: none;
+    }
+    #results:focus {
+      outline: none;
+    }
+    .scroll {
+      overflow-x: auto;
+    }
+    .spaced {
+      justify-content: space-between;
+    }
+    @media (max-width: 620px) {
+      .months {
+        grid-template-columns: repeat(6, 1fr);
+      }
+      .line {
+        gap: 10px;
+      }
+      #tabs a {
+        padding: 8px;
+        font-size: 14px;
+      }
+      td,
+      th {
+        font-size: 13px;
+        padding: 8px 4px;
+      }
+      header .wrap {
+        gap: 8px;
+      }
+      main {
+        padding-top: 25px;
+      }
+      form button {
+        width: 100%;
+      }
+      label {
+        min-width: 125px;
+      }
+      #region label {
+        flex-basis: 42%;
+      }
+      .panel {
+        padding: 14px;
+      }
+    }
+  </style>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="./">Harvest Data</a>
+      <nav>
+        <a href="./">World flora & food</a><a href="api.html">Free API</a
+        ><a href="https://harvest.altared.org/">Harvest ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <a href="field.html">← US field guide</a>
+    <h1>Coverage and methods</h1>
+    <p>
+      Field 1 is an extension to Harvest Data 2026.12.26-1.
+      <a
+        href="https://github.com/ALTARED-LLC/harvest-data/releases/tag/v2026.12.26-1"
+        >Download both SQLite files and checksums</a
+      >. Tables in the supplement include profiles, flowering, photos, climate
+      and metadata. The web API reads compressed JSON indexes derived from the
+      same records.
+    </p>
+    <h2>What counts as a species?</h2>
+    <p>
+      The USDA checklist has 35,315 records with accepted status and species
+      rank and 34,545 distinct scientific name strings. It includes territories
+      and nonvascular taxa. Duplicate names are retained under their source
+      identifiers. Of the checklist records, 19,773 have matching county
+      profiles under both the same symbol and the same scientific name. Where a
+      regional symbol conflicts with the checklist, its separate checklist key
+      begins with us-. Do not add these counts to create a total. The
+      independent county collection includes 20,399 species-rank records and
+      7,279 other taxa.
+    </p>
+    <p>
+      USDA characteristics cover 2,011 taxa. Kew life forms are linked to 23,631
+      checklist entries. Read the match method before relying on a
+      cross-reference. The climate summary is a separate description of recorded
+      surroundings. Annual minimum temperatures, moisture and growing-season
+      statistics from a county cannot establish a plant's biological limits.
+    </p>
+    <h2>Bloom evidence</h2>
+    <p>
+      Isaac Park, Susan Mazer, Aaron Ellison, Charles Davis, Sydne Record and
+      Tadeo Ramirez-Parada (2023),
+      <a href="https://doi.org/10.5281/zenodo.8323155"
+        >Herbarium-Derived Phenological Data in North America</a
+      >, adapted under
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Of
+      2,319,672 specimens examined, 1,775,576 US and Puerto Rican records with
+      an explicit flower flag matched 16,452 scientific names. Dates use
+      corrected collection year and day of year. We excluded unresolved
+      locations, names without an exact species match and repeated species names
+      within either catalog. This method does not resolve all taxonomic
+      disagreements. The counts refer to specimens, not population abundance. A
+      single month may have only one record. State filters apply to specimen
+      locations. County-only searches use all available bloom locations.
+    </p>
+    <h2>Photos and visual identification</h2>
+    <p>
+      3,004 distinct reference photos link to 2,928 profiles. We omitted photos
+      reused across names in the initial import and supplemented selected
+      species through the iNaturalist API. Photo matches are candidates.
+      Individual photographers retain their rights. Check each linked original
+      for attribution, license version and identification. Photo links can
+      change. Additional on-demand iNaturalist results are excluded from the
+      indexed photo count and filter.
+    </p>
+    <p>
+      The local classifier uses
+      <a
+        href="https://www.kaggle.com/models/google/aiy/tfLite/vision-classifier-plants-v1/3"
+        >Google AIY Plants V1 v3</a
+      >
+      with 2,101 plant labels plus a background class. MediaPipe runs in the
+      browser. Scores below 0.5 and background-first results are marked
+      uncertain. Even a high score can be wrong, especially for similar species
+      or plants outside the model. Check <a href="vision/labels.txt">labels</a>,
+      <a href="vision/NOTICE.txt">credits</a> and
+      <a href="vision/LICENSE.txt">Apache 2.0</a>. The score threshold is an
+      interface choice, not a measured error rate.
+    </p>
+    <h2>Climate</h2>
+    <p>
+      We sampled 102 annual climatology grids from the World Bank Climate Change
+      Knowledge Portal CMIP6 ensemble, using nearest 0.25° grid points to 3,230
+      county or equivalent centroids. Cells are shared by some counties. The
+      model baseline is 1995–2014. The projections cover four 20-year windows
+      from 2020 to 2099 under SSP1–2.6, SSP2–4.5, SSP3–7.0 and SSP5–8.5. These
+      are conditional ensemble medians. They omit ensemble spread and local
+      microclimates.
+    </p>
+    <p>
+      Indicators are annual mean air temperature, precipitation total, frost
+      days, hot days at or above 35°C, model growing season length (5°C
+      threshold) and annual minimum daily low temperature. For 15,698 taxa
+      occurring in at least ten sampled counties, the baseline comparison uses
+      the unweighted nearest-rank 10th and 90th percentiles and median across
+      all recorded county centers. Extreme values flag departures from the
+      middle 80% of locations. No survival or migration model has been
+      validated. Climate tables, percentiles and changes carry
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a
+      >. Attribute World Bank CCKP and CMIP6 producers, note adaptations and
+      share adapted climate data under the same terms.
+    </p>
+    <footer>
+      <details>
+        <summary>Sources, methods and limits</summary>
+        <p>
+          USDA PLANTS via
+          <a
+            href="https://www.gbif.org/dataset/705922f7-5ba5-49ab-a75d-722e3090e690"
+            >GBIF</a
+          >
+          and
+          <a
+            href="https://github.com/cjscrofani/rootfast/releases/tag/data-v2026.05"
+            >Rootfast</a
+          >. A checklist record alone cannot establish presence. Connecticut
+          county records are missing. Kew WCVP v16 life forms and climate
+          categories are linked by name, with some provisional links. Adapted
+          from the Board of Trustees of the Royal Botanic Gardens, Kew under
+          <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.
+        </p>
+        <p>
+          Flowering counts adapted from
+          <a href="https://doi.org/10.5281/zenodo.8323155">Park et al. 2023</a>,
+          CC BY 4.0. Collections are uneven in space and time. Species matches
+          use unambiguous scientific names. State observations do not establish
+          county bloom times.
+        </p>
+        <p>
+          Climate indicators derived from
+          <a href="https://registry.opendata.aws/wbg-cckp/"
+            >World Bank CCKP CMIP6</a
+          >, accessed December 26, 2026. Credit to WCRP, participating modeling
+          groups and ESGF. Climate tables and derived ranges are available under
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+            >CC BY-SA 4.0</a
+          >. <a href="v1/field/grids.json">Grid sources and hashes</a>. No
+          location-specific survival, edibility or medical claims.
+        </p>
+      </details>
+      <p>
+        <a href="methods.html">Coverage and methods</a> ·
+        <a href="https://harvest.altared.org/api/public/v1/field"
+          >Live counts</a
+        >
+        · <a href="https://github.com/ALTARED-LLC/harvest-data">Public data</a>
+      </p>
+    </footer>
+  </main>
+</html>

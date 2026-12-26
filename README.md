@@ -14,3 +14,11 @@ The December 2026 archive includes 365,813 species accepted by Kew worldwide and
 Source identifiers are scoped to the release. Botanical cross-references are candidates. Entries marked provisional require additional review. Native and introduced records are distinct from invasive listings. Absence of a record cannot establish absence of a plant. This reference is unsuitable for deciding edibility, clinical treatment, or regulatory compliance. Confirm any identification with qualified local expertise.
 
 The JSON metadata under v1 is directly readable. Binary lookup files are compressed JSON for the field guide. For large analyses please download the full SQLite release once. No API key or payment is required. Hosting capacity limits may apply.
+
+## Field 1
+
+[US field guide](https://altared-llc.github.io/harvest-data/field.html) · [API guide](https://altared-llc.github.io/harvest-data/api.html) · [Methods and licenses](https://altared-llc.github.io/harvest-data/methods.html)
+
+The supplementary SQLite file covers checklist records, flowering observations, credited photo links and conditional climate projections. Use the original core database alongside it. Only join matching concepts. The us- prefix distinguishes conflicting checklist symbols. The browser classifier processes photos locally and is not a verified species determination.
+
+Flowering data adapted from Park et al. (2023), [Herbarium-Derived Phenological Data in North America](https://doi.org/10.5281/zenodo.8323155), CC BY 4.0. Climate tables and derived environmental percentiles adapted from World Bank CCKP, WCRP and participating CMIP6 modeling groups, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit iNaturalist photographers separately per record. Model and runtime notices are in vision/NOTICE.txt. See methods.html for full attribution, processing and limitations.

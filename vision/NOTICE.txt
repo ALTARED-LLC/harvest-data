@@ -1,0 +1,8 @@
+Google AIY Plants V1, TensorFlow Lite release 3. Copyright Google LLC.
+https://www.kaggle.com/models/google/aiy/tfLite/vision-classifier-plants-v1/3
+The model is unmodified. labels.txt is its embedded English label map.
+
+MediaPipe Tasks Vision 0.10.22-rc.20250304, copyright Google LLC and contributors.
+https://github.com/google-ai-edge/mediapipe
+Runtime JS and WebAssembly files are distributed unmodified. The ESM bundle is renamed bundle.mjs.
+Apache License 2.0. See LICENSE.txt.
