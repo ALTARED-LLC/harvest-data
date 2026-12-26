@@ -1,0 +1,4 @@
+Pl@ntNet MobileNetV4 Conv Small, Pl@ntCLEF 2024, Apache 2.0.
+https://huggingface.co/PlantNet/mobilenetv4-conv-s-plantclef2024/tree/119d3f3bf1ea7029e7248288b9ad5314fa02a0bc
+The original ONNX model has been split into four files for hosting. The inference code reassembles the unmodified bytes. Labels and metadata are unchanged.
+ONNX Runtime Web v1.22.0 by Microsoft. MIT license. See runtime-license.txt and third-party.txt.

@@ -140,9 +140,37 @@ export async function lookup(url, root = base) {
     }
     return list(found, 0);
   }
+  const photoRow = ([id, url, license, credit, observation_id]) => ({
+    id,
+    url,
+    license,
+    credit,
+    observation_id,
+    source: "https://www.inaturalist.org/photos/" + id,
+  });
+  if (kind === "photos") {
+    if (sub || !id) missing();
+    assert(/^(us-)?[A-Z0-9-]{1,20}$/.test(id), "Expected a field symbol");
+    const license = opt("license", /^(cc0|cc-by|cc-by-sa)$/);
+    end();
+    const group = await bin("season/gallery-" + bucket(id, 512));
+    if (!has(group, id)) {
+      const flags = await bin("season/flags");
+      if (!has(flags, id)) missing();
+    }
+    const rows = (group[id] || []).filter((r) => !license || r[2] === license);
+    const page = list(rows);
+    return {
+      symbol: id,
+      total: rows.length,
+      items: page.items.map(photoRow),
+      next_offset: page.next_offset,
+    };
+  }
   if (kind === "outlook") {
     if (sub) missing();
     assert(/^\d{5}$/.test(id), "Provide a five-digit county FIPS");
+    const version = opt("model", /^(annual|seasonal)$/) === "annual" ? "atlas" : "season";
     const scenario = opt("scenario", /^ssp(126|245|370|585)$/) || "ssp245",
       period = opt("period", /^(2020-2039|2040-2059|2060-2079|2080-2099)$/) || "2040-2059",
       change = opt("change", /^(similar|outside|gain|loss)$/),
@@ -155,8 +183,8 @@ export async function lookup(url, root = base) {
       4 * ["ssp126", "ssp245", "ssp370", "ssp585"].indexOf(scenario) +
       ["2020-2039", "2040-2059", "2060-2079", "2080-2099"].indexOf(period);
     const [regions, plants] = await Promise.all([
-      bin("atlas/outlook-" + id.slice(0, 2)),
-      bin("atlas/outlook-plants"),
+      bin(version + "/outlook-" + id.slice(0, 2)),
+      bin(version + "/outlook-plants"),
     ]);
     if (!has(regions, id)) missing();
     const rows = [],
@@ -199,6 +227,7 @@ export async function lookup(url, root = base) {
       county_fips: id,
       scenario,
       period,
+      model: version === "atlas" ? "annual" : "seasonal",
       counts,
       total: rows.length,
       ...list(rows),
@@ -251,13 +280,18 @@ export async function lookup(url, root = base) {
         bin("atlas/detail-" + k),
       ]);
       if (!has(group, sym) || !has(addition, sym)) missing();
-      const { photo_links, analog_model, ...extra } = addition[sym];
-      const detail = { ...group[sym], ...extra };
-      if (kind === "climate") return { ...detail, analog_model };
+      if (kind === "climate") return { ...group[sym], analog_model: addition[sym].analog_model };
+      const more = (await bin("season/detail-" + k))[sym];
+      const { samples, other_links, extra_mask, ...additional } = more;
+      const { analog_model, photo_links, ...extra } = addition[sym];
       return {
-        ...detail,
-        climate_screen: !!analog_model,
-        photo_links: photo_links.map(([photo_id, observation_id]) => ({
+        ...group[sym],
+        ...extra,
+        ...additional,
+        photos: samples.map(photoRow),
+        climate_screen: more.seasonal_screen,
+        annual_screen: !!analog_model,
+        photo_links: other_links.map(([photo_id, observation_id]) => ({
           photo_id,
           observation_id,
           source: "https://www.inaturalist.org/photos/" + photo_id,
@@ -268,7 +302,7 @@ export async function lookup(url, root = base) {
     if (sub) missing();
     if (kind === "field") {
       end();
-      return id ? plant(id) : meta("atlas/summary");
+      return id ? plant(id) : meta("season/summary");
     }
     if (kind === "checklist") {
       if (id) missing();
@@ -278,7 +312,7 @@ export async function lookup(url, root = base) {
         photo = opt("photo", /^true$/),
         flower = opt("flower", /^true$/);
       end();
-      const [catalog, flags] = await Promise.all([bin("field/catalog"), bin("atlas/flags")]);
+      const [catalog, flags] = await Promise.all([bin("field/catalog"), bin("season/flags")]);
       const rows = catalog
         .map(([s, n, c, f, r, , b, l]) => [
           s,
@@ -287,7 +321,7 @@ export async function lookup(url, root = base) {
           f,
           r,
           !!flags[s]?.[0],
-          b || !!Object.keys(flags[s]?.[1] || {}).length,
+          b || !!Object.keys(flags[s]?.[1] || {}).length || !!flags[s]?.[7],
           l,
         ])
         .filter(
@@ -318,6 +352,7 @@ export async function lookup(url, root = base) {
       };
     }
     assert(/^\d{5}$/.test(id), "Provide a five-digit county FIPS");
+    const annual = opt("model", /^(annual|seasonal)$/) === "annual";
     const sym = opt("symbol"),
       scenario = opt("scenario", /^ssp(126|245|370|585)$/),
       period = opt("period", /^(2020-2039|2040-2059|2060-2079|2080-2099)$/);
@@ -326,37 +361,61 @@ export async function lookup(url, root = base) {
     if (!has(group, id)) missing();
     const d = group[id],
       p = sym ? await plant(sym) : null;
-    const model = p?.analog_model;
-    const scale = model ? await bin("atlas/scale") : null;
+    const model = annual
+      ? p?.analog_model
+      : sym
+        ? (await bin("season/model-" + bucket(sym, 128)))[sym]
+        : null;
+    const [scale, points] = await Promise.all([
+      bin(annual ? "atlas/scale" : "season/scale"),
+      annual ? null : bin("season/county-" + id.slice(0, 2)),
+    ]);
+    const extended = (index) =>
+      annual
+        ? {}
+        : Object.fromEntries(scale.cols.slice(6).map((k, i) => [k, points[id][index][i]]));
     function analog(values) {
       if (!model) return null;
-      const v = [
-        "mean_c",
-        "precip_mm",
-        "frost_days",
-        "hot35_days",
-        "growing_days",
-        "coldest_c",
-      ].map((k) => values[k]);
+      const v = (
+        scale.cols || [
+          "mean_c",
+          "precip_mm",
+          "frost_days",
+          "hot35_days",
+          "growing_days",
+          "coldest_c",
+        ]
+      ).map((k) => values[k]);
       if (!v.every(Number.isFinite) || v[1] <= 0) return null;
-      v[1] = Math.log(v[1]);
-      const z = v.map((x, i) => (x - scale.base[i]) / scale.scale[i] - model.center[i]);
-      const distance = z.reduce(
-        (sum, y, i) => sum + y * model.precision[i].reduce((a, b, j) => a + b * z[j], 0),
-        0,
+      if (annual) v[1] = Math.log(v[1]);
+      else for (const i of scale.logs) v[i] = Math.log1p(v[i]);
+      const z = v.map(
+        (x, i) => (x - (scale.mean || scale.base)[i]) / scale.scale[i] - model.center[i],
       );
+      let distance = 0,
+        at = 0;
+      for (let i = 0; i < z.length; i++)
+        for (let j = i; j < z.length; j++)
+          distance +=
+            z[i] * z[j] * (annual ? model.precision[i][j] : model.upper[at++]) * (i === j ? 1 : 2);
       return { squared_distance: +distance.toFixed(4), similar: distance <= model.cutoff };
     }
-    const historical = analog(d.baseline);
+    const baseline = { ...d.baseline, ...extended(0) };
+    const historical = analog(baseline);
     const rows = [];
     for (const [sc, years] of Object.entries(d.projections)) {
       if (scenario && sc !== scenario) continue;
-      for (const [year, values] of Object.entries(years)) {
+      for (const [year, original] of Object.entries(years)) {
+        const index =
+          1 +
+          4 * ["ssp126", "ssp245", "ssp370", "ssp585"].indexOf(sc) +
+          ["2020-2039", "2040-2059", "2060-2079", "2080-2099"].indexOf(year);
+        const values = { ...original, ...extended(index) };
         if (period && year !== period) continue;
         const change = {},
           outside = [];
         for (const [k, v] of Object.entries(values)) {
-          change[k] = v == null || d.baseline[k] == null ? null : +(v - d.baseline[k]).toFixed(2);
+          change[k] = v == null || baseline[k] == null ? null : +(v - baseline[k]).toFixed(2);
           if (v != null && p?.range?.[k]) {
             const [low, , high] = p.range[k];
             if (v < low || v > high)
@@ -375,6 +434,9 @@ export async function lookup(url, root = base) {
     }
     return {
       ...d,
+      baseline,
+      model: annual ? "annual" : "seasonal",
+      indicator_count: annual ? 6 : 34,
       baseline_period: "1995-2014",
       projections: rows,
       symbol: sym || null,
@@ -414,6 +476,7 @@ export async function lookup(url, root = base) {
         "stats",
         "us",
         "outlook",
+        "photos",
         "checklist",
         "field",
         "climate",
@@ -477,7 +540,9 @@ export async function lookup(url, root = base) {
       const habit = lower(opt("habit")),
         listing = opt("listing", /^(Invasive|Noxious|Legal)$/),
         locality = lower(opt("locality"));
-      const original = opt("evidence", /^original$/),
+      const edition = opt("evidence", /^(original|atlas)$/),
+        original = edition === "original",
+        literal = opt("color_mode", /^literal$/),
         color = lower(opt("color")),
         shade = lower(opt("shade")),
         bloom = lower(opt("bloom")),
@@ -493,7 +558,7 @@ export async function lookup(url, root = base) {
       );
       const [evidence, atlas, regional] = await Promise.all([
         bin("field/flags"),
-        original ? null : bin("atlas/flags"),
+        original ? null : bin(edition === "atlas" ? "atlas/flags" : "season/flags"),
         bin("regional"),
       ]);
       let location = null;
@@ -536,7 +601,8 @@ export async function lookup(url, root = base) {
           (state ? [arr?.[state]] : Object.values(arr || {})).some((m) => m & (1 << (month - 1)));
         const specimens = hasMonth(f?.[1]),
           community = hasMonth(e?.[1]);
-        if (month && !specimens && !community) continue;
+        const additional = !!(month && (!state || state === "OH") && e?.[7] & (1 << (month - 1)));
+        if (month && !specimens && !community && !additional) continue;
         if (q && !lower(name).startsWith(q) && !lower(common_name).startsWith(q)) continue;
         if (habit && !habits.some((h) => lower(h) === habit)) continue;
         if (
@@ -545,7 +611,11 @@ export async function lookup(url, root = base) {
         )
           continue;
         if (
-          (color && lower(a?.flower_color) !== color && lower(e?.[2]) !== color) ||
+          (color &&
+            lower(a?.flower_color) !== color &&
+            lower(e?.[2]) !== color &&
+            !e?.[8]?.includes(color) &&
+            (literal || !e?.[6]?.includes(color))) ||
           (shade && lower(a?.shade_tolerance) !== shade) ||
           (bloom && lower(a?.bloom_period) !== bloom) ||
           (drought && lower(a?.drought_tolerance) !== drought)
@@ -566,8 +636,19 @@ export async function lookup(url, root = base) {
           photo_link_count: e?.[3] || 0,
           study_color: e?.[2] || null,
           color_subjectivity: e?.[5] || null,
+          reported_colors: e?.[8] || [],
+          extension_colors: e?.[9] || null,
+          color_match: !color
+            ? null
+            : lower(a?.flower_color) === color
+              ? "USDA"
+              : lower(e?.[2]) === color
+                ? "study"
+                : e?.[8]?.includes(color)
+                  ? "description"
+                  : "color family",
           flowering_filter: month
-            ? { month, scope: state || "all sampled regions", specimens, community }
+            ? { month, scope: state || "all sampled regions", specimens, community, additional }
             : null,
           bloom_period: a?.bloom_period ?? null,
           flower_color: a?.flower_color ?? null,
@@ -702,7 +783,7 @@ export async function respond(request, root = base) {
   try {
     const data = await lookup(new URL(request.url), root);
     return Response.json(
-      { release, edition: "atlas-2", sources: prefix + "sources", data },
+      { release, edition: "season-3", sources: prefix + "sources", data },
       {
         headers: {
           ...headers,

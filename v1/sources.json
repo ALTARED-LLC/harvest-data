@@ -94,5 +94,40 @@
   "credit": "Harvest calculations derived from World Bank CCKP CMIP6, WCRP, CMIP6 modeling groups and ESGF. Recorded county centers, six indicators, spatial validation.",
   "rights": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
   "url": "https://registry.opendata.aws/wbg-cckp/"
+ },
+ {
+  "key": "nhm",
+  "title": "Angiosperm functional traits extracted from botanical descriptions",
+  "credit": "Ana Claudia Araujo, Ben Hartley and Neil Brummit, Natural History Museum. Exact species-name matches and normalized floral hue terms from combined.csv.",
+  "rights": "Creative Commons Attribution",
+  "url": "https://data.nhm.ac.uk/dataset/angiosperm-functional-traits-extracted-from-botanical-descriptions"
+ },
+ {
+  "key": "nc",
+  "title": "NC State Extension Gardener Plant Toolbox",
+  "credit": "NC State Extension. Selected flower color facts. Individual species references in extension.url.",
+  "rights": "Links and color facts only. No photographs or descriptions reproduced.",
+  "url": "https://plants.ces.ncsu.edu/"
+ },
+ {
+  "key": "vouchers",
+  "title": "Ohio June flowering vouchers",
+  "credit": "GBIF.org specimen datasets and collections. See per-dataset citations, original record IDs and individual licenses.",
+  "rights": "CC0 1.0 or CC BY 4.0. Individual citations in the linked manifest.",
+  "url": "https://altared-llc.github.io/harvest-data/v1/season/vouchers.json"
+ },
+ {
+  "key": "plantnet",
+  "title": "Pl@ntNet MobileNetV4 Conv Small · Pl@ntCLEF 2024",
+  "credit": "Pl@ntNet. Unmodified model split into four parts for delivery. ONNX Runtime Web v1.22.0 by Microsoft under MIT.",
+  "rights": "Apache 2.0. See flora/NOTICE.txt.",
+  "url": "https://huggingface.co/PlantNet/mobilenetv4-conv-s-plantclef2024"
+ },
+ {
+  "key": "seasonal",
+  "title": "World Bank CCKP monthly climate and extremes",
+  "credit": "World Bank CCKP, WCRP, CMIP6 modeling groups and ESGF. County samples, 34-input geographic similarity models and threshold comparisons adapted by Harvest.",
+  "rights": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://altared-llc.github.io/harvest-data/v1/season/sources.json"
  }
 ]

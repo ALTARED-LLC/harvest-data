@@ -1,0 +1,614 @@
+[
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-historical/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-historical_climatology_median_1995-2014.nc",
+  "sha256": "b3b566c4e26325469c7fffd71eaa1f98566474de8122df774f8f69b8e44300a2",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-historical/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-historical_climatology_median_1995-2014.nc",
+  "sha256": "5a667e04bb68f98ab3ff7c48d5c20a9016a63a763b27cbccc54036c5d88dbcdd",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-historical/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-historical_climatology_median_1995-2014.nc",
+  "sha256": "3d937f3e0df17d368a48a30c1b57f4d81f2b477c119b7d1d5873b54ca61087c6",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-historical/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-historical_climatology_median_1995-2014.nc",
+  "sha256": "67e0b1d3b640860082db4e676c400ae55ca0c7d3b297814577df106d75dd5525",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-historical/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-historical_climatology_median_1995-2014.nc",
+  "sha256": "bc8a626d1ed3e44468070752c11b5ac5bb869f6b252a59899a23b86d427d86fa",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-historical/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-historical_climatology_median_1995-2014.nc",
+  "sha256": "8483a01001d2484948c6ed1b5389339fa96c77c2bde777a3a1ba51f70c227a8f",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp126/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2020-2039.nc",
+  "sha256": "fd24e9bb4abe227cc0ee129379b3cd06837766fb4e21bde7671bb571eea4b7da",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp126/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2020-2039.nc",
+  "sha256": "272c8e741c3cc76a3ce5ea3af06ef59066e034f37244e96de52c25e79e357dd2",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp126/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2020-2039.nc",
+  "sha256": "00e310275541bdc4cbad6530ab545045aba2958b670b7dda1b75fd3ceff13696",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp126/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2020-2039.nc",
+  "sha256": "f962394782c5834fa5630e4e68d08140d103daf095d1c3ab4f2f3dac9e905ccb",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp126/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2020-2039.nc",
+  "sha256": "083789b36f2aba172b8ad8075b518be4d22b6130c620b3f204bf802f72cab3f0",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp126/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2020-2039.nc",
+  "sha256": "6bdeb230d5d3293f694da2f606896ddc234ca44a019232781629d3403f911fef",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp126/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2040-2059.nc",
+  "sha256": "755682d03862984b4c1fa62e5ead9f526fc3f699bebc6c5aa43f0597811c0aa6",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp126/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2040-2059.nc",
+  "sha256": "85f6d637691f8864cb9ad3d2cacdc71a1a6c7f4a1dfe2c4ea342432e5596ae7a",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp126/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2040-2059.nc",
+  "sha256": "c5f2ec4ae4cc88e7b564b4f2567bb765e83f55a7e10d0fbed29a7ace038e7459",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp126/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2040-2059.nc",
+  "sha256": "1bc813f773b6d8b696bbfddd58a6c5afcea6d60857070d0b79347a7eb9100a70",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp126/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2040-2059.nc",
+  "sha256": "a8d37abe7ff50bd698e78f51e15df9a6b7269d011e568d8dd1153ba5d20c0b48",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp126/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2040-2059.nc",
+  "sha256": "d88cc1a37c5f7dd43306ab2c13812661c399d0a70f29f0316263779890e82a36",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp126/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2060-2079.nc",
+  "sha256": "2074c26d4981b339705e0275e32ba1e68b20d81573e15e5e949c90763665e9fb",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp126/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2060-2079.nc",
+  "sha256": "c308164115e741efa7a41f09fde1fae3f8dc2ee5df70fc23a3d16d00116f04ae",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp126/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2060-2079.nc",
+  "sha256": "b3fe617fb93d78060cf0c68b007f80b474121d8760215045e876a68a1c676aee",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp126/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2060-2079.nc",
+  "sha256": "90d5c21e225e5f73fb04d0eed5c5587c5cba80ee64f5fd79025c693232509f22",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp126/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2060-2079.nc",
+  "sha256": "17e253adb50a1ff219a110612b329916602e713bcf6cc0c6d168c5d39ff523ac",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp126/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2060-2079.nc",
+  "sha256": "8de5c2ec6298391ddaa3dbbb7716451dd2bfaa7958a70eeaaaad38175ae784a1",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp126/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2080-2099.nc",
+  "sha256": "412483a14532e44b93056fc090dbc9755ce68bb04f82fb2ac07cb03e6b94f617",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp126/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2080-2099.nc",
+  "sha256": "80ec79d7e1639f0559db6644b552e8b7506309ed86693a2911300e59f5bd4f37",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp126/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2080-2099.nc",
+  "sha256": "bf65a0882da43f8be497db7c3cb4e75712cf4d12bc75a4b65b9fd838bf065349",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp126/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2080-2099.nc",
+  "sha256": "1766f117dc9d97cf6221a1480f34fa627c4dd678dd7bccc83fe8b6b7b6b4932c",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp126/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2080-2099.nc",
+  "sha256": "9bbdb0d28998a7dd72562f6672a7031b56746b4e64b31ec23dbf589755ffc2c2",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp126/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp126_climatology_median_2080-2099.nc",
+  "sha256": "ef689cfcda512ff38948444f073b999ac31434b892d01f74b5678de97d76b9d7",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp245/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2020-2039.nc",
+  "sha256": "04647ac188eeaba38f70e40869054b386e2ba8daed7d8903a8bf0727a1e55f7b",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp245/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2020-2039.nc",
+  "sha256": "c48fbe15a1cdaa9ec30976bf5b87b27881dd414af8fd6552474040a56efcc716",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp245/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2020-2039.nc",
+  "sha256": "06bedcbf41bb5fde1e84a70449a1b01bffcdf408b75362fb38874b56ed74c051",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp245/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2020-2039.nc",
+  "sha256": "9cc1f5721c79c28baee490f3ee2679c2d76480da7012bc1bc0fbe0e83de5892e",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp245/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2020-2039.nc",
+  "sha256": "79338d04be9b8c533df331dbdb6cfcfc6c17f03508c6004c9d4d5c0a842d157c",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp245/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2020-2039.nc",
+  "sha256": "1876b89afe46d54971336b9608291a71b3095aef3b04363cc3e64588997ae92c",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp245/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2040-2059.nc",
+  "sha256": "a265557ad3f1e36b211e1dcee49413970f3699cef3a8e33117665a5e119dacb5",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp245/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2040-2059.nc",
+  "sha256": "e42d1a34f15970a8198d8fc1ac6908171eb652815706e0e22e6a35574c016e10",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp245/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2040-2059.nc",
+  "sha256": "e9b7651877a79141be8c7204fcb7dbcb10ccbf7071e0e2322fbe4bb5ef4557d5",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp245/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2040-2059.nc",
+  "sha256": "b6c23cff413ff93526cc54987f910cee2c7256ddea72de1f92cbff0f5bd332e2",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp245/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2040-2059.nc",
+  "sha256": "77475ec9429f89492b6de247a394737a23ac30ff52349dfa98ba25d2e96ef4b5",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp245/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2040-2059.nc",
+  "sha256": "3e342c09afa9ca642de046bcb2b29b1208dc44e1d71e5c0a8e813087dbf98396",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp245/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2060-2079.nc",
+  "sha256": "d430631f161fae9137f9a3afd8ec6b6c55d2158256d52620d60011084dbb14ec",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp245/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2060-2079.nc",
+  "sha256": "53d78568af906eff903285e32710ab7534436de6558879df2aabd69695f0fc0e",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp245/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2060-2079.nc",
+  "sha256": "5831c9111475aeab74763fd460b627c822bd5f9946d9607a7a8f922e56ad0056",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp245/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2060-2079.nc",
+  "sha256": "2c0c796cb9868278ee9deca54af343fc824d7c806ad44d38083554e421ee82bb",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp245/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2060-2079.nc",
+  "sha256": "03b5783a46df7ca0ac6185c4e4a162a9f063eb428b8bd5448ec9d5ad37bd4c2a",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp245/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2060-2079.nc",
+  "sha256": "7587909d2abda87596d303522e78f0c9eb4277f88ce85b028c495a9a0baf5908",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp245/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2080-2099.nc",
+  "sha256": "e7652c74830fc5857364826cefa30dddc6a7f89da8faf0341350e58c9c737225",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp245/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2080-2099.nc",
+  "sha256": "3e3e04133925850b6e3f227e4ee793e5f33811ae0b95847fd897ba2c191d935a",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp245/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2080-2099.nc",
+  "sha256": "0b196ee34db802cbd02af630b0fd0cf516ab133639126ba294082d4926d54e96",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp245/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2080-2099.nc",
+  "sha256": "a9a208a3266d9d8d2d16e9bc38f1819f9854b02e6586644019b360e0f6cc082d",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp245/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2080-2099.nc",
+  "sha256": "6d4325db5ba32563424fd528a832fcd1aa992987d3b58bd6568ab22a94706141",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp245/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp245_climatology_median_2080-2099.nc",
+  "sha256": "b94820a783edbdf57de5fa646344b19a44240a03a07547fadcf42360702616e5",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp370/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2020-2039.nc",
+  "sha256": "dd09adfd65b9d82efcdadf074cb918fd1d1f5e900bfee7372f234efa77d44a1e",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp370/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2020-2039.nc",
+  "sha256": "3eebc5dcdebf39e1a1f4b40f72a9ebe54e63dc39e18ed2f9608bdd2b03e9c750",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp370/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2020-2039.nc",
+  "sha256": "b8192bdbafef2645c2e0a2e1a8297879d9e19df95bdcbcbd3667f83408f43b76",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp370/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2020-2039.nc",
+  "sha256": "9dbdabefd71fe013696edb96106a1066cb71ad29a40b3756a0d4169869ea3bdd",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp370/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2020-2039.nc",
+  "sha256": "0c663082e44618f8500752a86a63a9683140d4f67c4b9600d732d487ccce725d",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp370/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2020-2039.nc",
+  "sha256": "e254be3b2b2e3f62bf67f676df7ab9d752d4a0b08b6a5364e9bf06ec95d0b9a3",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp370/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2040-2059.nc",
+  "sha256": "552e19a5fdf9d826dc15121e217ea938f04e4da1c2509bd943d8eba505a64e55",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp370/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2040-2059.nc",
+  "sha256": "b851368959d8af97d28252e7376d1524edc431cfa47e3b2a33def88afe8e3616",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp370/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2040-2059.nc",
+  "sha256": "a7b4ccf1d35fb7c73779439736a645c42a0c33223452cfffb11713aa96efa342",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp370/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2040-2059.nc",
+  "sha256": "684a0ace5dbf011a1ee441ed35482458c24c9a7b0c88cd233080973b6a7d33dd",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp370/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2040-2059.nc",
+  "sha256": "deb7efa981fd6ae271e420346956a692f7a02063bf506a42cd0280b31f5203bd",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp370/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2040-2059.nc",
+  "sha256": "2ae0b294dfc6b418d6ef748331712460d1e57ad6a2c5703d0a5d0d1f0dfabc00",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp370/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2060-2079.nc",
+  "sha256": "20c2dc829a641ed07eb03b2a02730934ced9fd9add405ef388dd4e6fa305585a",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp370/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2060-2079.nc",
+  "sha256": "787d91fee1ca1c2feff77c83c7baf0c5ab429f59241152513beea7cb06018572",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp370/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2060-2079.nc",
+  "sha256": "05c7ac31018c46e4b93b01f5b2bd4711d72aff98b6342ded49eb2aab7ae309a7",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp370/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2060-2079.nc",
+  "sha256": "1c8e9220c6d95cc27a71aedba6f9da3465067ffc2d12b89b1d145a87d767068a",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp370/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2060-2079.nc",
+  "sha256": "5d58ebfbb41da8f62cd008b24ebcaebf3bb002b73ea9b7fb8e5d9e1ff8fafca9",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp370/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2060-2079.nc",
+  "sha256": "0798c93f3965892fcc6d4f70442b5ae4cada74bc59a9849e7fddd6e9e5d5db7f",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp370/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2080-2099.nc",
+  "sha256": "4bbb1f51a12ae233cd69a4973c61ae5eb227134d6ea715d62dc52e963c99e44f",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp370/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2080-2099.nc",
+  "sha256": "a34425969548151f692d00c8bf37268a55834b1f13aa577ba35eeb823cd6fe89",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp370/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2080-2099.nc",
+  "sha256": "05ec362c8ca396c98328e41a8d73423e47df4547bcebc56f498fa0f8ba3474e3",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp370/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2080-2099.nc",
+  "sha256": "7aa46ccdff8030f0d8b25109f0ea39364216897910580b6ce2c9dec95b8b1f9c",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp370/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2080-2099.nc",
+  "sha256": "34b696920020c8720c95a1655a0cea716146eea70bc54957c3829304c58d6a11",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp370/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp370_climatology_median_2080-2099.nc",
+  "sha256": "f09806865be273c3651bd430525a869704fff3ad395433880f9a9e35c65dee65",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp585/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2020-2039.nc",
+  "sha256": "d769b18c8fadd3791d79c1dbd7f90f1e10550b9b1253fb06bdf9e320ddb44546",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp585/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2020-2039.nc",
+  "sha256": "690864fb980a8b1cc6e2b34f2b023d9a1dd436ee9b579c8b6b03c59796634963",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp585/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2020-2039.nc",
+  "sha256": "4063d8ba79493f81ee8979eeb34bb74bb398154480cc08ba39f01ce805edec4f",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp585/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2020-2039.nc",
+  "sha256": "c745f873521bb0a2b4f3affceb3a2aefd9b512b9fea3d31b70aa45dea293a6c4",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp585/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2020-2039.nc",
+  "sha256": "944d40c26308b6089f9f32923c13d9b12a65eeb9bd8690fe11d3ecc35da879c9",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp585/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2020-2039.nc",
+  "sha256": "01382e1811f7131a0961d0309f393cb4b74111df90773cad61078cf37b77789a",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp585/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2040-2059.nc",
+  "sha256": "2a716fd61927567cb5cfd580462af93090bf78959112a8f2b76ea434db42eb35",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp585/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2040-2059.nc",
+  "sha256": "74c01d54c8862cd9eaedfc10e72624c3aa32321e84c1fd833f7af2e084b53ddf",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp585/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2040-2059.nc",
+  "sha256": "cc435e6a6913e210e3d5d2bd33617f57f934a5d47ac31b995a553e340f1c5d96",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp585/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2040-2059.nc",
+  "sha256": "268b59a36a9d34d013693c8d46fba68b81b372f36b8c309cd1a9b8f918bddfa6",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp585/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2040-2059.nc",
+  "sha256": "eac3a9ce869511163d9bb37ffe8bdee8c1c92a3843ef37805812a13c441a2373",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp585/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2040-2059.nc",
+  "sha256": "f6b62dc67f213dbb8538cc843d276e81a3b4952caaccd95ac11c044a26087994",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp585/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2060-2079.nc",
+  "sha256": "052126ccd75461fb837872bc992656242b07e0033bc5679151e5ac666595e11c",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp585/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2060-2079.nc",
+  "sha256": "dd472d5853903c6638815ebe024f8b9e909e0d62346e82c0f8f2ef4fe1205a29",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp585/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2060-2079.nc",
+  "sha256": "505d6229ebdbd70dd1911a741019de31bd2cc6ab28eac7ff834d9a667e901441",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp585/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2060-2079.nc",
+  "sha256": "008cac35c5cc78c88b753b2521d2ed466983bcc03e48bca7b436311cc12e9d3c",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp585/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2060-2079.nc",
+  "sha256": "e4db9bb34734e253120ea95e3e3ef24662996e966ee7b15113eb7ca4e82f5a1f",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp585/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2060-2079.nc",
+  "sha256": "662859e13e2fd062793c8d18402e3dc528e68ad8faaafc7b37e80c094bd9dafa",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/txx/ensemble-all-ssp585/climatology-txx-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2080-2099.nc",
+  "sha256": "32d9510998de08c904542d4366311004e9a417498b6eab5939860750fd58589b",
+  "units": "degC",
+  "variable": "annual climatology of ensemble of txx: maximum of daily maximum temperatures in period"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/cdd/ensemble-all-ssp585/climatology-cdd-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2080-2099.nc",
+  "sha256": "8ef47d41220f0f6d18522a613834683a7c74c0bc46210c159b16941f44e0ead1",
+  "units": "days",
+  "variable": "ensemble of longest consecutive sequence of dry days (<1mm) within annual data"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/rx5day/ensemble-all-ssp585/climatology-rx5day-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2080-2099.nc",
+  "sha256": "5be4524f98ee8bfb323a6c40c019802d3ab3891032fef8015aa7ead406971127",
+  "units": "mm",
+  "variable": "ensemble of maximum of 5-day cumulative precipitation"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/hurs/ensemble-all-ssp585/climatology-hurs-annual-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2080-2099.nc",
+  "sha256": "a5f3e7d48c6d41fa7f87491c021e9835d978346c2a89fffb09ae811e94e4fc9d",
+  "units": "percent",
+  "variable": "annual climatology of ensemble of Near-Surface Relative Humidity"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/tas/ensemble-all-ssp585/climatology-tas-monthly-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2080-2099.nc",
+  "sha256": "437a9ca583a5c7d89ab8d9657a59b19e8f774e25a1927878cbd8b8e9ae8831ab",
+  "units": "degC",
+  "variable": "ensemble of Daily Near-Surface Air Temperature"
+ },
+ {
+  "url": "https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/pr/ensemble-all-ssp585/climatology-pr-monthly-mean_cmip6-x0.25_ensemble-all-ssp585_climatology_median_2080-2099.nc",
+  "sha256": "4506aceea93cec273c2d2f8c996233769ba3d7fbc9cac32d6bc4ca5d8e986b18",
+  "units": "mm",
+  "variable": "ensemble of Precipitation"
+ }
+]

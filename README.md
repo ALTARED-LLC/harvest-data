@@ -23,6 +23,14 @@ The supplementary SQLite file covers checklist records, flowering observations, 
 
 Flowering data adapted from Park et al. (2023), [Herbarium-Derived Phenological Data in North America](https://doi.org/10.5281/zenodo.8323155), CC BY 4.0. Climate tables and derived environmental percentiles adapted from World Bank CCKP, WCRP and participating CMIP6 modeling groups, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit iNaturalist photographers separately per record. Model and runtime notices are in vision/NOTICE.txt. See methods.html for full attribution, processing and limitations.
 
+## Season 3
+
+[Free API](https://altared-llc.github.io/harvest-data/api.html) · [Guide](https://harvest.altared.org/field-guide) · [Downloads](https://github.com/ALTARED-LLC/harvest-data/releases/tag/v2026.12.26-1)
+
+The latest supplement includes 314,196 distinct credited image links across 12,980 profiles, botanical traits, additional Ohio evidence and 34-input county climate screens. Its gallery replaces the Atlas 2 gallery. Keep the core, field and atlas databases for prior evidence. See [methods and attribution](https://altared-llc.github.io/harvest-data/methods.html).
+
+Additional traits adapted from Araujo, Hartley and Brummit, Natural History Museum (CC BY), and NC State Extension color facts. See the GBIF voucher manifest, individual photo credits and World Bank CCKP CMIP6 credits. Climate derivatives are CC BY-SA 4.0. Pl@ntNet mobile model under Apache 2.0, ONNX Runtime under MIT.
+
 ## Atlas 2
 
 [US species records](https://harvest.altared.org/field-guide#us) · [County outlook](https://harvest.altared.org/field-guide#outlook) · [Methods and limitations](https://altared-llc.github.io/harvest-data/methods.html)

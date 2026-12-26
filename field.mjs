@@ -126,6 +126,11 @@ function cards(rows) {
               x.bloom_period,
               x.flower_color && "USDA " + x.flower_color,
               x.study_color && "Model " + x.study_color,
+              x.reported_colors?.length &&
+                "Description · " + x.reported_colors.join(", "),
+              x.extension_colors && "Extension · " + x.extension_colors,
+              x.color_match === "color family" && "Shade or grouped color",
+              x.flowering_filter?.additional && "Ohio archive",
               x.flowering_filter?.specimens && "Specimen",
               x.flowering_filter?.community && "iNaturalist",
             ]
@@ -139,12 +144,21 @@ function cards(rows) {
   );
 }
 function flower(d) {
-  if (!d.months && !d.community_months)
+  if (
+    !d.months &&
+    !d.community_months &&
+    !d.extra_mask &&
+    !d.oh_vouchers?.length &&
+    !d.oh_archive_only?.some(Boolean)
+  )
     return "<p>No linked flowering records for this name. Missing data cannot rule out bloom.</p>";
   const data = {
     "All records": d.months,
     ...d.flowering,
     ...d.community_flowering,
+    ...(d.oh_archive_only?.some(Boolean) || d.oh_vouchers?.length
+      ? { OH: true }
+      : {}),
   };
   return (
     '<div class="line">' +
@@ -220,6 +234,55 @@ async function plant(id, t) {
       (d.kew_id ? link("./#names/" + d.kew_id, "Kew record") : "") +
       "</div><section><h3>Bloom calendar</h3>" +
       flower(d) +
+      (d.oh_archive_only?.some(Boolean)
+        ? "<p>Additional Ohio records from the earlier iNaturalist study · " +
+          d.oh_archive_only
+            .map((x, i) => (x ? months[i] + " (" + x + ")" : ""))
+            .filter(Boolean)
+            .join(", ") +
+          "</p>"
+        : "") +
+      (d.oh_vouchers?.length
+        ? "<p>Ohio specimens explicitly recorded in flower in June · " +
+          d.oh_vouchers
+            .map((x) =>
+              link(x.source, "GBIF " + x.gbif_id + " (" + x.year + ")"),
+            )
+            .join(", ") +
+          ". These may overlap the herbarium series.</p>"
+        : "") +
+      (d.reported_colors?.length
+        ? "<p>Floral colors from botanical descriptions · " +
+          esc(d.reported_colors.join(", ")) +
+          ". Can include markings and secondary colors.</p>"
+        : "") +
+      (d.extension
+        ? "<p>" +
+          link(d.extension.url, "NC State Extension") +
+          " · " +
+          esc(d.extension.colors) +
+          "</p>"
+        : "") +
+      (d.botanical_traits?.wfo
+        ? "<details><summary>Botanical traits from the Natural History Museum</summary><p>Text extraction can misclassify traits. " +
+          link(
+            "https://data.nhm.ac.uk/dataset/angiosperm-functional-traits-extracted-from-botanical-descriptions",
+            "View source",
+          ) +
+          "</p><table>" +
+          Object.entries(d.botanical_traits)
+            .filter(([k]) => k !== "wfo")
+            .map(
+              ([k, v]) =>
+                "<tr><th>" +
+                esc(k.replaceAll("_", " ")) +
+                "</th><td>" +
+                esc(v) +
+                "</td></tr>",
+            )
+            .join("") +
+          "</table></details>"
+        : "") +
       "</section><section><h3>Growing characteristics</h3>" +
       (rows.length
         ? "<table>" +
@@ -270,6 +333,11 @@ async function plant(id, t) {
         ? "Open the source to verify the taxon and license."
         : "No open photo indexed.") +
       "</p>" +
+      (d.photo_count > d.photos.length
+        ? '<button id="gallery">More credited photos · ' +
+          d.photo_count +
+          " total</button>"
+        : "") +
       (d.photo_links?.length
         ? "<details><summary>" +
           d.photo_links.length +
@@ -313,6 +381,30 @@ async function plant(id, t) {
     picker.onchange();
   }
   const seen = new Set(d.photos.map((x) => Number(x.id)));
+  const gallery = $("#gallery");
+  let start = d.photos.length;
+  if (gallery)
+    gallery.onclick = async () => {
+      gallery.disabled = true;
+      try {
+        const r = await get("photos/" + id + "?limit=12&offset=" + start);
+        if (turn !== t) return;
+        for (const ph of r.items) {
+          if (!seen.has(ph.id))
+            $("#pics").insertAdjacentHTML("beforeend", picture(ph));
+          seen.add(ph.id);
+        }
+        start += r.items.length;
+        gallery.hidden = start >= r.total;
+        $("#msg").textContent =
+          "Showing " + start + " of " + r.total + " credited photos.";
+      } catch {
+        if (turn === t)
+          $("#msg").textContent = "Gallery unavailable. Try again.";
+      } finally {
+        gallery.disabled = false;
+      }
+    };
   const preview = $("#previewLinks");
   let offset = 0;
   if (preview)
@@ -423,76 +515,118 @@ async function plant(id, t) {
 }
 function photoID(t) {
   controls.innerHTML =
-    '<article><h2>Identify a plant</h2><p>Choose a clear JPEG, PNG or WebP of one plant. The image stays on this device. The first run downloads about 15 MB of model and browser files.</p><label>Plant photograph<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></label><img id="preview" alt="Your selected plant"><button id="run" disabled>Identify on this device</button><p><small>Google AIY Plants V1 · 2,101 possible plant labels. Plants outside that list can receive strong incorrect scores. Never infer edibility or safety from a suggestion.</small></p></article>';
-  const img = $("#preview"),
-    run = $("#run");
-  $("#file").onchange = async (e) => {
-    run.disabled = true;
-    img.removeAttribute("src");
+    "<article><h2>Identify a plant</h2><p>Choose one to three views of the same plant. Try the flower, leaves and whole plant. Images stay on this device.</p>" +
+    select("model", "Identification model", {
+      general: "Google AIY · 2,101 labels · about 15 MB",
+      europe: "Southwestern Europe · Pl@ntNet · 7,806 classes · about 61 MB",
+    }) +
+    '<p id="modelNote"></p><label>Plant photographs<input type="file" multiple id="file" accept="image/jpeg,image/png,image/webp"></label><div class="grid" id="previews"></div><button id="run" disabled>Identify on this device</button><p><small>Plants outside the selected model can receive strong incorrect scores. Never infer edibility or safety from a suggestion.</small></p></article>';
+  const input = $("#file"),
+    run = $("#run"),
+    model = $("select[name=model]"),
+    images = $("#previews");
+  model.onchange = () => {
     out.innerHTML = "";
-    const file = e.target.files[0];
-    if (!file) return;
+    $("#modelNote").innerHTML =
+      model.value === "europe"
+        ? 'Use for southwestern European flora. In a 40-species test, 15 first choices matched using one or two photos. <a href="https://huggingface.co/PlantNet/mobilenetv4-conv-s-plantclef2024">Pl@ntNet model and limits</a>.'
+        : "On 100 represented species, the first suggestion matched 68 with one photo and 72 with two. Model files download on first use.";
+  };
+  model.onchange();
+  let seq = 0;
+  input.onchange = async () => {
+    const key = ++seq;
+    run.disabled = true;
+    images.replaceChildren();
+    out.innerHTML = "";
+    const files = [...input.files];
+    if (!files.length) return;
     if (
-      !["image/png", "image/jpeg", "image/webp"].includes(file.type) ||
-      file.size > 20000000
+      files.length > 3 ||
+      files.some(
+        (f) =>
+          !["image/png", "image/jpeg", "image/webp"].includes(f.type) ||
+          f.size > 20000000,
+      )
     ) {
-      out.textContent = "Choose a JPEG, PNG or WebP under 20 MB.";
+      out.textContent =
+        "Choose up to three JPEG, PNG or WebP files under 20 MB each.";
       return;
     }
-    const url = URL.createObjectURL(file);
-    img.src = url;
     try {
-      await img.decode();
+      for (const f of files) {
+        const img = new Image(),
+          url = URL.createObjectURL(f);
+        img.alt = "Your plant view " + (images.children.length + 1);
+        img.style.cssText = "width:100%;max-height:330px;object-fit:contain";
+        try {
+          img.src = url;
+          await img.decode();
+        } finally {
+          URL.revokeObjectURL(url);
+        }
+        if (key !== seq) return;
+        images.append(img);
+      }
       run.disabled = false;
     } catch {
-      if (t === turn) out.textContent = "Could not decode this photo.";
-    } finally {
-      URL.revokeObjectURL(url);
+      if (key === seq) out.textContent = "Unable to decode the photograph.";
     }
   };
   run.onclick = async () => {
-    run.disabled = true;
-    $("#file").disabled = true;
-    out.textContent = "Running the model locally…";
+    input.disabled = run.disabled = model.disabled = true;
+    out.textContent = "Running the selected model locally…";
     try {
       const { identify } = await import("./identify.mjs");
-      const r = await identify(img);
+      const r = await identify([...images.children], { region: model.value });
       show(
         "<h2>" +
           (!r.suggestions.length
-            ? "No confident suggestions. Try a clearer view of a flower or leaf."
+            ? "No suggestions"
             : r.uncertain
               ? "Uncertain match"
               : "Possible matches") +
-          '</h2><p>Scores average four views of this photo. Compare leaves, flowers and range before accepting a name. <a href="#region">Narrow candidates by flower color, month and state</a>.</p><div class="grid">' +
+          "</h2><p>" +
+          esc(r.model) +
+          " · " +
+          r.photos +
+          " photo(s). Scores rank alternatives and can be wrong. <a href='#region'>Check color, month and state</a>.</p><div class='grid'>" +
           r.suggestions
-            .map(
-              (x) =>
-                '<a class="result" href="#browse?q=' +
-                encodeURIComponent(x.name) +
+            .map((x) => {
+              const eu = model.value === "europe",
+                name = eu ? x.name.split(" ").slice(0, 2).join(" ") : x.name;
+              const target = eu
+                ? "https://altared-llc.github.io/harvest-data/#names?q="
+                : "#browse?q=";
+              return (
+                '<a class="result" href="' +
+                target +
+                encodeURIComponent(name) +
                 '"><b>' +
                 esc(x.name) +
                 "</b><span>Score " +
                 x.score.toFixed(3) +
                 " · " +
                 x.agreeing_views +
-                "/4 views agree · Search checklist →</span></a>",
-            )
+                "/" +
+                r.views +
+                " views agree · " +
+                (eu ? "World flora" : "US checklist") +
+                " →</span></a>"
+              );
+            })
             .join("") +
           "</div>",
         t,
       );
     } catch (e) {
       show(
-        "Unable to run the model. Check your connection and WebAssembly support, then try again.",
+        "Unable to load this model. Check your connection and WebAssembly support, then try again.",
         t,
       );
       console.warn(e.message);
     } finally {
-      if (turn === t) {
-        run.disabled = false;
-        $("#file").disabled = false;
-      }
+      input.disabled = run.disabled = model.disabled = false;
     }
   };
 }
@@ -579,6 +713,36 @@ async function climate(p, t) {
     "?" +
     new URLSearchParams({ scenario: sc, ...(sym ? { symbol: sym } : {}) });
   const d = await get(path);
+  const moreKeys = {
+    hottest_c: "Annual high °C",
+    dry_run_days: "Longest dry spell (days)",
+    wettest_5days_mm: "Wettest 5 days (mm)",
+    humidity_pct: "Humidity (%)",
+  };
+  months.forEach((n, i) => {
+    const suffix = String(i + 1).padStart(2, "0");
+    moreKeys["mean_c_" + suffix] = n + " mean °C";
+    moreKeys["precip_mm_" + suffix] = n + " precipitation (mm)";
+  });
+  const extras =
+    '<details><summary>Monthly climate and weather extremes · 28 more indicators</summary><div class="scroll"><table><tr><th>Start year</th><th>1995</th>' +
+    d.projections.map((r) => "<th>" + r.period.slice(0, 4) + "</th>").join("") +
+    "</tr>" +
+    Object.entries(moreKeys)
+      .map(
+        ([k, v]) =>
+          "<tr><th>" +
+          v +
+          "</th><td>" +
+          fmt(d.baseline[k]) +
+          "</td>" +
+          d.projections
+            .map((r) => "<td>" + fmt(r.values[k]) + "</td>")
+            .join("") +
+          "</tr>",
+      )
+      .join("") +
+    "</table></div></details>";
   const cells = units
     .map(
       (k) =>
@@ -629,8 +793,9 @@ async function climate(p, t) {
               " recorded county points in 1995–2014. Local conditions and survival can differ from these historical ranges.</p>"
             : "<p>Too few matched counties for a comparison.</p>")
         : "") +
+      extras +
       (d.climate_screen
-        ? '<section><h3>Climate similarity</h3><p>How closely does this county resemble the climates where the plant was recorded?</p><div class="scroll"><table><tr><th>Period</th><th>Climate match</th><th>Distance²</th></tr>' +
+        ? '<section><h3>Climate similarity</h3><p>How closely do 34 climate indicators in this county resemble the climates where the plant was recorded?</p><div class="scroll"><table><tr><th>Period</th><th>Climate match</th><th>Distance²</th></tr>' +
           [
             ["1995–2014", d.climate_screen.baseline],
             ...d.projections.map((row) => [row.period, row.analog]),
@@ -952,14 +1117,24 @@ async function render() {
               "Evidence",
               {
                 "": "All sources",
-                original: "Original USDA, specimens and gallery",
+                atlas: "Atlas 2 · previous index",
+                original: "Field 1 · original index",
               },
               val("evidence"),
+            ) +
+            select(
+              "color_mode",
+              "Color matching",
+              {
+                "": "Include shades and grouped colors",
+                literal: "Standalone color labels",
+              },
+              val("color_mode"),
             ) +
             photo,
           "Find plants",
         ) +
-        '<p class="muted">All sources accepts either USDA or study color and either specimen or community evidence of bloom. Model colors can be wrong. A state limits bloom observations to that state. Nativity needs a state. Missing traits exclude a record when filtered. Connecticut lacks county observations.</p>';
+        '<p class="muted">All sources includes secondary markings, shade descriptions and grouped labels such as purple/lavender. Use standalone labels to omit those grouped and compound matches. Model labels and extracted traits can be wrong. A state limits bloom observations to that state. Nativity needs a state. Missing traits exclude a record when filtered. Connecticut lacks county observations.</p>';
     } else {
       controls.innerHTML =
         "<p>35,315 accepted USDA species records · 34,545 distinct scientific names. This checklist includes nonvascular plants and territories. A listing alone does not confirm a local occurrence.</p>" +
