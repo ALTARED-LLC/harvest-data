@@ -1,0 +1,4149 @@
+{
+ "title": "All land plants, by category",
+ "species": 386137,
+ "genera": 15595,
+ "families": 690,
+ "scope": "Every species accepted by Kew's World Checklist of Vascular Plants v16, and the mosses, liverworts and hornworts accepted in the GBIF Backbone Taxonomy (2023). Algae, seaweeds, fungi and lichens are not land plants and are left out. Garden varieties are not separate species.",
+ "columns": [
+  "id",
+  "name",
+  "authors",
+  "common",
+  "category",
+  "category_inferred",
+  "lifeform",
+  "climate",
+  "native_continents",
+  "model",
+  "model_id"
+ ],
+ "categories": [
+  {
+   "code": "T",
+   "label": "Broadleaf trees",
+   "kind": "tree",
+   "species": 41486,
+   "inferred": 4378,
+   "models": {
+    "family": 21244,
+    "genus": 16298,
+    "none": 3377,
+    "species": 567
+   }
+  },
+  {
+   "code": "D",
+   "label": "Shrubs or small trees",
+   "kind": "tree",
+   "species": 18883,
+   "inferred": 1283,
+   "models": {
+    "family": 9869,
+    "genus": 7235,
+    "species": 283,
+    "none": 1496
+   }
+  },
+  {
+   "code": "C",
+   "label": "Conifers and ginkgo",
+   "kind": "tree",
+   "species": 727,
+   "inferred": 0,
+   "models": {
+    "species": 129,
+    "genus": 496,
+    "family": 94,
+    "none": 8
+   }
+  },
+  {
+   "code": "P",
+   "label": "Palms",
+   "kind": "tree",
+   "species": 2539,
+   "inferred": 0,
+   "models": {
+    "family": 2010,
+    "genus": 487,
+    "species": 42
+   }
+  },
+  {
+   "code": "Y",
+   "label": "Cycads",
+   "kind": "tree",
+   "species": 378,
+   "inferred": 0,
+   "models": {
+    "none": 259,
+    "genus": 118,
+    "species": 1
+   }
+  },
+  {
+   "code": "S",
+   "label": "Shrubs",
+   "kind": "shrub",
+   "species": 25257,
+   "inferred": 2757,
+   "models": {
+    "family": 11296,
+    "genus": 10477,
+    "none": 3371,
+    "species": 113
+   }
+  },
+  {
+   "code": "U",
+   "label": "Subshrubs",
+   "kind": "shrub",
+   "species": 29505,
+   "inferred": 3042,
+   "models": {
+    "family": 14959,
+    "none": 4952,
+    "genus": 9518,
+    "species": 76
+   }
+  },
+  {
+   "code": "V",
+   "label": "Climbers and scramblers",
+   "kind": "climber",
+   "species": 24812,
+   "inferred": 3645,
+   "models": {
+    "family": 8831,
+    "none": 10307,
+    "genus": 5628,
+    "species": 46
+   }
+  },
+  {
+   "code": "G",
+   "label": "Grasses, sedges and rushes",
+   "kind": "grass",
+   "species": 17854,
+   "inferred": 0,
+   "models": {
+    "family": 7225,
+    "genus": 10480,
+    "species": 149
+   }
+  },
+  {
+   "code": "B",
+   "label": "Bamboos",
+   "kind": "grass",
+   "species": 1868,
+   "inferred": 0,
+   "models": {
+    "family": 1277,
+    "genus": 580,
+    "species": 10,
+    "none": 1
+   }
+  },
+  {
+   "code": "A",
+   "label": "Annual herbs",
+   "kind": "herb",
+   "species": 17297,
+   "inferred": 3307,
+   "models": {
+    "family": 10415,
+    "none": 2385,
+    "genus": 4440,
+    "species": 57
+   }
+  },
+  {
+   "code": "N",
+   "label": "Perennial and biennial herbs",
+   "kind": "herb",
+   "species": 78411,
+   "inferred": 26253,
+   "models": {
+    "family": 44684,
+    "none": 3305,
+    "genus": 30123,
+    "species": 299
+   }
+  },
+  {
+   "code": "O",
+   "label": "Bulbs, tubers and rhizomes",
+   "kind": "herb",
+   "species": 21251,
+   "inferred": 670,
+   "models": {
+    "family": 14498,
+    "none": 554,
+    "genus": 6123,
+    "species": 76
+   }
+  },
+  {
+   "code": "K",
+   "label": "Cacti and succulents",
+   "kind": "succulent",
+   "species": 7471,
+   "inferred": 482,
+   "models": {
+    "family": 3499,
+    "genus": 3193,
+    "species": 53,
+    "none": 726
+   }
+  },
+  {
+   "code": "E",
+   "label": "Epiphytes (live on other plants)",
+   "kind": "epiphyte",
+   "species": 30574,
+   "inferred": 1855,
+   "models": {
+    "family": 18902,
+    "none": 4204,
+    "genus": 7426,
+    "species": 42
+   }
+  },
+  {
+   "code": "W",
+   "label": "Water and marsh plants",
+   "kind": "water",
+   "species": 2070,
+   "inferred": 261,
+   "models": {
+    "none": 757,
+    "family": 521,
+    "genus": 760,
+    "species": 32
+   }
+  },
+  {
+   "code": "R",
+   "label": "Parasites and fungus-fed plants",
+   "kind": "parasite",
+   "species": 1404,
+   "inferred": 115,
+   "models": {
+    "none": 1342,
+    "family": 61,
+    "species": 1
+   }
+  },
+  {
+   "code": "F",
+   "label": "Ferns, horsetails and clubmosses",
+   "kind": "fern",
+   "species": 13972,
+   "inferred": 0,
+   "models": {
+    "family": 7187,
+    "genus": 4491,
+    "species": 40,
+    "none": 2254
+   }
+  },
+  {
+   "code": "M",
+   "label": "Mosses",
+   "kind": "moss",
+   "species": 12563,
+   "inferred": 0,
+   "models": {
+    "genus": 814,
+    "none": 10909,
+    "family": 835,
+    "species": 5
+   }
+  },
+  {
+   "code": "L",
+   "label": "Liverworts",
+   "kind": "moss",
+   "species": 7513,
+   "inferred": 0,
+   "models": {
+    "none": 7457,
+    "species": 1,
+    "genus": 55
+   }
+  },
+  {
+   "code": "H",
+   "label": "Hornworts",
+   "kind": "moss",
+   "species": 248,
+   "inferred": 0,
+   "models": {
+    "none": 248
+   }
+  },
+  {
+   "code": "X",
+   "label": "Form not recorded",
+   "kind": "unknown",
+   "species": 30054,
+   "inferred": 0,
+   "models": {
+    "none": 14147,
+    "genus": 11873,
+    "family": 4023,
+    "species": 11
+   }
+  }
+ ],
+ "climates": [
+  {
+   "code": "w",
+   "label": "wet tropical",
+   "species": 134534
+  },
+  {
+   "code": "s",
+   "label": "seasonally dry tropical",
+   "species": 51776
+  },
+  {
+   "code": "m",
+   "label": "montane tropical",
+   "species": 3952
+  },
+  {
+   "code": "b",
+   "label": "subtropical",
+   "species": 52858
+  },
+  {
+   "code": "t",
+   "label": "temperate",
+   "species": 70018
+  },
+  {
+   "code": "d",
+   "label": "desert or dry shrubland",
+   "species": 17520
+  },
+  {
+   "code": "a",
+   "label": "subalpine or subarctic",
+   "species": 8284
+  },
+  {
+   "code": "",
+   "label": "not recorded",
+   "species": 47195
+  }
+ ],
+ "continents": {
+  "1": "Europe",
+  "2": "Africa",
+  "3": "Asia-Temperate",
+  "4": "Asia-Tropical",
+  "5": "Australasia",
+  "6": "Pacific",
+  "7": "Northern America",
+  "8": "Southern America",
+  "9": "Antarctic"
+ },
+ "models": {
+  "species": 2033,
+  "genus": 130615,
+  "family": 181430,
+  "none": 72059,
+  "catalog": 2058
+ },
+ "model_words": {
+  "species": "has its own 3D model",
+  "genus": "stands in: a close relative in the same genus",
+  "family": "stands in: a plant of the same kind in the same family",
+  "none": "no model yet"
+ },
+ "files": {
+  "family": "family/{family}.bin, gzipped JSON rows",
+  "models": "models.json",
+  "needs_model": "needs-model.bin",
+  "list": "list.bin, every species in one compact file, for apps that work offline"
+ },
+ "taxonomy": {
+  "Magnoliopsida": {
+   "Lamiales": {
+    "Acanthaceae": {
+     "species": 5603,
+     "genera": 207,
+     "models": 8
+    },
+    "Bignoniaceae": {
+     "species": 890,
+     "genera": 79,
+     "models": 12
+    },
+    "Byblidaceae": {
+     "species": 8,
+     "genera": 1,
+     "models": 0
+    },
+    "Calceolariaceae": {
+     "species": 274,
+     "genera": 2,
+     "models": 0
+    },
+    "Carlemanniaceae": {
+     "species": 5,
+     "genera": 2,
+     "models": 0
+    },
+    "Gesneriaceae": {
+     "species": 4070,
+     "genera": 158,
+     "models": 1
+    },
+    "Lamiaceae": {
+     "species": 8295,
+     "genera": 227,
+     "models": 40
+    },
+    "Lentibulariaceae": {
+     "species": 453,
+     "genera": 3,
+     "models": 0
+    },
+    "Linderniaceae": {
+     "species": 330,
+     "genera": 21,
+     "models": 0
+    },
+    "Martyniaceae": {
+     "species": 14,
+     "genera": 5,
+     "models": 0
+    },
+    "Mazaceae": {
+     "species": 50,
+     "genera": 4,
+     "models": 0
+    },
+    "Oleaceae": {
+     "species": 772,
+     "genera": 27,
+     "models": 14
+    },
+    "Orobanchaceae": {
+     "species": 2287,
+     "genera": 99,
+     "models": 1
+    },
+    "Paulowniaceae": {
+     "species": 11,
+     "genera": 3,
+     "models": 1
+    },
+    "Pedaliaceae": {
+     "species": 79,
+     "genera": 11,
+     "models": 2
+    },
+    "Phrymaceae": {
+     "species": 230,
+     "genera": 15,
+     "models": 1
+    },
+    "Plantaginaceae": {
+     "species": 2210,
+     "genera": 105,
+     "models": 17
+    },
+    "Plocospermataceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Schlegeliaceae": {
+     "species": 38,
+     "genera": 4,
+     "models": 0
+    },
+    "Scrophulariaceae": {
+     "species": 2324,
+     "genera": 60,
+     "models": 10
+    },
+    "Stilbaceae": {
+     "species": 40,
+     "genera": 12,
+     "models": 4
+    },
+    "Tetrachondraceae": {
+     "species": 3,
+     "genera": 2,
+     "models": 0
+    },
+    "Thomandersiaceae": {
+     "species": 6,
+     "genera": 1,
+     "models": 0
+    },
+    "Verbenaceae": {
+     "species": 950,
+     "genera": 33,
+     "models": 4
+    }
+   },
+   "Malpighiales": {
+    "Achariaceae": {
+     "species": 180,
+     "genera": 32,
+     "models": 1
+    },
+    "Balanopaceae": {
+     "species": 9,
+     "genera": 1,
+     "models": 0
+    },
+    "Bonnetiaceae": {
+     "species": 38,
+     "genera": 3,
+     "models": 0
+    },
+    "Calophyllaceae": {
+     "species": 438,
+     "genera": 13,
+     "models": 2
+    },
+    "Caryocaraceae": {
+     "species": 26,
+     "genera": 2,
+     "models": 1
+    },
+    "Centroplacaceae": {
+     "species": 9,
+     "genera": 2,
+     "models": 0
+    },
+    "Chrysobalanaceae": {
+     "species": 548,
+     "genera": 27,
+     "models": 0
+    },
+    "Clusiaceae": {
+     "species": 910,
+     "genera": 18,
+     "models": 2
+    },
+    "Ctenolophonaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Dichapetalaceae": {
+     "species": 210,
+     "genera": 3,
+     "models": 0
+    },
+    "Elatinaceae": {
+     "species": 59,
+     "genera": 2,
+     "models": 0
+    },
+    "Erythroxylaceae": {
+     "species": 283,
+     "genera": 4,
+     "models": 1
+    },
+    "Euphorbiaceae": {
+     "species": 6587,
+     "genera": 230,
+     "models": 21
+    },
+    "Euphroniaceae": {
+     "species": 3,
+     "genera": 1,
+     "models": 0
+    },
+    "Goupiaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Humiriaceae": {
+     "species": 67,
+     "genera": 8,
+     "models": 0
+    },
+    "Hypericaceae": {
+     "species": 639,
+     "genera": 6,
+     "models": 3
+    },
+    "Irvingiaceae": {
+     "species": 12,
+     "genera": 4,
+     "models": 0
+    },
+    "Ixonanthaceae": {
+     "species": 18,
+     "genera": 3,
+     "models": 0
+    },
+    "Lacistemataceae": {
+     "species": 18,
+     "genera": 2,
+     "models": 0
+    },
+    "Linaceae": {
+     "species": 284,
+     "genera": 9,
+     "models": 1
+    },
+    "Lophopyxidaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Malpighiaceae": {
+     "species": 1496,
+     "genera": 71,
+     "models": 1
+    },
+    "Ochnaceae": {
+     "species": 646,
+     "genera": 38,
+     "models": 2
+    },
+    "Pandaceae": {
+     "species": 17,
+     "genera": 3,
+     "models": 0
+    },
+    "Passifloraceae": {
+     "species": 1083,
+     "genera": 31,
+     "models": 0
+    },
+    "Peraceae": {
+     "species": 107,
+     "genera": 5,
+     "models": 0
+    },
+    "Phyllanthaceae": {
+     "species": 2106,
+     "genera": 59,
+     "models": 6
+    },
+    "Picrodendraceae": {
+     "species": 98,
+     "genera": 25,
+     "models": 0
+    },
+    "Podostemaceae": {
+     "species": 363,
+     "genera": 53,
+     "models": 0
+    },
+    "Putranjivaceae": {
+     "species": 224,
+     "genera": 2,
+     "models": 1
+    },
+    "Rafflesiaceae": {
+     "species": 50,
+     "genera": 3,
+     "models": 0
+    },
+    "Rhizophoraceae": {
+     "species": 155,
+     "genera": 15,
+     "models": 4
+    },
+    "Salicaceae": {
+     "species": 1621,
+     "genera": 51,
+     "models": 29
+    },
+    "Trigoniaceae": {
+     "species": 33,
+     "genera": 5,
+     "models": 0
+    },
+    "Violaceae": {
+     "species": 1309,
+     "genera": 25,
+     "models": 4
+    }
+   },
+   "Caryophyllales": {
+    "Achatocarpaceae": {
+     "species": 10,
+     "genera": 2,
+     "models": 0
+    },
+    "Aizoaceae": {
+     "species": 1815,
+     "genera": 121,
+     "models": 4
+    },
+    "Amaranthaceae": {
+     "species": 2420,
+     "genera": 180,
+     "models": 8
+    },
+    "Anacampserotaceae": {
+     "species": 61,
+     "genera": 3,
+     "models": 0
+    },
+    "Ancistrocladaceae": {
+     "species": 20,
+     "genera": 1,
+     "models": 0
+    },
+    "Asteropeiaceae": {
+     "species": 8,
+     "genera": 1,
+     "models": 0
+    },
+    "Barbeuiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Basellaceae": {
+     "species": 19,
+     "genera": 4,
+     "models": 0
+    },
+    "Cactaceae": {
+     "species": 2033,
+     "genera": 158,
+     "models": 20
+    },
+    "Caryophyllaceae": {
+     "species": 3403,
+     "genera": 105,
+     "models": 9
+    },
+    "Didiereaceae": {
+     "species": 20,
+     "genera": 6,
+     "models": 8
+    },
+    "Dioncophyllaceae": {
+     "species": 3,
+     "genera": 3,
+     "models": 0
+    },
+    "Droseraceae": {
+     "species": 277,
+     "genera": 3,
+     "models": 3
+    },
+    "Drosophyllaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Frankeniaceae": {
+     "species": 86,
+     "genera": 1,
+     "models": 0
+    },
+    "Gisekiaceae": {
+     "species": 7,
+     "genera": 1,
+     "models": 0
+    },
+    "Halophytaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Kewaceae": {
+     "species": 8,
+     "genera": 1,
+     "models": 0
+    },
+    "Limeaceae": {
+     "species": 25,
+     "genera": 1,
+     "models": 0
+    },
+    "Lophiocarpaceae": {
+     "species": 7,
+     "genera": 2,
+     "models": 0
+    },
+    "Macarthuriaceae": {
+     "species": 9,
+     "genera": 1,
+     "models": 0
+    },
+    "Microteaceae": {
+     "species": 10,
+     "genera": 1,
+     "models": 0
+    },
+    "Molluginaceae": {
+     "species": 99,
+     "genera": 11,
+     "models": 0
+    },
+    "Montiaceae": {
+     "species": 271,
+     "genera": 17,
+     "models": 1
+    },
+    "Nepenthaceae": {
+     "species": 218,
+     "genera": 1,
+     "models": 2
+    },
+    "Nyctaginaceae": {
+     "species": 465,
+     "genera": 32,
+     "models": 1
+    },
+    "Petiveriaceae": {
+     "species": 22,
+     "genera": 9,
+     "models": 0
+    },
+    "Physenaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Phytolaccaceae": {
+     "species": 34,
+     "genera": 4,
+     "models": 1
+    },
+    "Plumbaginaceae": {
+     "species": 1141,
+     "genera": 20,
+     "models": 1
+    },
+    "Polygonaceae": {
+     "species": 1638,
+     "genera": 58,
+     "models": 10
+    },
+    "Portulacaceae": {
+     "species": 154,
+     "genera": 1,
+     "models": 0
+    },
+    "Rhabdodendraceae": {
+     "species": 3,
+     "genera": 1,
+     "models": 0
+    },
+    "Sarcobataceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Simmondsiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Stegnospermataceae": {
+     "species": 4,
+     "genera": 1,
+     "models": 0
+    },
+    "Talinaceae": {
+     "species": 29,
+     "genera": 2,
+     "models": 0
+    },
+    "Tamaricaceae": {
+     "species": 113,
+     "genera": 4,
+     "models": 0
+    }
+   },
+   "Ericales": {
+    "Actinidiaceae": {
+     "species": 473,
+     "genera": 3,
+     "models": 1
+    },
+    "Balsaminaceae": {
+     "species": 1192,
+     "genera": 2,
+     "models": 0
+    },
+    "Clethraceae": {
+     "species": 100,
+     "genera": 2,
+     "models": 0
+    },
+    "Cyrillaceae": {
+     "species": 11,
+     "genera": 2,
+     "models": 0
+    },
+    "Diapensiaceae": {
+     "species": 19,
+     "genera": 6,
+     "models": 0
+    },
+    "Ebenaceae": {
+     "species": 820,
+     "genera": 3,
+     "models": 7
+    },
+    "Ericaceae": {
+     "species": 4761,
+     "genera": 123,
+     "models": 30
+    },
+    "Fouquieriaceae": {
+     "species": 11,
+     "genera": 1,
+     "models": 0
+    },
+    "Lecythidaceae": {
+     "species": 401,
+     "genera": 30,
+     "models": 5
+    },
+    "Marcgraviaceae": {
+     "species": 137,
+     "genera": 7,
+     "models": 0
+    },
+    "Mitrastemonaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Pentaphylacaceae": {
+     "species": 549,
+     "genera": 12,
+     "models": 0
+    },
+    "Polemoniaceae": {
+     "species": 436,
+     "genera": 27,
+     "models": 3
+    },
+    "Primulaceae": {
+     "species": 3432,
+     "genera": 55,
+     "models": 12
+    },
+    "Roridulaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Sapotaceae": {
+     "species": 1379,
+     "genera": 73,
+     "models": 8
+    },
+    "Sarraceniaceae": {
+     "species": 54,
+     "genera": 3,
+     "models": 1
+    },
+    "Sladeniaceae": {
+     "species": 3,
+     "genera": 2,
+     "models": 0
+    },
+    "Styracaceae": {
+     "species": 163,
+     "genera": 12,
+     "models": 1
+    },
+    "Symplocaceae": {
+     "species": 412,
+     "genera": 1,
+     "models": 0
+    },
+    "Tetrameristaceae": {
+     "species": 4,
+     "genera": 3,
+     "models": 0
+    },
+    "Theaceae": {
+     "species": 388,
+     "genera": 8,
+     "models": 3
+    }
+   },
+   "Berberidopsidales": {
+    "Aextoxicaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Berberidopsidaceae": {
+     "species": 4,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Brassicales": {
+    "Akaniaceae": {
+     "species": 2,
+     "genera": 2,
+     "models": 0
+    },
+    "Bataceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Brassicaceae": {
+     "species": 4258,
+     "genera": 357,
+     "models": 13
+    },
+    "Capparaceae": {
+     "species": 442,
+     "genera": 15,
+     "models": 2
+    },
+    "Caricaceae": {
+     "species": 44,
+     "genera": 6,
+     "models": 0
+    },
+    "Cleomaceae": {
+     "species": 226,
+     "genera": 2,
+     "models": 0
+    },
+    "Emblingiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Gyrostemonaceae": {
+     "species": 20,
+     "genera": 5,
+     "models": 0
+    },
+    "Koeberliniaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Limnanthaceae": {
+     "species": 9,
+     "genera": 2,
+     "models": 1
+    },
+    "Moringaceae": {
+     "species": 13,
+     "genera": 1,
+     "models": 2
+    },
+    "Pentadiplandraceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Resedaceae": {
+     "species": 118,
+     "genera": 11,
+     "models": 1
+    },
+    "Salvadoraceae": {
+     "species": 10,
+     "genera": 3,
+     "models": 1
+    },
+    "Setchellanthaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Tiganophytaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Tovariaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Tropaeolaceae": {
+     "species": 96,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Asterales": {
+    "Alseuosmiaceae": {
+     "species": 10,
+     "genera": 4,
+     "models": 0
+    },
+    "Argophyllaceae": {
+     "species": 25,
+     "genera": 2,
+     "models": 1
+    },
+    "Asteraceae": {
+     "species": 35483,
+     "genera": 1718,
+     "models": 104
+    },
+    "Calyceraceae": {
+     "species": 47,
+     "genera": 8,
+     "models": 0
+    },
+    "Campanulaceae": {
+     "species": 2526,
+     "genera": 96,
+     "models": 9
+    },
+    "Goodeniaceae": {
+     "species": 475,
+     "genera": 7,
+     "models": 0
+    },
+    "Menyanthaceae": {
+     "species": 73,
+     "genera": 6,
+     "models": 2
+    },
+    "Pentaphragmataceae": {
+     "species": 32,
+     "genera": 1,
+     "models": 0
+    },
+    "Phellinaceae": {
+     "species": 10,
+     "genera": 1,
+     "models": 0
+    },
+    "Rousseaceae": {
+     "species": 15,
+     "genera": 4,
+     "models": 1
+    },
+    "Stylidiaceae": {
+     "species": 329,
+     "genera": 5,
+     "models": 0
+    }
+   },
+   "Saxifragales": {
+    "Altingiaceae": {
+     "species": 15,
+     "genera": 1,
+     "models": 2
+    },
+    "Aphanopetalaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Cercidiphyllaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 1
+    },
+    "Crassulaceae": {
+     "species": 1864,
+     "genera": 39,
+     "models": 14
+    },
+    "Cynomoriaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Daphniphyllaceae": {
+     "species": 31,
+     "genera": 1,
+     "models": 0
+    },
+    "Grossulariaceae": {
+     "species": 198,
+     "genera": 1,
+     "models": 5
+    },
+    "Haloragaceae": {
+     "species": 169,
+     "genera": 8,
+     "models": 1
+    },
+    "Hamamelidaceae": {
+     "species": 115,
+     "genera": 27,
+     "models": 1
+    },
+    "Iteaceae": {
+     "species": 23,
+     "genera": 2,
+     "models": 0
+    },
+    "Paeoniaceae": {
+     "species": 42,
+     "genera": 1,
+     "models": 1
+    },
+    "Penthoraceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Peridiscaceae": {
+     "species": 11,
+     "genera": 4,
+     "models": 0
+    },
+    "Saxifragaceae": {
+     "species": 913,
+     "genera": 40,
+     "models": 5
+    },
+    "Tetracarpaeaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Myrtales": {
+    "Alzateaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Combretaceae": {
+     "species": 589,
+     "genera": 10,
+     "models": 17
+    },
+    "Crypteroniaceae": {
+     "species": 12,
+     "genera": 3,
+     "models": 0
+    },
+    "Lythraceae": {
+     "species": 698,
+     "genera": 28,
+     "models": 2
+    },
+    "Melastomataceae": {
+     "species": 6033,
+     "genera": 169,
+     "models": 7
+    },
+    "Myrtaceae": {
+     "species": 6404,
+     "genera": 130,
+     "models": 81
+    },
+    "Onagraceae": {
+     "species": 802,
+     "genera": 22,
+     "models": 9
+    },
+    "Penaeaceae": {
+     "species": 39,
+     "genera": 3,
+     "models": 2
+    },
+    "Vochysiaceae": {
+     "species": 249,
+     "genera": 9,
+     "models": 3
+    }
+   },
+   "Amborellales": {
+    "Amborellaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Sapindales": {
+    "Anacardiaceae": {
+     "species": 944,
+     "genera": 83,
+     "models": 24
+    },
+    "Biebersteiniaceae": {
+     "species": 4,
+     "genera": 1,
+     "models": 0
+    },
+    "Burseraceae": {
+     "species": 772,
+     "genera": 18,
+     "models": 12
+    },
+    "Kirkiaceae": {
+     "species": 6,
+     "genera": 1,
+     "models": 2
+    },
+    "Meliaceae": {
+     "species": 778,
+     "genera": 58,
+     "models": 13
+    },
+    "Nitrariaceae": {
+     "species": 17,
+     "genera": 4,
+     "models": 0
+    },
+    "Rutaceae": {
+     "species": 2230,
+     "genera": 147,
+     "models": 10
+    },
+    "Sapindaceae": {
+     "species": 1988,
+     "genera": 143,
+     "models": 38
+    },
+    "Simaroubaceae": {
+     "species": 127,
+     "genera": 20,
+     "models": 0
+    }
+   },
+   "Cucurbitales": {
+    "Anisophylleaceae": {
+     "species": 57,
+     "genera": 4,
+     "models": 0
+    },
+    "Apodanthaceae": {
+     "species": 12,
+     "genera": 2,
+     "models": 0
+    },
+    "Begoniaceae": {
+     "species": 2181,
+     "genera": 2,
+     "models": 1
+    },
+    "Coriariaceae": {
+     "species": 17,
+     "genera": 1,
+     "models": 0
+    },
+    "Corynocarpaceae": {
+     "species": 5,
+     "genera": 1,
+     "models": 1
+    },
+    "Cucurbitaceae": {
+     "species": 1072,
+     "genera": 95,
+     "models": 5
+    },
+    "Datiscaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Tetramelaceae": {
+     "species": 2,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Magnoliales": {
+    "Annonaceae": {
+     "species": 2606,
+     "genera": 107,
+     "models": 4
+    },
+    "Degeneriaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Eupomatiaceae": {
+     "species": 3,
+     "genera": 1,
+     "models": 0
+    },
+    "Himantandraceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Magnoliaceae": {
+     "species": 381,
+     "genera": 2,
+     "models": 6
+    },
+    "Myristicaceae": {
+     "species": 547,
+     "genera": 21,
+     "models": 1
+    }
+   },
+   "Crossosomatales": {
+    "Aphloiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Crossosomataceae": {
+     "species": 7,
+     "genera": 4,
+     "models": 0
+    },
+    "Geissolomataceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Guamatelaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Stachyuraceae": {
+     "species": 10,
+     "genera": 1,
+     "models": 0
+    },
+    "Staphyleaceae": {
+     "species": 45,
+     "genera": 3,
+     "models": 0
+    },
+    "Strasburgeriaceae": {
+     "species": 2,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Apiales": {
+    "Apiaceae": {
+     "species": 3996,
+     "genera": 455,
+     "models": 27
+    },
+    "Araliaceae": {
+     "species": 1715,
+     "genera": 46,
+     "models": 13
+    },
+    "Griseliniaceae": {
+     "species": 7,
+     "genera": 1,
+     "models": 1
+    },
+    "Myodocarpaceae": {
+     "species": 15,
+     "genera": 2,
+     "models": 0
+    },
+    "Pennantiaceae": {
+     "species": 4,
+     "genera": 1,
+     "models": 1
+    },
+    "Pittosporaceae": {
+     "species": 324,
+     "genera": 9,
+     "models": 5
+    },
+    "Torricelliaceae": {
+     "species": 11,
+     "genera": 3,
+     "models": 0
+    }
+   },
+   "Gentianales": {
+    "Apocynaceae": {
+     "species": 6758,
+     "genera": 380,
+     "models": 23
+    },
+    "Gelsemiaceae": {
+     "species": 14,
+     "genera": 3,
+     "models": 0
+    },
+    "Gentianaceae": {
+     "species": 1903,
+     "genera": 105,
+     "models": 7
+    },
+    "Loganiaceae": {
+     "species": 507,
+     "genera": 16,
+     "models": 2
+    },
+    "Rubiaceae": {
+     "species": 14400,
+     "genera": 624,
+     "models": 27
+    }
+   },
+   "Aquifoliales": {
+    "Aquifoliaceae": {
+     "species": 577,
+     "genera": 1,
+     "models": 6
+    },
+    "Helwingiaceae": {
+     "species": 4,
+     "genera": 1,
+     "models": 0
+    },
+    "Phyllonomaceae": {
+     "species": 5,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Piperales": {
+    "Aristolochiaceae": {
+     "species": 776,
+     "genera": 8,
+     "models": 2
+    },
+    "Piperaceae": {
+     "species": 3892,
+     "genera": 5,
+     "models": 1
+    },
+    "Saururaceae": {
+     "species": 6,
+     "genera": 4,
+     "models": 0
+    }
+   },
+   "Laurales": {
+    "Atherospermataceae": {
+     "species": 17,
+     "genera": 7,
+     "models": 3
+    },
+    "Calycanthaceae": {
+     "species": 11,
+     "genera": 3,
+     "models": 0
+    },
+    "Gomortegaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Hernandiaceae": {
+     "species": 70,
+     "genera": 4,
+     "models": 0
+    },
+    "Lauraceae": {
+     "species": 3422,
+     "genera": 57,
+     "models": 12
+    },
+    "Monimiaceae": {
+     "species": 279,
+     "genera": 26,
+     "models": 0
+    },
+    "Siparunaceae": {
+     "species": 54,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Austrobaileyales": {
+    "Austrobaileyaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Schisandraceae": {
+     "species": 84,
+     "genera": 3,
+     "models": 0
+    },
+    "Trimeniaceae": {
+     "species": 8,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Santalales": {
+    "Balanophoraceae": {
+     "species": 62,
+     "genera": 16,
+     "models": 1
+    },
+    "Loranthaceae": {
+     "species": 1079,
+     "genera": 77,
+     "models": 0
+    },
+    "Misodendraceae": {
+     "species": 8,
+     "genera": 1,
+     "models": 0
+    },
+    "Olacaceae": {
+     "species": 184,
+     "genera": 29,
+     "models": 0
+    },
+    "Opiliaceae": {
+     "species": 38,
+     "genera": 11,
+     "models": 0
+    },
+    "Santalaceae": {
+     "species": 1134,
+     "genera": 40,
+     "models": 1
+    },
+    "Schoepfiaceae": {
+     "species": 34,
+     "genera": 3,
+     "models": 0
+    }
+   },
+   "Rosales": {
+    "Barbeyaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Cannabaceae": {
+     "species": 122,
+     "genera": 10,
+     "models": 7
+    },
+    "Dirachmaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Elaeagnaceae": {
+     "species": 107,
+     "genera": 3,
+     "models": 3
+    },
+    "Moraceae": {
+     "species": 1316,
+     "genera": 47,
+     "models": 22
+    },
+    "Rhamnaceae": {
+     "species": 1230,
+     "genera": 64,
+     "models": 11
+    },
+    "Rosaceae": {
+     "species": 5936,
+     "genera": 100,
+     "models": 79
+    },
+    "Ulmaceae": {
+     "species": 65,
+     "genera": 7,
+     "models": 11
+    },
+    "Urticaceae": {
+     "species": 2128,
+     "genera": 59,
+     "models": 5
+    }
+   },
+   "Ranunculales": {
+    "Berberidaceae": {
+     "species": 739,
+     "genera": 13,
+     "models": 5
+    },
+    "Circaeasteraceae": {
+     "species": 2,
+     "genera": 2,
+     "models": 0
+    },
+    "Eupteleaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Lardizabalaceae": {
+     "species": 43,
+     "genera": 7,
+     "models": 0
+    },
+    "Menispermaceae": {
+     "species": 554,
+     "genera": 80,
+     "models": 0
+    },
+    "Papaveraceae": {
+     "species": 1066,
+     "genera": 43,
+     "models": 8
+    },
+    "Ranunculaceae": {
+     "species": 4071,
+     "genera": 49,
+     "models": 21
+    }
+   },
+   "Fagales": {
+    "Betulaceae": {
+     "species": 212,
+     "genera": 6,
+     "models": 30
+    },
+    "Casuarinaceae": {
+     "species": 91,
+     "genera": 4,
+     "models": 2
+    },
+    "Fagaceae": {
+     "species": 1192,
+     "genera": 8,
+     "models": 46
+    },
+    "Juglandaceae": {
+     "species": 85,
+     "genera": 9,
+     "models": 9
+    },
+    "Myricaceae": {
+     "species": 52,
+     "genera": 3,
+     "models": 2
+    },
+    "Nothofagaceae": {
+     "species": 42,
+     "genera": 1,
+     "models": 11
+    },
+    "Ticodendraceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Malvales": {
+    "Bixaceae": {
+     "species": 27,
+     "genera": 3,
+     "models": 3
+    },
+    "Cistaceae": {
+     "species": 295,
+     "genera": 8,
+     "models": 3
+    },
+    "Cochlospermaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Cytinaceae": {
+     "species": 12,
+     "genera": 2,
+     "models": 0
+    },
+    "Dipterocarpaceae": {
+     "species": 540,
+     "genera": 22,
+     "models": 1
+    },
+    "Malvaceae": {
+     "species": 5608,
+     "genera": 251,
+     "models": 50
+    },
+    "Muntingiaceae": {
+     "species": 3,
+     "genera": 3,
+     "models": 0
+    },
+    "Neuradaceae": {
+     "species": 8,
+     "genera": 3,
+     "models": 0
+    },
+    "Sarcolaenaceae": {
+     "species": 72,
+     "genera": 10,
+     "models": 0
+    },
+    "Sphaerosepalaceae": {
+     "species": 20,
+     "genera": 2,
+     "models": 0
+    },
+    "Thymelaeaceae": {
+     "species": 970,
+     "genera": 52,
+     "models": 3
+    }
+   },
+   "Boraginales": {
+    "Boraginaceae": {
+     "species": 3515,
+     "genera": 154,
+     "models": 18
+    }
+   },
+   "Oxalidales": {
+    "Brunelliaceae": {
+     "species": 60,
+     "genera": 1,
+     "models": 0
+    },
+    "Cephalotaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Connaraceae": {
+     "species": 243,
+     "genera": 15,
+     "models": 0
+    },
+    "Cunoniaceae": {
+     "species": 337,
+     "genera": 27,
+     "models": 2
+    },
+    "Elaeocarpaceae": {
+     "species": 791,
+     "genera": 12,
+     "models": 3
+    },
+    "Huaceae": {
+     "species": 4,
+     "genera": 2,
+     "models": 0
+    },
+    "Oxalidaceae": {
+     "species": 699,
+     "genera": 5,
+     "models": 3
+    }
+   },
+   "Bruniales": {
+    "Bruniaceae": {
+     "species": 81,
+     "genera": 6,
+     "models": 0
+    },
+    "Columelliaceae": {
+     "species": 8,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Buxales": {
+    "Buxaceae": {
+     "species": 129,
+     "genera": 6,
+     "models": 1
+    }
+   },
+   "Nymphaeales": {
+    "Cabombaceae": {
+     "species": 7,
+     "genera": 2,
+     "models": 0
+    },
+    "Hydatellaceae": {
+     "species": 13,
+     "genera": 1,
+     "models": 0
+    },
+    "Nymphaeaceae": {
+     "species": 101,
+     "genera": 5,
+     "models": 7
+    }
+   },
+   "Canellales": {
+    "Canellaceae": {
+     "species": 23,
+     "genera": 5,
+     "models": 1
+    },
+    "Winteraceae": {
+     "species": 95,
+     "genera": 5,
+     "models": 2
+    }
+   },
+   "Dipsacales": {
+    "Caprifoliaceae": {
+     "species": 1127,
+     "genera": 34,
+     "models": 15
+    },
+    "Viburnaceae": {
+     "species": 233,
+     "genera": 3,
+     "models": 9
+    }
+   },
+   "Cardiopteridales": {
+    "Cardiopteridaceae": {
+     "species": 41,
+     "genera": 5,
+     "models": 0
+    },
+    "Stemonuraceae": {
+     "species": 80,
+     "genera": 12,
+     "models": 0
+    }
+   },
+   "Celastrales": {
+    "Celastraceae": {
+     "species": 1371,
+     "genera": 99,
+     "models": 7
+    },
+    "Lepidobotryaceae": {
+     "species": 2,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Ceratophyllales": {
+    "Ceratophyllaceae": {
+     "species": 6,
+     "genera": 1,
+     "models": 1
+    }
+   },
+   "Chloranthales": {
+    "Chloranthaceae": {
+     "species": 75,
+     "genera": 4,
+     "models": 0
+    }
+   },
+   "Solanales": {
+    "Convolvulaceae": {
+     "species": 1986,
+     "genera": 56,
+     "models": 2
+    },
+    "Hydroleaceae": {
+     "species": 14,
+     "genera": 1,
+     "models": 0
+    },
+    "Montiniaceae": {
+     "species": 5,
+     "genera": 3,
+     "models": 0
+    },
+    "Solanaceae": {
+     "species": 2887,
+     "genera": 103,
+     "models": 15
+    },
+    "Sphenocleaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Cornales": {
+    "Cornaceae": {
+     "species": 114,
+     "genera": 2,
+     "models": 9
+    },
+    "Curtisiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Grubbiaceae": {
+     "species": 3,
+     "genera": 1,
+     "models": 0
+    },
+    "Hydrangeaceae": {
+     "species": 228,
+     "genera": 9,
+     "models": 4
+    },
+    "Hydrostachyaceae": {
+     "species": 22,
+     "genera": 1,
+     "models": 0
+    },
+    "Loasaceae": {
+     "species": 337,
+     "genera": 22,
+     "models": 0
+    },
+    "Nyssaceae": {
+     "species": 37,
+     "genera": 5,
+     "models": 3
+    }
+   },
+   "Dilleniales": {
+    "Dilleniaceae": {
+     "species": 617,
+     "genera": 11,
+     "models": 1
+    }
+   },
+   "Huerteales": {
+    "Dipentodontaceae": {
+     "species": 21,
+     "genera": 2,
+     "models": 0
+    },
+    "Gerrardinaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Petenaeaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Tapisciaceae": {
+     "species": 6,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Escalloniales": {
+    "Escalloniaceae": {
+     "species": 158,
+     "genera": 8,
+     "models": 0
+    }
+   },
+   "Garryales": {
+    "Eucommiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Garryaceae": {
+     "species": 27,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Fabales": {
+    "Fabaceae": {
+     "species": 22808,
+     "genera": 804,
+     "models": 146
+    },
+    "Polygalaceae": {
+     "species": 1333,
+     "genera": 30,
+     "models": 0
+    },
+    "Quillajaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Surianaceae": {
+     "species": 9,
+     "genera": 5,
+     "models": 0
+    }
+   },
+   "Geraniales": {
+    "Francoaceae": {
+     "species": 36,
+     "genera": 8,
+     "models": 1
+    },
+    "Geraniaceae": {
+     "species": 806,
+     "genera": 7,
+     "models": 3
+    }
+   },
+   "Gunnerales": {
+    "Gunneraceae": {
+     "species": 66,
+     "genera": 1,
+     "models": 0
+    },
+    "Myrothamnaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Icacinales": {
+    "Icacinaceae": {
+     "species": 159,
+     "genera": 23,
+     "models": 1
+    },
+    "Oncothecaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Zygophyllales": {
+    "Krameriaceae": {
+     "species": 17,
+     "genera": 1,
+     "models": 0
+    },
+    "Zygophyllaceae": {
+     "species": 296,
+     "genera": 21,
+     "models": 3
+    }
+   },
+   "Metteniusales": {
+    "Metteniusaceae": {
+     "species": 66,
+     "genera": 11,
+     "models": 1
+    }
+   },
+   "Proteales": {
+    "Nelumbonaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 1
+    },
+    "Platanaceae": {
+     "species": 10,
+     "genera": 1,
+     "models": 2
+    },
+    "Proteaceae": {
+     "species": 1871,
+     "genera": 75,
+     "models": 17
+    },
+    "Sabiaceae": {
+     "species": 165,
+     "genera": 3,
+     "models": 0
+    }
+   },
+   "Paracryphiales": {
+    "Paracryphiaceae": {
+     "species": 36,
+     "genera": 3,
+     "models": 0
+    }
+   },
+   "Picramniales": {
+    "Picramniaceae": {
+     "species": 57,
+     "genera": 4,
+     "models": 0
+    }
+   },
+   "Trochodendrales": {
+    "Trochodendraceae": {
+     "species": 2,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Vahliales": {
+    "Vahliaceae": {
+     "species": 5,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Vitales": {
+    "Vitaceae": {
+     "species": 1040,
+     "genera": 20,
+     "models": 1
+    }
+   }
+  },
+  "Liliopsida": {
+   "Acorales": {
+    "Acoraceae": {
+     "species": 5,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Alismatales": {
+    "Alismataceae": {
+     "species": 123,
+     "genera": 18,
+     "models": 4
+    },
+    "Aponogetonaceae": {
+     "species": 60,
+     "genera": 1,
+     "models": 1
+    },
+    "Araceae": {
+     "species": 4890,
+     "genera": 151,
+     "models": 17
+    },
+    "Butomaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 1
+    },
+    "Cymodoceaceae": {
+     "species": 18,
+     "genera": 6,
+     "models": 0
+    },
+    "Hydrocharitaceae": {
+     "species": 145,
+     "genera": 14,
+     "models": 1
+    },
+    "Juncaginaceae": {
+     "species": 35,
+     "genera": 3,
+     "models": 0
+    },
+    "Maundiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Posidoniaceae": {
+     "species": 9,
+     "genera": 1,
+     "models": 0
+    },
+    "Potamogetonaceae": {
+     "species": 193,
+     "genera": 5,
+     "models": 2
+    },
+    "Ruppiaceae": {
+     "species": 12,
+     "genera": 1,
+     "models": 0
+    },
+    "Scheuchzeriaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Tofieldiaceae": {
+     "species": 30,
+     "genera": 4,
+     "models": 0
+    },
+    "Zosteraceae": {
+     "species": 19,
+     "genera": 2,
+     "models": 1
+    }
+   },
+   "Liliales": {
+    "Alstroemeriaceae": {
+     "species": 265,
+     "genera": 4,
+     "models": 1
+    },
+    "Campynemataceae": {
+     "species": 4,
+     "genera": 2,
+     "models": 0
+    },
+    "Colchicaceae": {
+     "species": 304,
+     "genera": 15,
+     "models": 2
+    },
+    "Corsiaceae": {
+     "species": 27,
+     "genera": 3,
+     "models": 0
+    },
+    "Liliaceae": {
+     "species": 817,
+     "genera": 15,
+     "models": 7
+    },
+    "Melanthiaceae": {
+     "species": 194,
+     "genera": 14,
+     "models": 3
+    },
+    "Petermanniaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Philesiaceae": {
+     "species": 2,
+     "genera": 2,
+     "models": 0
+    },
+    "Ripogonaceae": {
+     "species": 6,
+     "genera": 1,
+     "models": 0
+    },
+    "Smilacaceae": {
+     "species": 268,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Asparagales": {
+    "Amaryllidaceae": {
+     "species": 2571,
+     "genera": 71,
+     "models": 15
+    },
+    "Asparagaceae": {
+     "species": 3628,
+     "genera": 126,
+     "models": 23
+    },
+    "Asphodelaceae": {
+     "species": 1269,
+     "genera": 42,
+     "models": 16
+    },
+    "Asteliaceae": {
+     "species": 37,
+     "genera": 3,
+     "models": 1
+    },
+    "Blandfordiaceae": {
+     "species": 4,
+     "genera": 1,
+     "models": 0
+    },
+    "Boryaceae": {
+     "species": 13,
+     "genera": 2,
+     "models": 0
+    },
+    "Doryanthaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Hypoxidaceae": {
+     "species": 166,
+     "genera": 5,
+     "models": 0
+    },
+    "Iridaceae": {
+     "species": 2632,
+     "genera": 70,
+     "models": 9
+    },
+    "Ixioliriaceae": {
+     "species": 5,
+     "genera": 1,
+     "models": 0
+    },
+    "Lanariaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Orchidaceae": {
+     "species": 31892,
+     "genera": 691,
+     "models": 28
+    },
+    "Tecophilaeaceae": {
+     "species": 27,
+     "genera": 9,
+     "models": 0
+    },
+    "Xeronemataceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Arecales": {
+    "Arecaceae": {
+     "species": 2539,
+     "genera": 185,
+     "models": 42
+    },
+    "Dasypogonaceae": {
+     "species": 20,
+     "genera": 4,
+     "models": 0
+    }
+   },
+   "Poales": {
+    "Bromeliaceae": {
+     "species": 3787,
+     "genera": 78,
+     "models": 21
+    },
+    "Cyperaceae": {
+     "species": 6073,
+     "genera": 96,
+     "models": 17
+    },
+    "Ecdeiocoleaceae": {
+     "species": 3,
+     "genera": 2,
+     "models": 0
+    },
+    "Eriocaulaceae": {
+     "species": 1225,
+     "genera": 8,
+     "models": 2
+    },
+    "Flagellariaceae": {
+     "species": 5,
+     "genera": 1,
+     "models": 0
+    },
+    "Joinvilleaceae": {
+     "species": 3,
+     "genera": 1,
+     "models": 0
+    },
+    "Juncaceae": {
+     "species": 535,
+     "genera": 7,
+     "models": 3
+    },
+    "Mayacaceae": {
+     "species": 5,
+     "genera": 1,
+     "models": 0
+    },
+    "Poaceae": {
+     "species": 12484,
+     "genera": 813,
+     "models": 137
+    },
+    "Rapateaceae": {
+     "species": 97,
+     "genera": 17,
+     "models": 0
+    },
+    "Restionaceae": {
+     "species": 554,
+     "genera": 48,
+     "models": 1
+    },
+    "Thurniaceae": {
+     "species": 4,
+     "genera": 2,
+     "models": 0
+    },
+    "Typhaceae": {
+     "species": 74,
+     "genera": 2,
+     "models": 1
+    },
+    "Xyridaceae": {
+     "species": 410,
+     "genera": 5,
+     "models": 0
+    }
+   },
+   "Dioscoreales": {
+    "Burmanniaceae": {
+     "species": 256,
+     "genera": 13,
+     "models": 0
+    },
+    "Dioscoreaceae": {
+     "species": 658,
+     "genera": 4,
+     "models": 0
+    },
+    "Nartheciaceae": {
+     "species": 37,
+     "genera": 5,
+     "models": 0
+    },
+    "Thismiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Zingiberales": {
+    "Cannaceae": {
+     "species": 12,
+     "genera": 1,
+     "models": 0
+    },
+    "Costaceae": {
+     "species": 163,
+     "genera": 8,
+     "models": 2
+    },
+    "Heliconiaceae": {
+     "species": 204,
+     "genera": 1,
+     "models": 5
+    },
+    "Lowiaceae": {
+     "species": 32,
+     "genera": 1,
+     "models": 0
+    },
+    "Marantaceae": {
+     "species": 590,
+     "genera": 27,
+     "models": 3
+    },
+    "Musaceae": {
+     "species": 101,
+     "genera": 3,
+     "models": 1
+    },
+    "Strelitziaceae": {
+     "species": 12,
+     "genera": 3,
+     "models": 2
+    },
+    "Zingiberaceae": {
+     "species": 2042,
+     "genera": 59,
+     "models": 1
+    }
+   },
+   "Commelinales": {
+    "Commelinaceae": {
+     "species": 785,
+     "genera": 36,
+     "models": 1
+    },
+    "Haemodoraceae": {
+     "species": 132,
+     "genera": 16,
+     "models": 0
+    },
+    "Hanguanaceae": {
+     "species": 23,
+     "genera": 1,
+     "models": 0
+    },
+    "Philydraceae": {
+     "species": 6,
+     "genera": 3,
+     "models": 0
+    },
+    "Pontederiaceae": {
+     "species": 47,
+     "genera": 2,
+     "models": 2
+    }
+   },
+   "Pandanales": {
+    "Cyclanthaceae": {
+     "species": 242,
+     "genera": 12,
+     "models": 0
+    },
+    "Pandanaceae": {
+     "species": 934,
+     "genera": 5,
+     "models": 2
+    },
+    "Stemonaceae": {
+     "species": 39,
+     "genera": 4,
+     "models": 0
+    },
+    "Triuridaceae": {
+     "species": 64,
+     "genera": 8,
+     "models": 0
+    },
+    "Velloziaceae": {
+     "species": 320,
+     "genera": 7,
+     "models": 1
+    }
+   },
+   "Petrosaviales": {
+    "Petrosaviaceae": {
+     "species": 3,
+     "genera": 2,
+     "models": 0
+    }
+   }
+  },
+  "Jungermanniopsida": {
+   "Jungermanniales": {
+    "Acrobolbaceae": {
+     "species": 63,
+     "genera": 7,
+     "models": 0
+    },
+    "Adelanthaceae": {
+     "species": 72,
+     "genera": 11,
+     "models": 0
+    },
+    "Anastrophyllaceae": {
+     "species": 68,
+     "genera": 23,
+     "models": 0
+    },
+    "Antheliaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Arnelliaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Balantiopsidaceae": {
+     "species": 61,
+     "genera": 7,
+     "models": 0
+    },
+    "Blepharidophyllaceae": {
+     "species": 5,
+     "genera": 2,
+     "models": 0
+    },
+    "Blepharostomataceae": {
+     "species": 10,
+     "genera": 1,
+     "models": 0
+    },
+    "Brevianthaceae": {
+     "species": 6,
+     "genera": 2,
+     "models": 0
+    },
+    "Calypogeiaceae": {
+     "species": 87,
+     "genera": 6,
+     "models": 0
+    },
+    "Cephaloziaceae": {
+     "species": 105,
+     "genera": 10,
+     "models": 0
+    },
+    "Cephaloziellaceae": {
+     "species": 172,
+     "genera": 19,
+     "models": 0
+    },
+    "Endogemmaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Geocalycaceae": {
+     "species": 4,
+     "genera": 1,
+     "models": 0
+    },
+    "Grolleaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Gymnomitriaceae": {
+     "species": 109,
+     "genera": 9,
+     "models": 0
+    },
+    "Gyrothyraceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Harpanthaceae": {
+     "species": 4,
+     "genera": 2,
+     "models": 0
+    },
+    "Herbertaceae": {
+     "species": 49,
+     "genera": 3,
+     "models": 0
+    },
+    "Hygrobiellaceae": {
+     "species": 3,
+     "genera": 1,
+     "models": 0
+    },
+    "Jackiellaceae": {
+     "species": 8,
+     "genera": 1,
+     "models": 0
+    },
+    "Jungermanniaceae": {
+     "species": 85,
+     "genera": 7,
+     "models": 0
+    },
+    "Lepicoleaceae": {
+     "species": 13,
+     "genera": 2,
+     "models": 0
+    },
+    "Lepidoziaceae": {
+     "species": 702,
+     "genera": 31,
+     "models": 0
+    },
+    "Lophocoleaceae": {
+     "species": 424,
+     "genera": 21,
+     "models": 0
+    },
+    "Lophoziaceae": {
+     "species": 73,
+     "genera": 8,
+     "models": 0
+    },
+    "Mastigophoraceae": {
+     "species": 13,
+     "genera": 2,
+     "models": 0
+    },
+    "Myliaceae": {
+     "species": 5,
+     "genera": 2,
+     "models": 0
+    },
+    "Notoscyphaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Obtusifoliaceae": {
+     "species": 2,
+     "genera": 2,
+     "models": 0
+    },
+    "Plagiochilaceae": {
+     "species": 684,
+     "genera": 9,
+     "models": 0
+    },
+    "Pseudolepicoleaceae": {
+     "species": 27,
+     "genera": 7,
+     "models": 0
+    },
+    "Saccogynaceae": {
+     "species": 4,
+     "genera": 1,
+     "models": 0
+    },
+    "Scapaniaceae": {
+     "species": 153,
+     "genera": 8,
+     "models": 0
+    },
+    "Schistochilaceae": {
+     "species": 90,
+     "genera": 1,
+     "models": 0
+    },
+    "Solenostomataceae": {
+     "species": 154,
+     "genera": 5,
+     "models": 0
+    },
+    "Southbyaceae": {
+     "species": 15,
+     "genera": 2,
+     "models": 0
+    },
+    "Stephaniellaceae": {
+     "species": 6,
+     "genera": 2,
+     "models": 0
+    },
+    "Trichocoleaceae": {
+     "species": 34,
+     "genera": 3,
+     "models": 0
+    },
+    "Trichotemnomataceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Fossombroniales": {
+    "Allisoniaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Calyculariaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Fossombroniaceae": {
+     "species": 100,
+     "genera": 2,
+     "models": 0
+    },
+    "Makinoaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Petalophyllaceae": {
+     "species": 6,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Metzgeriales": {
+    "Aneuraceae": {
+     "species": 331,
+     "genera": 6,
+     "models": 0
+    },
+    "Metzgeriaceae": {
+     "species": 111,
+     "genera": 4,
+     "models": 0
+    }
+   },
+   "Porellales": {
+    "Frullaniaceae": {
+     "species": 593,
+     "genera": 1,
+     "models": 0
+    },
+    "Goebeliellaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Jubulaceae": {
+     "species": 8,
+     "genera": 3,
+     "models": 0
+    },
+    "Lejeuneaceae": {
+     "species": 2005,
+     "genera": 89,
+     "models": 0
+    },
+    "Lepidolaenaceae": {
+     "species": 19,
+     "genera": 4,
+     "models": 0
+    },
+    "Porellaceae": {
+     "species": 94,
+     "genera": 2,
+     "models": 0
+    },
+    "Radulaceae": {
+     "species": 253,
+     "genera": 3,
+     "models": 0
+    }
+   },
+   "Ptilidiales": {
+    "Herzogianthaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Neotrichocoleaceae": {
+     "species": 2,
+     "genera": 2,
+     "models": 0
+    },
+    "Ptilidiaceae": {
+     "species": 4,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Pallaviciniales": {
+    "Hymenophytaceae": {
+     "species": 3,
+     "genera": 1,
+     "models": 0
+    },
+    "Moerckiaceae": {
+     "species": 3,
+     "genera": 2,
+     "models": 0
+    },
+    "Pallaviciniaceae": {
+     "species": 71,
+     "genera": 10,
+     "models": 0
+    },
+    "Phyllothalliaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Pseudomoerckiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Sandeothallaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Pelliales": {
+    "Noterocladaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Pelliaceae": {
+     "species": 12,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Pleuroziales": {
+    "Pleuroziaceae": {
+     "species": 12,
+     "genera": 1,
+     "models": 0
+    }
+   }
+  },
+  "Bryopsida": {
+   "Hypnales": {
+    "Acrocladiaceae": {
+     "species": 3,
+     "genera": 1,
+     "models": 0
+    },
+    "Amblystegiaceae": {
+     "species": 143,
+     "genera": 33,
+     "models": 0
+    },
+    "Anomodontaceae": {
+     "species": 18,
+     "genera": 6,
+     "models": 0
+    },
+    "Antitrichiaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Brachytheciaceae": {
+     "species": 601,
+     "genera": 53,
+     "models": 0
+    },
+    "Callicladiaceae": {
+     "species": 4,
+     "genera": 1,
+     "models": 0
+    },
+    "Calliergonaceae": {
+     "species": 21,
+     "genera": 5,
+     "models": 0
+    },
+    "Catagoniaceae": {
+     "species": 5,
+     "genera": 1,
+     "models": 0
+    },
+    "Climaciaceae": {
+     "species": 6,
+     "genera": 3,
+     "models": 0
+    },
+    "Cryphaeaceae": {
+     "species": 69,
+     "genera": 12,
+     "models": 0
+    },
+    "Echinodiaceae": {
+     "species": 6,
+     "genera": 2,
+     "models": 0
+    },
+    "Entodontaceae": {
+     "species": 127,
+     "genera": 5,
+     "models": 0
+    },
+    "Fabroniaceae": {
+     "species": 70,
+     "genera": 4,
+     "models": 0
+    },
+    "Fontinalaceae": {
+     "species": 25,
+     "genera": 3,
+     "models": 0
+    },
+    "Habrodontaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Helodiaceae": {
+     "species": 6,
+     "genera": 3,
+     "models": 0
+    },
+    "Heterocladiellaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Hydropogonellaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Hylocomiaceae": {
+     "species": 37,
+     "genera": 14,
+     "models": 0
+    },
+    "Hypnaceae": {
+     "species": 608,
+     "genera": 43,
+     "models": 0
+    },
+    "Jocheniaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Lembophyllaceae": {
+     "species": 90,
+     "genera": 23,
+     "models": 0
+    },
+    "Lepyrodontaceae": {
+     "species": 6,
+     "genera": 1,
+     "models": 0
+    },
+    "Leskeaceae": {
+     "species": 114,
+     "genera": 16,
+     "models": 0
+    },
+    "Leucodontaceae": {
+     "species": 37,
+     "genera": 5,
+     "models": 0
+    },
+    "Meteoriaceae": {
+     "species": 192,
+     "genera": 22,
+     "models": 0
+    },
+    "Microtheciellaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Miyabeaceae": {
+     "species": 7,
+     "genera": 3,
+     "models": 0
+    },
+    "Myriniaceae": {
+     "species": 7,
+     "genera": 5,
+     "models": 0
+    },
+    "Myuriaceae": {
+     "species": 42,
+     "genera": 7,
+     "models": 0
+    },
+    "Neckeraceae": {
+     "species": 311,
+     "genera": 46,
+     "models": 0
+    },
+    "Orthostichellaceae": {
+     "species": 22,
+     "genera": 6,
+     "models": 0
+    },
+    "Phyllogoniaceae": {
+     "species": 3,
+     "genera": 1,
+     "models": 0
+    },
+    "Plagiotheciaceae": {
+     "species": 118,
+     "genera": 12,
+     "models": 0
+    },
+    "Prionodontaceae": {
+     "species": 6,
+     "genera": 1,
+     "models": 0
+    },
+    "Pseudoleskeaceae": {
+     "species": 38,
+     "genera": 3,
+     "models": 0
+    },
+    "Pseudoleskeellaceae": {
+     "species": 9,
+     "genera": 1,
+     "models": 0
+    },
+    "Pterigynandraceae": {
+     "species": 4,
+     "genera": 2,
+     "models": 0
+    },
+    "Pterobryaceae": {
+     "species": 159,
+     "genera": 22,
+     "models": 0
+    },
+    "Pylaisiaceae": {
+     "species": 70,
+     "genera": 11,
+     "models": 0
+    },
+    "Pylaisiadelphaceae": {
+     "species": 374,
+     "genera": 27,
+     "models": 0
+    },
+    "Regmatodontaceae": {
+     "species": 4,
+     "genera": 2,
+     "models": 0
+    },
+    "Rhizofabroniaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Rhytidiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Rutenbergiaceae": {
+     "species": 8,
+     "genera": 3,
+     "models": 0
+    },
+    "Scorpidiaceae": {
+     "species": 13,
+     "genera": 4,
+     "models": 0
+    },
+    "Sematophyllaceae": {
+     "species": 580,
+     "genera": 36,
+     "models": 0
+    },
+    "Sorapillaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Stereodontaceae": {
+     "species": 22,
+     "genera": 1,
+     "models": 0
+    },
+    "Stereophyllaceae": {
+     "species": 42,
+     "genera": 7,
+     "models": 0
+    },
+    "Symphyodontaceae": {
+     "species": 120,
+     "genera": 8,
+     "models": 0
+    },
+    "Taxiphyllaceae": {
+     "species": 53,
+     "genera": 6,
+     "models": 0
+    },
+    "Theliaceae": {
+     "species": 3,
+     "genera": 1,
+     "models": 0
+    },
+    "Thuidiaceae": {
+     "species": 116,
+     "genera": 13,
+     "models": 1
+    },
+    "Trachylomataceae": {
+     "species": 7,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Dicranales": {
+    "Amphidiaceae": {
+     "species": 11,
+     "genera": 1,
+     "models": 0
+    },
+    "Aongstroemiaceae": {
+     "species": 23,
+     "genera": 7,
+     "models": 0
+    },
+    "Bruchiaceae": {
+     "species": 103,
+     "genera": 4,
+     "models": 0
+    },
+    "Bryowijkiaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Calymperaceae": {
+     "species": 208,
+     "genera": 8,
+     "models": 0
+    },
+    "Dicranaceae": {
+     "species": 418,
+     "genera": 24,
+     "models": 0
+    },
+    "Dicranellaceae": {
+     "species": 242,
+     "genera": 10,
+     "models": 0
+    },
+    "Ditrichaceae": {
+     "species": 167,
+     "genera": 21,
+     "models": 0
+    },
+    "Erpodiaceae": {
+     "species": 17,
+     "genera": 5,
+     "models": 0
+    },
+    "Eustichiaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Fissidentaceae": {
+     "species": 521,
+     "genera": 2,
+     "models": 0
+    },
+    "Hypodontiaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Leucobryaceae": {
+     "species": 325,
+     "genera": 15,
+     "models": 1
+    },
+    "Micromitriaceae": {
+     "species": 7,
+     "genera": 1,
+     "models": 0
+    },
+    "Octoblepharaceae": {
+     "species": 18,
+     "genera": 1,
+     "models": 0
+    },
+    "Rhabdoweisiaceae": {
+     "species": 100,
+     "genera": 15,
+     "models": 0
+    },
+    "Rhachitheciaceae": {
+     "species": 19,
+     "genera": 7,
+     "models": 0
+    },
+    "Schistostegaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Serpotortellaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Viridivelleraceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Archidiales": {
+    "Archidiaceae": {
+     "species": 36,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Aulacomniales": {
+    "Aulacomniaceae": {
+     "species": 12,
+     "genera": 3,
+     "models": 0
+    }
+   },
+   "Bartramiales": {
+    "Bartramiaceae": {
+     "species": 282,
+     "genera": 11,
+     "models": 0
+    }
+   },
+   "Hypnodendrales": {
+    "Braithwaiteaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Pterobryellaceae": {
+     "species": 7,
+     "genera": 2,
+     "models": 0
+    },
+    "Racopilaceae": {
+     "species": 49,
+     "genera": 4,
+     "models": 0
+    },
+    "Spiridentaceae": {
+     "species": 34,
+     "genera": 7,
+     "models": 0
+    }
+   },
+   "Bryales": {
+    "Bryaceae": {
+     "species": 695,
+     "genera": 20,
+     "models": 1
+    },
+    "Leptostomataceae": {
+     "species": 9,
+     "genera": 1,
+     "models": 0
+    },
+    "Mniaceae": {
+     "species": 370,
+     "genera": 17,
+     "models": 0
+    },
+    "Phyllodrepaniaceae": {
+     "species": 3,
+     "genera": 2,
+     "models": 0
+    },
+    "Pulchrinodaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Bryoxiphiales": {
+    "Bryoxiphiaceae": {
+     "species": 4,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Buxbaumiales": {
+    "Buxbaumiaceae": {
+     "species": 12,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Rhizogoniales": {
+    "Calomniaceae": {
+     "species": 20,
+     "genera": 3,
+     "models": 0
+    },
+    "Rhizogoniaceae": {
+     "species": 8,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Catoscopiales": {
+    "Catoscopiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Pseudoditrichales": {
+    "Chrysoblastellaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Pseudoditrichaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Hookeriales": {
+    "Daltoniaceae": {
+     "species": 201,
+     "genera": 15,
+     "models": 0
+    },
+    "Hookeriaceae": {
+     "species": 38,
+     "genera": 7,
+     "models": 0
+    },
+    "Leucomiaceae": {
+     "species": 11,
+     "genera": 3,
+     "models": 0
+    },
+    "Pilotrichaceae": {
+     "species": 361,
+     "genera": 21,
+     "models": 0
+    },
+    "Saulomataceae": {
+     "species": 5,
+     "genera": 3,
+     "models": 0
+    },
+    "Schimperobryaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Diphysciales": {
+    "Diphysciaceae": {
+     "species": 17,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Disceliales": {
+    "Disceliaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Scouleriales": {
+    "Distichiaceae": {
+     "species": 13,
+     "genera": 1,
+     "models": 0
+    },
+    "Drummondiaceae": {
+     "species": 6,
+     "genera": 1,
+     "models": 0
+    },
+    "Flexitrichaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Hymenolomataceae": {
+     "species": 19,
+     "genera": 3,
+     "models": 0
+    },
+    "Scouleriaceae": {
+     "species": 6,
+     "genera": 1,
+     "models": 0
+    },
+    "Timmiellaceae": {
+     "species": 13,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Encalyptales": {
+    "Encalyptaceae": {
+     "species": 43,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Pottiales": {
+    "Ephemeraceae": {
+     "species": 28,
+     "genera": 1,
+     "models": 0
+    },
+    "Mitteniaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Pleurophascaceae": {
+     "species": 3,
+     "genera": 1,
+     "models": 0
+    },
+    "Pottiaceae": {
+     "species": 1276,
+     "genera": 106,
+     "models": 0
+    },
+    "Sepotortellaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Splachnobryaceae": {
+     "species": 14,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Funariales": {
+    "Funariaceae": {
+     "species": 238,
+     "genera": 17,
+     "models": 0
+    }
+   },
+   "Gigaspermales": {
+    "Gigaspermaceae": {
+     "species": 7,
+     "genera": 5,
+     "models": 0
+    }
+   },
+   "Grimmiales": {
+    "Grimmiaceae": {
+     "species": 376,
+     "genera": 10,
+     "models": 0
+    },
+    "Ptychomitriaceae": {
+     "species": 74,
+     "genera": 9,
+     "models": 0
+    },
+    "Saelaniaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Seligeriaceae": {
+     "species": 47,
+     "genera": 6,
+     "models": 0
+    }
+   },
+   "Hedwigiales": {
+    "Hedwigiaceae": {
+     "species": 47,
+     "genera": 6,
+     "models": 0
+    }
+   },
+   "Helicophyllales": {
+    "Helicophyllaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Hypopterygiales": {
+    "Hypopterygiaceae": {
+     "species": 27,
+     "genera": 8,
+     "models": 0
+    }
+   },
+   "Splachnales": {
+    "Meesiaceae": {
+     "species": 12,
+     "genera": 5,
+     "models": 0
+    },
+    "Splachnaceae": {
+     "species": 76,
+     "genera": 8,
+     "models": 0
+    }
+   },
+   "Orthodontiales": {
+    "Orthodontiaceae": {
+     "species": 20,
+     "genera": 3,
+     "models": 0
+    }
+   },
+   "Ptychomniales": {
+    "Orthorrhynchiaceae": {
+     "species": 3,
+     "genera": 1,
+     "models": 0
+    },
+    "Ptychomniaceae": {
+     "species": 45,
+     "genera": 13,
+     "models": 0
+    },
+    "Rhabdodontiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Orthotrichales": {
+    "Orthotrichaceae": {
+     "species": 800,
+     "genera": 29,
+     "models": 0
+    }
+   },
+   "Timmiales": {
+    "Timmiaceae": {
+     "species": 8,
+     "genera": 1,
+     "models": 0
+    }
+   }
+  },
+  "Sphagnopsida": {
+   "Sphagnales": {
+    "Ambuchananiaceae": {
+     "species": 2,
+     "genera": 2,
+     "models": 0
+    },
+    "Flatbergiaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Sphagnaceae": {
+     "species": 304,
+     "genera": 1,
+     "models": 1
+    }
+   }
+  },
+  "Andreaeopsida": {
+   "Andreaeales": {
+    "Andreaeaceae": {
+     "species": 91,
+     "genera": 1,
+     "models": 0
+    }
+   }
+  },
+  "Andreaeobryopsida": {
+   "Andreaeobryales": {
+    "Andreaeobryaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   }
+  },
+  "Anthocerotopsida": {
+   "Anthocerotales": {
+    "Anthocerotaceae": {
+     "species": 106,
+     "genera": 8,
+     "models": 0
+    }
+   },
+   "Dendrocerotales": {
+    "Dendrocerotaceae": {
+     "species": 70,
+     "genera": 4,
+     "models": 0
+    }
+   },
+   "Notothyladales": {
+    "Notothyladaceae": {
+     "species": 69,
+     "genera": 4,
+     "models": 0
+    }
+   },
+   "Phymatocerotales": {
+    "Phymatocerotaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    }
+   }
+  },
+  "Pinopsida": {
+   "Pinales": {
+    "Araucariaceae": {
+     "species": 38,
+     "genera": 3,
+     "models": 7
+    },
+    "Cephalotaxaceae": {
+     "species": 8,
+     "genera": 1,
+     "models": 0
+    },
+    "Cupressaceae": {
+     "species": 179,
+     "genera": 30,
+     "models": 24
+    },
+    "Pinaceae": {
+     "species": 271,
+     "genera": 11,
+     "models": 80
+    },
+    "Podocarpaceae": {
+     "species": 199,
+     "genera": 20,
+     "models": 15
+    },
+    "Sciadopityaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 1
+    },
+    "Taxaceae": {
+     "species": 30,
+     "genera": 5,
+     "models": 1
+    }
+   }
+  },
+  "Polypodiopsida": {
+   "Polypodiales": {
+    "Aspleniaceae": {
+     "species": 3534,
+     "genera": 25,
+     "models": 13
+    },
+    "Cystodiaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Dennstaedtiaceae": {
+     "species": 282,
+     "genera": 8,
+     "models": 1
+    },
+    "Hypodematiaceae": {
+     "species": 30,
+     "genera": 2,
+     "models": 0
+    },
+    "Lindsaeaceae": {
+     "species": 270,
+     "genera": 7,
+     "models": 0
+    },
+    "Lonchitidaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Polypodiaceae": {
+     "species": 4578,
+     "genera": 66,
+     "models": 6
+    },
+    "Pteridaceae": {
+     "species": 1494,
+     "genera": 27,
+     "models": 4
+    },
+    "Saccolomataceae": {
+     "species": 28,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Cyatheales": {
+    "Cyatheaceae": {
+     "species": 817,
+     "genera": 14,
+     "models": 9
+    }
+   },
+   "Gleicheniales": {
+    "Dipteridaceae": {
+     "species": 11,
+     "genera": 2,
+     "models": 0
+    },
+    "Gleicheniaceae": {
+     "species": 163,
+     "genera": 8,
+     "models": 1
+    },
+    "Matoniaceae": {
+     "species": 4,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Equisetales": {
+    "Equisetaceae": {
+     "species": 41,
+     "genera": 1,
+     "models": 1
+    }
+   },
+   "Hymenophyllales": {
+    "Hymenophyllaceae": {
+     "species": 590,
+     "genera": 2,
+     "models": 1
+    }
+   },
+   "Marattiales": {
+    "Marattiaceae": {
+     "species": 191,
+     "genera": 6,
+     "models": 1
+    }
+   },
+   "Salviniales": {
+    "Marsileaceae": {
+     "species": 58,
+     "genera": 3,
+     "models": 0
+    },
+    "Salviniaceae": {
+     "species": 21,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Ophioglossales": {
+    "Ophioglossaceae": {
+     "species": 146,
+     "genera": 4,
+     "models": 0
+    }
+   },
+   "Osmundales": {
+    "Osmundaceae": {
+     "species": 28,
+     "genera": 4,
+     "models": 3
+    }
+   },
+   "Psilotales": {
+    "Psilotaceae": {
+     "species": 18,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Schizaeales": {
+    "Schizaeaceae": {
+     "species": 209,
+     "genera": 3,
+     "models": 0
+    }
+   }
+  },
+  "Marchantiopsida": {
+   "Marchantiales": {
+    "Aytoniaceae": {
+     "species": 95,
+     "genera": 8,
+     "models": 0
+    },
+    "Cleveaceae": {
+     "species": 16,
+     "genera": 5,
+     "models": 0
+    },
+    "Conocephalaceae": {
+     "species": 7,
+     "genera": 3,
+     "models": 0
+    },
+    "Corsiniaceae": {
+     "species": 14,
+     "genera": 3,
+     "models": 0
+    },
+    "Cyathodiaceae": {
+     "species": 14,
+     "genera": 1,
+     "models": 0
+    },
+    "Dumortieraceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Marchantiaceae": {
+     "species": 56,
+     "genera": 1,
+     "models": 1
+    },
+    "Monocleaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    },
+    "Monosoleniaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Ricciaceae": {
+     "species": 263,
+     "genera": 4,
+     "models": 0
+    },
+    "Targioniaceae": {
+     "species": 8,
+     "genera": 1,
+     "models": 0
+    },
+    "Wiesnerellaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Blasiales": {
+    "Blasiaceae": {
+     "species": 2,
+     "genera": 2,
+     "models": 0
+    }
+   },
+   "Lunulariales": {
+    "Lunulariaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Sphaerocarpales": {
+    "Monocarpaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    },
+    "Riellaceae": {
+     "species": 30,
+     "genera": 2,
+     "models": 0
+    },
+    "Sphaerocarpaceae": {
+     "species": 13,
+     "genera": 3,
+     "models": 0
+    }
+   },
+   "Neohodgsoniales": {
+    "Neohodgsoniaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   }
+  },
+  "Cycadopsida": {
+   "Cycadales": {
+    "Cycadaceae": {
+     "species": 119,
+     "genera": 1,
+     "models": 1
+    },
+    "Zamiaceae": {
+     "species": 259,
+     "genera": 9,
+     "models": 0
+    }
+   }
+  },
+  "Gnetopsida": {
+   "Ephedrales": {
+    "Ephedraceae": {
+     "species": 75,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Gnetales": {
+    "Gnetaceae": {
+     "species": 44,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Welwitschiales": {
+    "Welwitschiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   }
+  },
+  "Ginkgoopsida": {
+   "Ginkgoales": {
+    "Ginkgoaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 1
+    }
+   }
+  },
+  "Haplomitriopsida": {
+   "Calobryales": {
+    "Haplomitriaceae": {
+     "species": 7,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Treubiales": {
+    "Treubiaceae": {
+     "species": 10,
+     "genera": 3,
+     "models": 0
+    }
+   }
+  },
+  "Lycopodiopsida": {
+   "Isoetales": {
+    "Isoetaceae": {
+     "species": 239,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Lycopodiales": {
+    "Lycopodiaceae": {
+     "species": 464,
+     "genera": 3,
+     "models": 0
+    }
+   },
+   "Selaginellales": {
+    "Selaginellaceae": {
+     "species": 752,
+     "genera": 1,
+     "models": 0
+    }
+   }
+  },
+  "Leiosporocerotopsida": {
+   "Leiosporocerotales": {
+    "Leiosporocerotaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   }
+  },
+  "Polytrichopsida": {
+   "Oedipodiales": {
+    "Oedipodiaceae": {
+     "species": 1,
+     "genera": 1,
+     "models": 0
+    }
+   },
+   "Polytrichales": {
+    "Polytrichaceae": {
+     "species": 214,
+     "genera": 18,
+     "models": 1
+    }
+   },
+   "Tetraphidales": {
+    "Tetraphidaceae": {
+     "species": 5,
+     "genera": 2,
+     "models": 0
+    }
+   }
+  },
+  "Takakiopsida": {
+   "Takakiales": {
+    "Takakiaceae": {
+     "species": 2,
+     "genera": 1,
+     "models": 0
+    }
+   }
+  },
+  "Unplaced": {
+   "Unplaced": {
+    "Unplaced": {
+     "species": 30,
+     "genera": 10,
+     "models": 0
+    }
+   }
+  }
+ },
+ "edition": "4a537883865a"
+}

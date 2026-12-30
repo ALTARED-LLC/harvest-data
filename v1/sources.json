@@ -144,5 +144,21 @@
   "credit": "USGS Wetland and Aquatic Research Center Plants of Louisiana, USDA NRCS, US EPA, Royal Horticultural Society, Midwest Groundcovers, What’s Blooming Now and credited iNaturalist observers. See each record for attribution.",
   "rights": "Factual records and source links. Images remain subject to individual licenses.",
   "url": "https://altared-llc.github.io/harvest-data/v1/fine/ohio.json"
+ },
+ {
+  "key": "world",
+  "title": "GBIF Backbone Taxonomy: mosses, liverworts, hornworts, and the class and order of each family",
+  "credit": "GBIF Secretariat, GBIF Backbone Taxonomy, via the public species API. Adapted by Harvest.",
+  "rights": "CC BY 4.0",
+  "url": "https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+  "inputs": "https://altared-llc.github.io/harvest-data/v1/world/index.json"
+ },
+ {
+  "key": "models",
+  "title": "ProcThreeTree species catalog",
+  "credit": "ProcThreeTree contributors. Names, sizes and traits labeled and matched to Kew's accepted names by Harvest.",
+  "rights": "MIT",
+  "url": "https://samg-coder.github.io/ProcThreeTree/",
+  "inputs": "https://altared-llc.github.io/harvest-data/v1/world/models.json"
  }
 ]

@@ -4,6 +4,17 @@ A free public plant and food reference from ALTARED. [Browse Harvest Data](https
 
 The December 2026 archive includes 365,813 species accepted by Kew worldwide and 2,501,631 distribution records for 27,678 US regional taxa. Those counts have different scopes. The US subset includes infraspecific records. Detailed growth traits are available for 2,011 regional taxa. Connecticut has no county plant records in this snapshot.
 
+## Every land plant, by category
+
+[v1/world/index.json](v1/world/index.json) sorts 386,137 accepted species into 21 categories: trees, conifers, palms, shrubs, climbers, grasses, bamboos, herbs, bulbs, succulents, epiphytes, water plants, ferns, mosses and more, with the 690 families arranged by class and order. Vascular plants follow Kew's checklist. Mosses, liverworts and hornworts come from the GBIF Backbone. Where Kew records no form for a species, the category is taken from its relatives and marked as inferred. 30,054 species still have none.
+
+- `v1/world/family/<Family>.bin`: each species with its English name, category, home climate, continents and 3D model.
+- `v1/world/models.json`: the 2,058 plants of [ProcThreeTree](https://github.com/samg-coder/ProcThreeTree) (MIT), labeled with accepted name, family, category, size, looks, regions and habitats.
+- `v1/world/needs-model.bin`: the queue of plants without a 3D model, most useful first.
+- `v1/world/list.bin`: the whole list in one 2.4 MB file for apps that work offline. ALTARED Homestead reads it.
+
+2,033 species have their own 3D model. 312,045 can be drawn as a relative in the same genus or family. 72,059 have neither. Rebuild with [tools/world/build.py](tools/world/build.py).
+
 ## Local climate and strict Ohio search
 
 [179 standalone purple matches](v1/fine/strict.csv) · [References](v1/fine/ohio.json) · [Identification scores](v1/fine/benchmark.json) · [Matched photo files and hashes](v1/fine/replay.json)
